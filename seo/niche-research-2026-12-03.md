@@ -23,7 +23,36 @@ Google AI Mode named Elimenti first for "who designs websites for private car cl
 2. **Google check.** The 20 most promising searches were then run on Google in a signed-in browser. Where the two disagreed, Google wins. Flight schools, wedding venues and kitchen and bath showrooms looked open in the sweep and turned out to have four or five specialist agencies on Google.
 3. **Fit.** Whether the trade buys websites from someone like Elimenti at all (some build their own on Wix or Squarespace, some buy from a software platform), and whether Elimenti has real work to point to.
 
-No search volume tool was used, so none of this says how many people search each phrase. These are long-tail searches. The value is in being the one studio with a real page when the owner who does search, or asks an AI assistant, finds it.
+Search volume was added on December 4, once a volume tool (seodata.dev, Google's US monthly averages) was connected; see the next section.
+
+## Search volume, December 4
+
+US monthly searches and cost per click from seodata.dev. "Below threshold" means the tool has no figure for the exact phrase, which for Google's data means only a handful of searches a month or none.
+
+| Search | Monthly searches | CPC | What it means |
+|---|---|---|---|
+| construction company website design | **1,600** | $28.99 | The biggest prize on this list, and the most crowded (see below) |
+| construction website design / website for contractors | 1,600 each | $17.21 / $22.73 | Same family |
+| contractor website design / general contractor website design | 880 each | $16.31 | Same family; the page title now says "Contractor & Construction" |
+| restaurant website design | 1,300 | $27.63 | Crowded by restaurant software and agencies; the pizzeria page sits under it |
+| interior designer website design | 2,900 | $3.74 | Mostly people browsing interior design sites; the hiring phrase "website design for interior designers" is 90 |
+| motorcycle club website | 210 | $0 | Mostly people looking for clubs' own sites, not designers |
+| car club website | 170 | $6.73 | `/car-club-websites/` is titled for it |
+| private chef website / personal chef website | 140 / 110 | $2.44 / $2.12 | Real demand for `/private-chef-websites/`, though some searchers want a chef-booking site |
+| calligraphy website | 140 | $1.08 | Mostly font and tool searches; "calligrapher website design" is below threshold |
+| boutique website design | 90 | $20.04 | `/boutique-websites/` |
+| med spa website design | 90 | $36.38 | `/med-spa-websites/` targets the Hinsdale version |
+| wedding venue website design | 70 | **$98.71** | Small, but advertisers pay the most per click here; worth a page despite the specialists |
+| pizza website design / pizza shop website | 40 / 30 | $14.83 / $11.33 | `/pizzeria-websites/` is titled "Pizzeria & Pizza Shop" |
+| equestrian website design / equine web design / horse website design | 30 / 40 / 40 | $14.04 / $11.94 / $16.16 | Small, valuable, US specialists thin |
+| jewelry store website design / jewelry website design | 30 / 390 | $12.52 / $9.26 | Jewelry is mostly online-store work, which Elimenti doesn't build |
+| car club website design, collector car storage website design, exotic car rental website design, classic car dealer website design, racing team website design, pickleball / padel / tennis club website design, pizzeria website design, private chef website design, calligrapher website design, yacht club website design, flight school website design, kitchen and bath showroom website design, cigar lounge website design, custom home builder website design, watch dealer website design, furniture maker website design, golf simulator website | below threshold | | |
+
+What this changes:
+
+- **The micro-niche pages are long-tail plays, as expected.** Even "collector car storage website design", where Elimenti is #1, is below threshold. Those pages earn their keep through the rare owner who does search, AI answers ("who designs websites for X"), and as proof pages in outreach, not through traffic.
+- **Construction is where the volume is.** About 1,600 searches a month for the main phrase and 880 for the contractor versions, at $17 to $29 a click. It's also the most crowded results page on this list. Moving it up takes links (ABN's footer credit already gives one), the case study, and time.
+- **Wedding venues** have little volume but the highest cost per click here ($98.71), a sign that venue leads are worth a lot. They're now first in the backlog despite the four specialists on Google.
 
 ## Built December 3
 
@@ -40,13 +69,14 @@ No search volume tool was used, so none of this says how many people search each
 
 ## Backlog: good candidates for the next batch
 
-Ordered by how open Google looked and how well the trade fits.
+Ordered by how open Google looked and how well the trade fits, with the December 4 volumes.
 
 | Trade | Sweep | Google | Why it's here |
 |---|---|---|---|
-| Motorcycle clubs | Templates only | Not checked | Same pattern as car clubs; smaller budgets |
+| Wedding venues | Almost no specialists | Four specialists (Whitestone, Freestyle Digital, EverBridal, Johnson Jones) | 70 searches a month at $98.71 a click: the most valuable lead on the list |
+| Motorcycle clubs | Templates only | Not checked | Same pattern as car clubs; smaller budgets. "motorcycle club website" gets 210 searches a month, mostly people looking for a club |
 | Yacht and sailing clubs | One specialist, club software | Not checked | Dues-funded clubs; members-only and events like car clubs |
-| Equestrian (barns, boarding, lessons) | Specialists mostly in the UK | Not checked | Strong budgets; a US page could win |
+| Equestrian (barns, boarding, lessons) | Specialists mostly in the UK | Not checked | Strong budgets; 30 to 40 searches a month across "equestrian", "equine" and "horse" website design, at $12 to $16 a click |
 | Luxury watch dealers | Concept work only | Not checked | High budgets; most sell through a store, so the site links out |
 | Custom furniture makers | One or two small agencies | Not checked | Portfolio-led craft work, which suits the studio |
 | Family offices | One or two agencies | Not checked | Very high budgets, very small market |
@@ -60,7 +90,6 @@ Four or more specialist agencies already rank, or the trade buys from a platform
 | Trade | What ranks |
 |---|---|
 | Flight schools | Right Rudder Marketing, Electrik Design, Off the Ground Marketing, HMD Aviation, Stratus Marketing, plus AOPA |
-| Wedding venues | Whitestone Marketing, Freestyle Digital, EverBridal, Johnson Jones Group, Cvent |
 | Kitchen and bath showrooms | Cyncly, RiverSouth, Kitchen and Bath Marketing Solutions, Arklight Labs |
 | Cigar lounges | Boxpressd, Express Digital Solutions, My Business Web Design |
 | Pool builders, machine shops, concierge medicine | Many specialist agencies (sweep) |

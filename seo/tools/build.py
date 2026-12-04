@@ -435,7 +435,7 @@ PAGES = [
                          'Websites for pickleball, padel and tennis clubs, built on WordPress or custom-coded: court booking through the tool the club already uses, membership tiers, programs, coaches, the facility and a first-visit page.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Pickleball, padel and tennis clubs')]),
     dict(path='/construction-company-websites/', file='construction-company-websites/index.html', lastmod=NICHE,
-         title='Construction Company Website Design, Chicago | Elimenti',
+         title='Contractor & Construction Website Design, Chicago | Elimenti',
          description='Websites for commercial contractors in Chicago and the suburbs: projects by sector, delivery methods, prequalification facts and a portfolio kept current.',
          crumbs=[('Industries', IND), ('Construction company websites', '/construction-company-websites/')],
          schema=[service('/construction-company-websites/', 'Construction company website design and care',
