@@ -1,6 +1,10 @@
 # To do: things only Hashim can do
 
-Updated November 27, 2026. Ordered by how much each one moves Google and AI answers, going by what was measured on November 25 (`seo/baseline-2026-11-25.md`) and November 27 (`seo/summary-2026-11-27.md`). Items 1, 2 and 5 need accounts only you can create or sign in to.
+Updated December 3, 2026. Ordered by how much each one moves Google and AI answers, going by what was measured on November 25 (`seo/baseline-2026-11-25.md`), November 27 (`seo/summary-2026-11-27.md`) and December 3 (`seo/summary-2026-12-03.md`). Items 1, 2 and 5 need accounts only you can create or sign in to.
+
+**What December 3 added.** Two things are unchanged and still yours. First, Google still corrects the search "elimenti" to "elementi" (fire pits), and the verified Business Profile in item 1 is what teaches Google the name. Second, ChatGPT, asked "What is Elimenti? Are they legit?" while logged out, still quoted "projects start at $4,000" and "Hinsdale and Oak Brook", 25 days after both left the site. Bing's own results showed the current pages the same day, so the stale copy sits in OpenAI's cache, and only a recrawl changes it: nothing on the site should argue with it. The other news is good. "web design hinsdale il" moved up to #7 on Google (from #14), and Google AI Mode still names Elimenti first for private car club websites.
+
+**New industry pages, December 3.** Eight pages went up (exotic car rental, classic car dealers, race teams, pickleball/padel/tennis clubs, pizzerias, private chefs, calligraphers, construction companies) with an `/industries/` hub. The research behind them, and the backlog for the next ones, is in `seo/niche-research-2026-12-03.md`. The fastest way to make any of them stronger is the same as before: one real client in that trade, written up as a case study.
 
 **What November 27 added.** Google's AI Overview for "web design hinsdale il" is now written entirely from the three map-pack businesses (Rankify, Chris Depa, Light Vision Group), so without a Business Profile Elimenti can't appear in Google's AI answer for its own town, whatever the page says. And when a cold-email recipient asks ChatGPT "What is Elimenti? Are they legit?", it calls Elimenti a real studio but leans on two gaps only you can close: no independent reviews anywhere, and a stale copy of the homepage ("projects start at $4,000", "$175/month") that the site hasn't shown since November 8. Items 1 and 2a fix the first; recrawls fix the second.
 
@@ -59,7 +63,7 @@ Done November 25 (hah31/hashim-hassan.com PR #3): the Elimenti entry now says "I
 
 ## 5. Give the browser's Google account read access to Search Console
 
-Search Console for elimenti.com is on a different Google account from the one signed in to the Claude desktop app's browser, so the November 25 positions come from live searches, which shift with location. In Search Console, as the owner: **Settings → Users and permissions → Add user**, enter the Google account that's signed in to that browser, choose **Restricted** (view-only), **Add**. Future checks can then read real queries, impressions and positions.
+Search Console for elimenti.com is on a different Google account from the one signed in to the Claude desktop app's browser (still true on December 3: the browser's personal Google account gets "you don't have access to this property"), so every position in these reports comes from live searches, which shift with location. In Search Console, as the owner: **Settings → Users and permissions → Add user**, enter the Google account that's signed in to that browser, choose **Restricted** (view-only), **Add**. Future checks can then read real queries, impressions and positions.
 
 ## 6. Request indexing for the pages that changed (optional)
 
@@ -73,7 +77,9 @@ The sitemap's dates and the new internal links will get these recrawled anyway; 
 6. https://elimenti.com/chicago-suburbs-web-design/
 7. https://elimenti.com/oak-brook-web-design/
 
+Add the December 3 pages too, once they're live: https://elimenti.com/industries/, then the eight industry pages listed in `seo/summary-2026-12-03.md`, then the updated ABN case study.
+
 ## 7. Still open from earlier passes
 
 - **Glen Ellyn 301 (Cloudflare).** On November 25, `/glen-ellyn-web-design/` still answered 200 (the meta-refresh stub). Steps: `seo/cloudflare-redirects.md`, Rule 2.
-- **Industry pages that need a real project:** `/med-spa-websites/`, `/interior-designer-websites/`, `/custom-home-builder-websites/`, `/landscape-design-websites/`. One real project in any of them, written up like the 1 of 1 case study, is the fix.
+- **Industry pages that need a real project:** `/med-spa-websites/`, `/interior-designer-websites/`, `/custom-home-builder-websites/`, `/landscape-design-websites/`, and from December 3 `/pizzeria-websites/`, `/private-chef-websites/`, `/racquet-club-websites/`, `/exotic-car-rental-websites/`, `/classic-car-dealer-websites/` and `/race-team-websites/`. One real project in any of them, written up like the 1 of 1 case study, is the fix. A pizzeria request already came in; if it turns into a project, it becomes the first restaurant case study.

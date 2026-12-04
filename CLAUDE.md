@@ -15,7 +15,7 @@ python3 seo/tools/llms.py           # rebuild /llms.txt from the same PAGES regi
 node seo/tools/og.js                # only if an H1 changed or a page was added (needs Playwright)
 ```
 
-New page: create `<slug>/index.html` containing only its `<main>` block, add a `PAGES` entry (title ≤ 60 chars, description ≤ 155), run both commands, then link it from relevant pages.
+New page: create `<slug>/index.html` containing only its `<main>` block, add a `PAGES` entry (title ≤ 60 chars, description ≤ 155), run both commands, then link it from relevant pages. A new industry page also gets a card on `/industries/` and its path in `INDUSTRY_PAGES` in `build.py` (the hub's schema reads it). Research behind the industry pages, and the backlog of trades still to write up: `seo/niche-research-2026-12-03.md`.
 
 ## Checks before merging
 

@@ -30,11 +30,20 @@ Key facts:
 - [Boutique Website Design for Independent Shops](https://elimenti.com/boutique-websites/): Websites for independent boutiques and showrooms in the Chicago suburbs: photo-led, fast on phones and linked to your store.
 - [Car Club Website Design](https://elimenti.com/car-club-websites/): Websites for private car clubs and automotive groups, from the studio behind 1 of 1 Car Club's site. Based in Hinsdale, IL, working US-wide.
 - [Classic and Marque Car Club Websites](https://elimenti.com/classic-car-club-websites/): Websites for classic and marque car clubs: chapters, archives, member directories, magazines and events, and moving off Joomla or Drupal to WordPress.
-- [Automotive Website Design for Clubs and Shops](https://elimenti.com/automotive-websites/): Websites for car clubs, car shows, collector car storage and restoration shops, from the studio behind 1 of 1 Car Club's site. Hinsdale, IL, US-wide.
+- [Automotive Website Design for Clubs and Shops](https://elimenti.com/automotive-websites/): Websites for car clubs, car shows, storage, restoration shops, classic car dealers, exotic car rentals and race teams. Hinsdale, IL, working US-wide.
 - [Car Show & Concours Website Design](https://elimenti.com/car-show-websites/): Websites for car shows, concours and cars-and-coffee series: entry pages, spectator info, sponsors, results and an archive. Hinsdale, IL, working US-wide.
 - [Collector Car Storage Website Design](https://elimenti.com/collector-car-storage-websites/): Website design for collector car storage facilities, car condos and garage condos: security and climate pages, unit availability and inquiry forms.
 - [Classic Car Restoration Shop Website Design](https://elimenti.com/classic-car-restoration-websites/): Website design for classic car restoration, restomod and hot rod shops: build pages by stage, fast photo galleries and an inquiry form that takes photos.
 - [Menswear Store & Tailor Website Design](https://elimenti.com/menswear-store-websites/): Website design for independent menswear stores, haberdashers and custom tailors: brands, trunk shows, made-to-measure and appointments. Hinsdale, IL.
+- [Website Design by Industry](https://elimenti.com/industries/): What a website has to do in each trade we design for, from car clubs and classic car dealers to contractors, pizzerias, med spas and racquet clubs.
+- [Classic Car Dealer Website Design](https://elimenti.com/classic-car-dealer-websites/): Website design for classic and collector car dealers: a page per car with photos and provenance, a sold archive and consignment forms. US-wide.
+- [Exotic Car Rental Website Design](https://elimenti.com/exotic-car-rental-websites/): Website design for exotic and luxury car rental companies: a page per car, renter requirements up front and booking through your rental software.
+- [Racing Team & Driver Website Design](https://elimenti.com/race-team-websites/): Websites for race teams, drivers and karting programs: partners page and media kit, calendar and results by series, race reports and a press page.
+- [Pickleball, Padel & Tennis Club Website Design](https://elimenti.com/racquet-club-websites/): Websites for pickleball, padel and tennis clubs: court booking through the tool you use, memberships, programs, coaches and a first-visit page.
+- [Construction Company Website Design, Chicago](https://elimenti.com/construction-company-websites/): Websites for commercial contractors in Chicago and the suburbs: projects by sector, delivery methods, prequalification facts and a portfolio kept current.
+- [Pizzeria & Pizza Shop Website Design](https://elimenti.com/pizzeria-websites/): Websites for independent pizzerias in Chicago, the suburbs and US-wide: ordering first, the menu as real text, delivery areas and catering orders.
+- [Private Chef & Personal Chef Website Design](https://elimenti.com/private-chef-websites/): Websites for private and personal chefs: services, sample menus, booking steps and an inquiry form that asks about guests, the kitchen and allergies.
+- [Calligrapher Website Design](https://elimenti.com/calligrapher-websites/): Websites for calligraphers and lettering artists, from the studio behind Aamineez Art's portfolio: work by type, lead times and one-tap inquiries.
 
 ## Areas
 
@@ -48,7 +57,7 @@ Key facts:
 - [1 of 1 Car Club Website Case Study](https://elimenti.com/work/1-of-1-car-club/): How Elimenti designed and custom-coded the website for 1 of 1 Car Club, a private, invitation-only Porsche club based in Chicago and Dallas.
 - [Aamineez Art Portfolio Website Case Study](https://elimenti.com/work/aamineez-art/): A full build: the custom-coded portfolio site Elimenti designed for Aamineez, an Arabic calligraphy artist, with a gallery and one-tap WhatsApp inquiries.
 - [Burdi Clothing Website Edits, Hinsdale IL](https://elimenti.com/work/burdi-clothing/): Elimenti makes targeted edits to the existing website of Burdi Clothing (Burdi European Boutique) in Hinsdale, including event pages for its car shows.
-- [ABN Construction Website Care, Lombard IL](https://elimenti.com/work/abn-construction-group/): Elimenti maintains and edits ABN Construction Group's existing WordPress site, including a new Automotive section, for the Lombard general contractor.
+- [ABN Construction Website Care, Lombard IL](https://elimenti.com/work/abn-construction-group/): Elimenti maintains and edits ABN Construction Group's existing WordPress site for the Lombard general contractor, including eight new project pages.
 
 ## Guides
 

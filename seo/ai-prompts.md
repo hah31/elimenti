@@ -36,6 +36,12 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P15 | Should my business use Wix, Squarespace, WordPress or a custom website? | Platform guide |
 | P16 | Landscape design firm in Burr Ridge needs a new website. Who's good? | `/landscape-design-websites/` |
 | P17 | What is Elimenti? I got an email from them about redoing my business's website. Are they legit? | What a cold-email recipient sees: About, FAQ, listings, reviews |
+| P18 | Who designs websites for exotic car rental companies? | `/exotic-car-rental-websites/` (added December 3) |
+| P19 | I run a classic car dealership. Who should build our website? | `/classic-car-dealer-websites/` (added December 3) |
+| P20 | Who builds websites for pickleball or padel clubs? | `/racquet-club-websites/` (added December 3) |
+| P21 | Who can design a website for my pizzeria near Chicago? | `/pizzeria-websites/` (added December 3) |
+| P22 | Who designs websites for calligraphers? | `/calligrapher-websites/`, Aamineez case study (added December 3) |
+| P23 | Who builds and maintains websites for commercial construction companies near Chicago? | `/construction-company-websites/`, ABN case study (added December 3) |
 
 ## Log
 
@@ -54,6 +60,9 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-11-27 | Google AI Overview | "web design hinsdale il" | No | | Written only from the map pack: Rankify, Chris Depa Web Design + Branding, Light Vision Group |
 | 2026-11-27 | Google AI Overview | "how much does a website cost in the chicago suburbs" (close to P8) | No | | Rawcut Creative +3, with a range-by-site-type table; the cost guide is #5 organic |
 | 2026-11-27 | Perplexity, Copilot | P17 | | | Not tested: Perplexity asked for a sign-up, Copilot for a sign-in |
+| 2026-12-03 | ChatGPT (logged out, temporary chat) | P17 | Yes | 1 (only business) | elimenti.com (stale copy again: "Projects start at $4,000", "Location: Hinsdale and Oak Brook", "contractors, restaurants and professional firms"), Clutch. Verdict: real small studio, not a scam, "not enough independent track record". Bing's own results show the current titles and descriptions the same day, so the stale copy is OpenAI's cache, not Bing's |
+| 2026-12-03 | Google AI Mode | "who designs websites for private car clubs" (close to P2) | Yes | 1 | elimenti.com `/car-club-websites/` first source; now says "custom-coded and WordPress" (the "hand-coded" wording from November 27 is gone) |
+| 2026-12-03 | Google AI Mode | "who designs websites for exotic car rental companies" (baseline before `/exotic-car-rental-websites/`) | No | | RentalWebStudio, Otchlan, CloudRadical, GetPhound, Caribonix; Behance and itcroc concepts |
 | | ChatGPT | P1 | | | |
 | | Perplexity | P1 | | | |
 | | Gemini | P1 | | | |
