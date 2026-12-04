@@ -77,7 +77,7 @@ The sitemap's dates and the new internal links will get these recrawled anyway; 
 6. https://elimenti.com/chicago-suburbs-web-design/
 7. https://elimenti.com/oak-brook-web-design/
 
-Add the December 3 pages too, once they're live: https://elimenti.com/industries/, then the eight industry pages listed in `seo/summary-2026-12-03.md`, then the updated ABN case study.
+Add the December 3 pages too: https://elimenti.com/industries/, then the eight industry pages listed in `seo/summary-2026-12-03.md`, then the updated ABN case study. (They went live December 4. Bing got them through IndexNow, and Brave got them through its submit form the same day, so only Google's URL Inspection is left.)
 
 ## 7. Still open from earlier passes
 
