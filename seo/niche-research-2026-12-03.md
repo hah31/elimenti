@@ -67,16 +67,26 @@ What this changes:
 | `/calligrapher-websites/` | Templates and website builders only | **Aamineez Art, a full build** | Much of the search intent is fonts and templates, but no studio competes |
 | `/construction-company-websites/` | **Crowded**: Orbit Media, EDUCO, Flamingo, angle180 and more for "construction company website design chicago"; Hook Agency, WebFX, Lifted Logic, Blue Corona nationally | **ABN Construction Group, ongoing care** | Built for the real proof and long-tail searches (maintenance, keeping a portfolio current). Don't expect page 1 for the head term soon |
 
+## December 4: volumes for the backlog and new trades
+
+Looked up on seodata.dev (US, December 4); full table and the results-page pre-screen in `seo/summary-2026-12-04.md`.
+
+- **Built December 4:** car detailing and ceramic coating (90 + 90 + 30 + 30 a month across four phrasings, $9 to $21 a click), catering (90 + 90 + 70, $17 to $28), wedding and event venues (70, $98.71) and equestrian (30 to 40 per phrasing), plus a construction company website examples guide ("best construction company websites" 390, $12.89).
+- **Below threshold, so AI-answer plays only:** yacht and sailing clubs, motorcycle club website design, watch dealers, custom furniture, golf simulators and indoor golf, marinas, bridal shops, pilates studios, and ceramic coating, window tint or car wrap website design on their own.
+- **Measurable but crowded or platform-owned:** auto repair (390, $15.50; repair-shop specialists), golf courses (140; tee-time platforms), salons (260 at $1.73; booking platforms), florists (170; wire services and online stores).
+- **Next batch candidates:** wineries (170, $11.45) and dance studios (110, $17.56), once Google's results are checked. Smaller: barbers (90), breweries (70), limousine services (50), art galleries (50, plus "gallery website design" 140).
+- **Existing pages:** "medical spa website design" (260, $51.91), "landscaping website design" and "website design for landscapers" (260 each, $18.52), "home builder website design" (260) and "website design for home builders" (210, $30.52) moved those pages' titles. "private chef website" (140) is people booking a chef, so that page wasn't retargeted.
+
 ## Backlog: good candidates for the next batch
 
 Ordered by how open Google looked and how well the trade fits, with the December 4 volumes.
 
 | Trade | Sweep | Google | Why it's here |
 |---|---|---|---|
-| Wedding venues | Almost no specialists | Four specialists (Whitestone, Freestyle Digital, EverBridal, Johnson Jones) | 70 searches a month at $98.71 a click: the most valuable lead on the list |
+| Wedding venues | Almost no specialists | Four specialists (Whitestone, Freestyle Digital, EverBridal, Johnson Jones) | **Built December 4** (`/wedding-venue-websites/`). 70 searches a month at $98.71 a click |
 | Motorcycle clubs | Templates only | Not checked | Same pattern as car clubs; smaller budgets. "motorcycle club website" gets 210 searches a month, mostly people looking for a club |
 | Yacht and sailing clubs | One specialist, club software | Not checked | Dues-funded clubs; members-only and events like car clubs |
-| Equestrian (barns, boarding, lessons) | Specialists mostly in the UK | Not checked | Strong budgets; 30 to 40 searches a month across "equestrian", "equine" and "horse" website design, at $12 to $16 a click |
+| Equestrian (barns, boarding, lessons) | Specialists mostly in the UK | Not checked | **Built December 4** (`/equestrian-websites/`). 30 to 40 searches a month per phrasing, $12 to $16 a click |
 | Luxury watch dealers | Concept work only | Not checked | High budgets; most sell through a store, so the site links out |
 | Custom furniture makers | One or two small agencies | Not checked | Portfolio-led craft work, which suits the studio |
 | Family offices | One or two agencies | Not checked | Very high budgets, very small market |
