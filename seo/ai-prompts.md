@@ -92,7 +92,10 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-12-04 | ChatGPT | P22 | No | | Named freelance designers (Emily Foster Creative, By Emily Jane, Karima Creative, Vividly Made) |
 | 2026-12-04 | ChatGPT | P23 | Cited | | elimenti.com `/construction-company-websites/` with its old title ("Construction Company Website Design, Chicago"); named EDUCO, AECx Agency, Angle180, MP Digital, Flamingo |
 | 2026-12-04 | Google AI Overview | "classic car restoration website design" | Yes | 1 | Named "Elimenti, Time Kairos, and Buzz Design" as examples; cites elimenti.com, timekairos.com, buzzdesign.com |
-| 2026-12-04 | Google AI Mode | P1–P23 | | | Not run: Google showed its "unusual traffic" check after about 28 searches from the campus network |
+| 2026-12-04 | Google AI Mode | P2 | Yes | 1 | "Elimenti stands out for bespoke luxury and exotic clubs", then DreamCo Design and RumbleSeat; elimenti.com `/car-club-websites/` and the builders guide, dreamcodesign.com, membersfirst.com, jandl.digital |
+| 2026-12-04 | Google AI Mode | P17 | Yes | 1 (only business) | "A real, small web design studio based in Hinsdale, Illinois"; current facts only (no prices, no Oak Brook); cites elimenti.com homepage, About, privacy page and Yelp, which supplied the Step One Sites history |
+| 2026-12-04 | Google AI Mode | P4 | No | | Built from the map pack and med spa specialists: brdmediallc.org, officite.com, medspamarketingportal.com, flamingoagency.com, advergroup.com, olivestreetdesign.com, chrisdepa.com, webtonic.io, medmindmarketing.com |
+| 2026-12-04 | Google AI Mode | other prompts | | | Not run this pass: Google's "unusual traffic" check blocked searches from the campus network for about two hours, so the rest wait for the next check |
 | | ChatGPT | P1 | | | |
 | | Perplexity | P1 | | | |
 | | Gemini | P1 | | | |
