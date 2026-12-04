@@ -1,6 +1,6 @@
 # To do: things only Hashim can do
 
-Updated December 3, 2026. Ordered by how much each one moves Google and AI answers, going by what was measured on November 25 (`seo/baseline-2026-11-25.md`), November 27 (`seo/summary-2026-11-27.md`) and December 3 (`seo/summary-2026-12-03.md`). Items 1, 2 and 5 need accounts only you can create or sign in to.
+Updated December 4, 2026. Ordered by how much each one moves Google and AI answers, going by what was measured on November 25 (`seo/baseline-2026-11-25.md`), November 27 (`seo/summary-2026-11-27.md`) and December 3 (`seo/summary-2026-12-03.md`). Items 1, 2 and 5 need accounts only you can create or sign in to.
 
 **What December 3 added.** Two things are unchanged and still yours. First, Google still corrects the search "elimenti" to "elementi" (fire pits), and the verified Business Profile in item 1 is what teaches Google the name. Second, ChatGPT, asked "What is Elimenti? Are they legit?" while logged out, still quoted "projects start at $4,000" and "Hinsdale and Oak Brook", 25 days after both left the site. Bing's own results showed the current pages the same day, so the stale copy sits in OpenAI's cache, and only a recrawl changes it: nothing on the site should argue with it. The other news is good. "web design hinsdale il" moved up to #7 on Google (from #14), and Google AI Mode still names Elimenti first for private car club websites.
 
@@ -77,9 +77,9 @@ The sitemap's dates and the new internal links will get these recrawled anyway; 
 6. https://elimenti.com/chicago-suburbs-web-design/
 7. https://elimenti.com/oak-brook-web-design/
 
-Add the December 3 pages too: https://elimenti.com/industries/, then the eight industry pages listed in `seo/summary-2026-12-03.md`, then the updated ABN case study. (They went live December 4. Bing got them through IndexNow, and Brave got them through its submit form the same day, so only Google's URL Inspection is left.)
+Add the December 3 pages too: https://elimenti.com/industries/, then the eight industry pages listed in `seo/summary-2026-12-03.md`, then the updated ABN case study. Then the December 4 pages: https://elimenti.com/car-detailing-websites/, https://elimenti.com/catering-websites/, https://elimenti.com/wedding-venue-websites/, https://elimenti.com/equestrian-websites/ and https://elimenti.com/guides/construction-company-website-examples/. (They went live December 4. Bing got them through IndexNow, and Brave got them through its submit form the same day, so only Google's URL Inspection is left.)
 
 ## 7. Still open from earlier passes
 
 - **Glen Ellyn 301 (Cloudflare).** On November 25, `/glen-ellyn-web-design/` still answered 200 (the meta-refresh stub). Steps: `seo/cloudflare-redirects.md`, Rule 2.
-- **Industry pages that need a real project:** `/med-spa-websites/`, `/interior-designer-websites/`, `/custom-home-builder-websites/`, `/landscape-design-websites/`, and from December 3 `/pizzeria-websites/`, `/private-chef-websites/`, `/racquet-club-websites/`, `/exotic-car-rental-websites/`, `/classic-car-dealer-websites/` and `/race-team-websites/`. One real project in any of them, written up like the 1 of 1 case study, is the fix. A pizzeria request already came in; if it turns into a project, it becomes the first restaurant case study.
+- **Industry pages that need a real project:** `/med-spa-websites/`, `/interior-designer-websites/`, `/custom-home-builder-websites/`, `/landscape-design-websites/`, from December 3 `/pizzeria-websites/`, `/private-chef-websites/`, `/racquet-club-websites/`, `/exotic-car-rental-websites/`, `/classic-car-dealer-websites/` and `/race-team-websites/`, and from December 4 `/car-detailing-websites/`, `/catering-websites/`, `/wedding-venue-websites/` and `/equestrian-websites/`. One real project in any of them, written up like the 1 of 1 case study, is the fix. A pizzeria request already came in; if it turns into a project, it becomes the first restaurant case study.

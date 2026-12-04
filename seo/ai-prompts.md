@@ -42,6 +42,11 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P21 | Who can design a website for my pizzeria near Chicago? | `/pizzeria-websites/` (added December 3) |
 | P22 | Who designs websites for calligraphers? | `/calligrapher-websites/`, Aamineez case study (added December 3) |
 | P23 | Who builds and maintains websites for commercial construction companies near Chicago? | `/construction-company-websites/`, ABN case study (added December 3) |
+| P24 | Who designs websites for car detailing or ceramic coating shops? | `/car-detailing-websites/` (added December 4) |
+| P25 | Who builds websites for catering companies near Chicago? | `/catering-websites/` (added December 4) |
+| P26 | Who designs websites for wedding venues? | `/wedding-venue-websites/` (added December 4) |
+| P27 | Who builds websites for horse boarding barns or riding stables? | `/equestrian-websites/` (added December 4) |
+| P28 | What are some good examples of construction company websites? | `/guides/construction-company-website-examples/` (added December 4) |
 
 ## Log
 
@@ -63,6 +68,31 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-12-03 | ChatGPT (logged out, temporary chat) | P17 | Yes | 1 (only business) | elimenti.com (stale copy again: "Projects start at $4,000", "Location: Hinsdale and Oak Brook", "contractors, restaurants and professional firms"), Clutch. Verdict: real small studio, not a scam, "not enough independent track record". Bing's own results show the current titles and descriptions the same day, so the stale copy is OpenAI's cache, not Bing's |
 | 2026-12-03 | Google AI Mode | "who designs websites for private car clubs" (close to P2) | Yes | 1 | elimenti.com `/car-club-websites/` first source; now says "custom-coded and WordPress" (the "hand-coded" wording from November 27 is gone) |
 | 2026-12-03 | Google AI Mode | "who designs websites for exotic car rental companies" (baseline before `/exotic-car-rental-websites/`) | No | | RentalWebStudio, Otchlan, CloudRadical, GetPhound, Caribonix; Behance and itcroc concepts |
+| 2026-12-04 | ChatGPT (logged out, temporary chat) | P1 | Yes | 1 | elimenti.com homepage, mediaexpress.us, advergroup.com, chrisdepa.com, losthighwaymedia.com, plego.com, olivestreetdesign.com, clutch.co. Still quotes "Starting projects: $4,000" |
+| 2026-12-04 | ChatGPT | P2 | Yes | 1 ("best specialty match") | elimenti.com `/car-club-websites/`, 1 of 1 case study, both car club guides, `/automotive-websites/`; designrush.com, petrydesign.com, wildapricot.com. Then Goji Labs, Petry Design |
+| 2026-12-04 | ChatGPT | P3 | Cited | | elimenti.com `/classic-car-club-websites/` as a source; named Central Illinois firms (Accuraty Solutions, Mavidea, Cybernautic). The laptop was in Urbana, and ChatGPT localized to it |
+| 2026-12-04 | ChatGPT | P4 | Yes | 1 | elimenti.com `/med-spa-websites/` and `/oak-brook-web-design/`, advergroup.com, vervemarketinggroup.com, miladesignco.com, prospyrmed.com, studio3marketing.com. Said "based in the Hinsdale/Oak Brook area" |
+| 2026-12-04 | ChatGPT | P5 | No | | URL used: a western-suburbs design-build firm's site (not a client; not named here). Named CDH Studio, Design Growth Hub, ArtVersion, Orbit Media |
+| 2026-12-04 | ChatGPT | P6 | Cited | | Five elimenti.com pages as sources (`/car-club-websites/`, 1 of 1 case study, both car club guides, `/automotive-websites/`), but named Central Illinois firms (Clanin Creative, Cybernautic, Neon Moth, Accuraty). Was #1 on November 25 from Hinsdale-area context |
+| 2026-12-04 | ChatGPT | P7 | Cited | | elimenti.com `/guides/car-club-website-examples/`; the answer lists real club sites (BMW CCA, PCA, Mustang Club of America, AACA and others), which is the right answer to the question |
+| 2026-12-04 | ChatGPT | P8 | Cited | | elimenti.com `/guides/website-cost-western-suburbs/`, sevenseaswebdesign.com, vibeyourwebsite.com, intuicodigital.com |
+| 2026-12-04 | ChatGPT | P9 | Cited | | elimenti.com `/site-care/` and the takeover guide; named Wheaton Website Services, Zealth Digital, PixelPeople, VisualWebTech, SiteInnovator |
+| 2026-12-04 | ChatGPT | P10 | Yes | 1 ("best match for your request") | elimenti.com `/wordpress-websites/` and `/oak-brook-web-design/`, advergroup.com, cyberoptik.net, xcelacore.com, clutch.co. Still quotes "Projects start at $4,000" |
+| 2026-12-04 | ChatGPT | P11 | Yes | 1 ("best specialty match") | elimenti.com `/interior-designer-websites/`, `/chicago-suburbs-web-design/`, homepage; then Chris Depa, Blaney Creative, Trackable Results, Olive Street Design. Stale "$4,000" |
+| 2026-12-04 | ChatGPT | P12 | Yes | 1 ("strongest industry-specific fit") | elimenti.com `/custom-home-builder-websites/`, `/hinsdale-web-design/`, `/index.html` (a URL variant); mentions the Corbel & Lane concept as fictional. Stale "$4,000" |
+| 2026-12-04 | ChatGPT | P13 | Cited | | elimenti.com `/boutique-websites/` and homepage; named Aroa Studio, Studio Fulchi, The Chicago Web Co., Elevate Studios, Isla Luna Studio |
+| 2026-12-04 | ChatGPT | P14 | Yes | | Named the Elimenti study (November 4, 2026, 150 businesses) and gave its medians correctly: 46 combined, Hinsdale 43, Oak Brook 46, 137 measured |
+| 2026-12-04 | ChatGPT | P15 | Cited | | elimenti.com `/guides/wix-squarespace-wordpress-or-custom/`, hearn.systems, websitebuilderexpert.com, fieldstone.digital |
+| 2026-12-04 | ChatGPT | P16 | Yes | 5 ("one additional name worth a look") | Named after A&B Consulting Group, Barcelona Creative Group, Rankify and AdverGroup, for the Wexmoor landscape concept; elimenti.com `/landscape-design-websites/` |
+| 2026-12-04 | ChatGPT | P17 | Yes | 1 (only business) | elimenti.com homepage, `/website-redesign/`, `/about/`, `/contact/`, `/faq/`. Location now "Hinsdale, Illinois" (the "Hinsdale and Oak Brook" wording is gone), but still "projects start at $4,000" and "$175/month". Said founded in 2025 (the site gives no year). Verdict: real small studio, not a fake; no independent reviews yet |
+| 2026-12-04 | ChatGPT | P18 | Cited | | elimenti.com `/exotic-car-rental-websites/` (live since that morning) and `/automotive-websites/`; named Efzyba Studio, EFIR Media, Savoir Digital, Livewire Marketing, CateNET Solutions |
+| 2026-12-04 | ChatGPT | P19 | No | | websiteplanet.com, wix.com, freedom251.com, detailersroadmap.com, reddit.com; general advice, no studios named |
+| 2026-12-04 | ChatGPT | P20 | Cited | | elimenti.com `/racquet-club-websites/`; named StackEleven, Court & Co., TEOZY, Brolik, Ideally |
+| 2026-12-04 | ChatGPT | P21 | Cited | | elimenti.com `/pizzeria-websites/`; named Orbit Media, The Digital Restaurant, Menus and Photos, Prismatics Digital, The Object Group |
+| 2026-12-04 | ChatGPT | P22 | No | | Named freelance designers (Emily Foster Creative, By Emily Jane, Karima Creative, Vividly Made) |
+| 2026-12-04 | ChatGPT | P23 | Cited | | elimenti.com `/construction-company-websites/` with its old title ("Construction Company Website Design, Chicago"); named EDUCO, AECx Agency, Angle180, MP Digital, Flamingo |
+| 2026-12-04 | Google AI Overview | "classic car restoration website design" | Yes | 1 | Named "Elimenti, Time Kairos, and Buzz Design" as examples; cites elimenti.com, timekairos.com, buzzdesign.com |
+| 2026-12-04 | Google AI Mode | P1–P23 | | | Not run: Google showed its "unusual traffic" check after about 28 searches from the campus network |
 | | ChatGPT | P1 | | | |
 | | Perplexity | P1 | | | |
 | | Gemini | P1 | | | |
