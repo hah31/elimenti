@@ -41,6 +41,8 @@ AEO = '2026-11-27'
 NICHE = '2026-12-03'
 # Pages added or changed in the December 4 volume-led pass (four industry pages, the construction examples guide).
 VOLUME = '2026-12-04'
+# Pages added or changed in the December 5 pass (five industry pages: fitness, coffee shops, daycares, food trucks, art galleries).
+TRADES = '2026-12-05'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -249,7 +251,8 @@ INDUSTRY_PAGES = ['/car-club-websites/', '/classic-car-club-websites/', '/car-sh
                   '/classic-car-restoration-websites/', '/classic-car-dealer-websites/', '/exotic-car-rental-websites/', '/race-team-websites/', '/car-detailing-websites/',
                   '/construction-company-websites/', '/custom-home-builder-websites/', '/interior-designer-websites/', '/landscape-design-websites/',
                   '/boutique-websites/', '/menswear-store-websites/', '/pizzeria-websites/', '/private-chef-websites/', '/catering-websites/',
-                  '/wedding-venue-websites/', '/racquet-club-websites/', '/equestrian-websites/', '/med-spa-websites/', '/calligrapher-websites/']
+                  '/wedding-venue-websites/', '/racquet-club-websites/', '/equestrian-websites/', '/med-spa-websites/', '/calligrapher-websites/',
+                  '/coffee-shop-websites/', '/food-truck-websites/', '/fitness-websites/', '/daycare-websites/', '/art-gallery-websites/']
 
 PAGES = [
     dict(path='/', file='index.html', lastmod=NICHE,
@@ -260,7 +263,7 @@ PAGES = [
          schema=[]),
 
     # Services
-    dict(path='/custom-websites/', file='custom-websites/index.html', lastmod=NICHE,
+    dict(path='/custom-websites/', file='custom-websites/index.html', lastmod=TRADES,
          title='Custom Website Design for Chicago Businesses | Elimenti',
          description='Custom-designed websites for independent businesses in Chicago and the suburbs, built on WordPress or custom-coded. Copywriting and basic SEO included.',
          crumbs=[('Custom websites', '/custom-websites/')],
@@ -303,13 +306,13 @@ PAGES = [
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/')],
          schema=[service('/chicago-suburbs-web-design/', 'Web design for Chicago\'s western suburbs',
                          'Websites for independent businesses across Chicago\'s western suburbs, built on WordPress or custom-coded.')]),
-    dict(path='/hinsdale-web-design/', file='hinsdale-web-design/index.html', lastmod=NICHE,
+    dict(path='/hinsdale-web-design/', file='hinsdale-web-design/index.html', lastmod=TRADES,
          title='Web Design in Hinsdale, IL | WordPress & Custom | Elimenti',
          description='Websites for Hinsdale boutiques, clinics, builders and firms, on WordPress or custom-coded, from a studio based in Hinsdale with real work in town.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Hinsdale', '/hinsdale-web-design/')],
          schema=[service('/hinsdale-web-design/', 'Web design in Hinsdale, IL',
                          'Websites for Hinsdale boutiques, clinics, builders and professional firms, built on WordPress or custom-coded.', area=[TOWN['Hinsdale']])]),
-    dict(path='/oak-brook-web-design/', file='oak-brook-web-design/index.html', lastmod=VOLUME,
+    dict(path='/oak-brook-web-design/', file='oak-brook-web-design/index.html', lastmod=TRADES,
          title='Web Designer in Oak Brook, IL | Elimenti',
          description='Websites for Oak Brook firms, clinics and shops, on WordPress or custom-coded, from a studio next door in Hinsdale.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Oak Brook', '/oak-brook-web-design/')],
@@ -322,7 +325,7 @@ PAGES = [
          crumbs=[('Industries', IND), ('Med spa websites', '/med-spa-websites/')],
          schema=[service('/med-spa-websites/', 'Med spa website design',
                          'Websites for med spas, built on WordPress or custom-coded: a page per treatment, booking links on every page, provider credentials and consent-based galleries.', audience='Med spas')]),
-    dict(path='/interior-designer-websites/', file='interior-designer-websites/index.html', lastmod=VOLUME,
+    dict(path='/interior-designer-websites/', file='interior-designer-websites/index.html', lastmod=TRADES,
          title='Website Design for Interior Designers | Elimenti',
          description='Website design for interior designers in Hinsdale, Western Springs and US-wide: project pages, a clear process and an inquiry form that qualifies.',
          crumbs=[('Industries', IND), ('Interior designer websites', '/interior-designer-websites/')],
@@ -401,7 +404,7 @@ PAGES = [
 
     # Niche expansion, added 2026-12-03. Google's results for these searches were mostly templates and
     # galleries (checked that day in a signed-in browser); construction was the exception. See seo/summary-2026-12-03.md.
-    dict(path='/industries/', file='industries/index.html', lastmod=VOLUME,
+    dict(path='/industries/', file='industries/index.html', lastmod=TRADES,
          title='Website Design by Industry | Elimenti',
          description='What a website has to do in each trade we design for, from car clubs and classic car dealers to contractors, pizzerias, med spas and racquet clubs.',
          crumbs=[('Industries', '/industries/')],
@@ -429,7 +432,7 @@ PAGES = [
          schema=[service('/race-team-websites/', 'Race team and driver website design',
                          'Websites for race teams, racing drivers and karting programs, built on WordPress or custom-coded: a partners page and downloadable media kit for sponsors, driver and crew bios, the season calendar and results by series, a report after every race weekend and a press page.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Race teams, racing drivers and karting programs')]),
-    dict(path='/racquet-club-websites/', file='racquet-club-websites/index.html', lastmod=VOLUME,
+    dict(path='/racquet-club-websites/', file='racquet-club-websites/index.html', lastmod=TRADES,
          title='Pickleball, Padel & Tennis Club Website Design | Elimenti',
          description='Websites for pickleball, padel and tennis clubs: court booking through the tool you use, memberships, programs, coaches and a first-visit page.',
          crumbs=[('Industries', IND), ('Racquet club websites', '/racquet-club-websites/')],
@@ -443,7 +446,7 @@ PAGES = [
          schema=[service('/construction-company-websites/', 'Construction company website design and care',
                          'Websites for commercial general contractors, construction managers and design-build firms, built on WordPress or custom-coded, or care for an existing site: a project portfolio by sector with a page per project, delivery methods, prequalification facts, subcontractor and careers pages.',
                          audience='Commercial general contractors and construction companies')]),
-    dict(path='/pizzeria-websites/', file='pizzeria-websites/index.html', lastmod=VOLUME,
+    dict(path='/pizzeria-websites/', file='pizzeria-websites/index.html', lastmod=TRADES,
          title='Pizzeria & Pizza Shop Website Design | Elimenti',
          description='Websites for independent pizzerias in Chicago, the suburbs and US-wide: ordering first, the menu as real text, delivery areas and catering orders.',
          crumbs=[('Industries', IND), ('Pizzeria websites', '/pizzeria-websites/')],
@@ -457,7 +460,7 @@ PAGES = [
          schema=[service('/private-chef-websites/', 'Private chef website design',
                          'Websites for private and personal chefs, built on WordPress or custom-coded: services and sample menus, the service area, how booking works and an inquiry form that asks about the date, guests, dietary needs and the kitchen.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Private and personal chefs')]),
-    dict(path='/calligrapher-websites/', file='calligrapher-websites/index.html', lastmod=VOLUME,
+    dict(path='/calligrapher-websites/', file='calligrapher-websites/index.html', lastmod=TRADES,
          title='Calligrapher Website Design | Elimenti',
          description='Websites for calligraphers and lettering artists, from the studio behind Aamineez Art\'s portfolio: work by type, lead times and one-tap inquiries.',
          crumbs=[('Industries', IND), ('Calligrapher websites', '/calligrapher-websites/')],
@@ -474,7 +477,7 @@ PAGES = [
          schema=[service('/car-detailing-websites/', 'Car detailing and ceramic coating website design',
                          'Websites for detailing studios, ceramic coating and paint protection film installers, mobile detailers and tint and wrap shops, built on WordPress or custom-coded: services grouped by result, prices by vehicle size, the products and warranties named, booking through the scheduling tool the shop already uses and before-and-after galleries.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Car detailing, ceramic coating and paint protection film businesses')]),
-    dict(path='/catering-websites/', file='catering-websites/index.html', lastmod=VOLUME,
+    dict(path='/catering-websites/', file='catering-websites/index.html', lastmod=TRADES,
          title='Catering Website Design, Chicago & US-Wide | Elimenti',
          description='Websites for caterers in Chicago, the suburbs and US-wide: a path for weddings, parties and offices, menus as real text and an inquiry ready to quote.',
          crumbs=[('Industries', IND), ('Catering websites', '/catering-websites/')],
@@ -495,6 +498,43 @@ PAGES = [
          schema=[service('/equestrian-websites/', 'Equestrian and horse farm website design',
                          'Websites for boarding barns, lesson programs, trainers and show stables, built on WordPress or custom-coded: what each kind of board includes, the facility with its measurements, lessons by level, waivers and agreements, horses for sale and a calendar of shows and clinics.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Boarding barns, riding schools and horse trainers')]),
+    # December 5 batch: trades with measurable hiring-intent searches and open Google results
+    # (seodata.dev, US; results pages checked December 5). See seo/summary-2026-12-05.md.
+    dict(path='/fitness-websites/', file='fitness-websites/index.html', lastmod=TRADES,
+         title='Gym, Fitness & Personal Trainer Website Design | Elimenti',
+         description='Websites for gyms, fitness studios and personal trainers: the first visit sold up front, the schedule from your booking software, membership terms in view.',
+         crumbs=[('Industries', IND), ('Fitness websites', '/fitness-websites/')],
+         schema=[service('/fitness-websites/', 'Gym, fitness studio and personal trainer website design',
+                         'Websites for independent gyms, boutique fitness studios and personal trainers, built on WordPress or custom-coded: the intro offer and first visit explained, the class schedule and sign-up embedded from the booking software the gym already uses, a page per class and per coach, and membership prices, renewal terms and cancellation stated plainly.',
+                         area=[{'@type': 'Country', 'name': 'United States'}], audience='Gyms, fitness studios and personal trainers')]),
+    dict(path='/coffee-shop-websites/', file='coffee-shop-websites/index.html', lastmod=TRADES,
+         title='Coffee Shop & Café Website Design | Elimenti',
+         description='Websites for coffee shops and cafés: hours that stay current, Order Ahead in one tap, a page per café, a seasonal menu and pages for events and wholesale.',
+         crumbs=[('Industries', IND), ('Coffee shop websites', '/coffee-shop-websites/')],
+         schema=[service('/coffee-shop-websites/', 'Coffee shop and café website design',
+                         'Websites for independent coffee shops and cafés, built on WordPress or custom-coded: today\'s hours and an Order Ahead button linked to the ordering system the café already uses, a page per location, a seasonal menu written as a page, and pages for event rentals, wholesale and office coffee.',
+                         area=[{'@type': 'Country', 'name': 'United States'}], audience='Coffee shops and cafés')]),
+    dict(path='/daycare-websites/', file='daycare-websites/index.html', lastmod=TRADES,
+         title='Daycare & Preschool Website Design | Elimenti',
+         description='Websites for daycares and preschools: ages, hours and tuition up front, licensing and ratios stated plainly, tours booked online and photos with consent.',
+         crumbs=[('Industries', IND), ('Daycare websites', '/daycare-websites/')],
+         schema=[service('/daycare-websites/', 'Daycare and preschool website design',
+                         'Websites for independent daycares, preschools and early learning centers, built on WordPress or custom-coded: ages, programs, hours and tuition, licensing with a link to the state lookup, child-to-staff ratios by room, tour booking and waitlists linked to the child care software the program already uses, and a photo policy based on parental consent.',
+                         area=[{'@type': 'Country', 'name': 'United States'}], audience='Daycares, preschools and early learning centers')]),
+    dict(path='/food-truck-websites/', file='food-truck-websites/index.html', lastmod=TRADES,
+         title='Food Truck Website Design, Chicago & US-Wide | Elimenti',
+         description='Websites for food trucks in Chicago, the suburbs and US-wide: this week\'s stops as text, an event booking form ready to quote, the menu typed out.',
+         crumbs=[('Industries', IND), ('Food truck websites', '/food-truck-websites/')],
+         schema=[service('/food-truck-websites/', 'Food truck website design',
+                         'Websites for food trucks and trailers, built on WordPress or custom-coded: the week\'s stops written as text and easy to change from a phone, an event booking form that collects what a quote needs, licenses and insurance stated plainly, the menu and a catering menu written as pages, and ordering through the truck\'s own system.',
+                         audience='Food trucks and mobile food vendors')]),
+    dict(path='/art-gallery-websites/', file='art-gallery-websites/index.html', lastmod=TRADES,
+         title='Art Gallery Website Design, Chicago & US-Wide | Elimenti',
+         description='Websites for art galleries, from the studio behind Aamineez Art: what\'s on now and next, an archive of past shows, artist pages and an inquiry per work.',
+         crumbs=[('Industries', IND), ('Art gallery websites', '/art-gallery-websites/')],
+         schema=[service('/art-gallery-websites/', 'Art gallery website design',
+                         'Websites for independent art galleries and art spaces, built on WordPress or custom-coded: current and forthcoming exhibitions with hours and addresses, an archive with a page per past exhibition, a page per artist with CV and selected works, an inquiry on every work, and pages for art fairs and viewing rooms.',
+                         audience='Art galleries')]),
 
     # Guides
     dict(path='/guides/', file='guides/index.html', lastmod=VOLUME,
@@ -655,7 +695,7 @@ PAGES = [
                             'Elimenti designed and custom-coded the website for 1 of 1 Car Club, a private, invitation-only Porsche club based in Chicago and Dallas.',
                             {'@type': 'Organization', 'name': '1 of 1 Car Club', 'url': 'https://1of1carclub.com/'},
                             ['/assets/img/work/1-of-1-car-club-desktop-1200.webp', '/assets/img/work/1-of-1-car-club-phone.webp'])]),
-    dict(path='/work/aamineez-art/', file='work/aamineez-art/index.html', lastmod=NICHE, nav='work',
+    dict(path='/work/aamineez-art/', file='work/aamineez-art/index.html', lastmod=TRADES, nav='work',
          title='Aamineez Art Portfolio Website Case Study | Elimenti',
          description='A full build: the custom-coded portfolio site Elimenti designed for Aamineez, an Arabic calligraphy artist, with a gallery and one-tap WhatsApp inquiries.',
          crumbs=[('Work', '/work/'), ('Aamineez Art', '/work/aamineez-art/')],
@@ -697,7 +737,7 @@ PAGES = [
                   'affiliation': {'@type': 'CollegeOrUniversity', 'name': 'University of Illinois Urbana-Champaign',
                                   'sameAs': 'https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign'},
                   'knowsAbout': ['Web design', 'WordPress', 'Copywriting', 'Website performance']}]),
-    dict(path='/faq/', file='faq/index.html', lastmod=VOLUME, nav='faq',
+    dict(path='/faq/', file='faq/index.html', lastmod=TRADES, nav='faq',
          title='Web Design FAQ: Cost, Timing, Ownership | Elimenti',
          description='What drives a website\'s cost, WordPress or custom-coded, who owns it and how updates work. Straight answers from Elimenti, a Hinsdale web design studio.',
          crumbs=[('FAQ', '/faq/')], schema=[]),

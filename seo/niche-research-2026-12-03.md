@@ -77,6 +77,16 @@ Looked up on seodata.dev (US, December 4); full table and the results-page pre-s
 - **Next batch candidates:** wineries (170, $11.45) and dance studios (110, $17.56), once Google's results are checked. Smaller: barbers (90), breweries (70), limousine services (50), art galleries (50, plus "gallery website design" 140).
 - **Existing pages:** "medical spa website design" (260, $51.91), "landscaping website design" and "website design for landscapers" (260 each, $18.52), "home builder website design" (260) and "website design for home builders" (210, $30.52) moved those pages' titles. "private chef website" (140) is people booking a chef, so that page wasn't retargeted.
 
+## December 5: the next batch
+
+Full table, with what ranked on Google that day, in `seo/summary-2026-12-05.md`.
+
+- **Built December 5:** gyms, fitness studios and personal trainers (`/fitness-websites/`; 210 "fitness website design", 170 "gym website design", 110 to 140 for the trainer phrasings), coffee shops and cafés (`/coffee-shop-websites/`; 110 plus three 90 to 110 variants), daycares and preschools (`/daycare-websites/`; 170), food trucks (`/food-truck-websites/`; 210 "websites for food trucks", 70 "food truck website design") and art galleries (`/art-gallery-websites/`; 50, plus a mixed 140 for "gallery website design").
+- **Set aside after Google:** wineries (four winery specialists) and dance studios (five specialists).
+- **Backlog:** breweries (70; two specialists and two platforms).
+- **Not checked, likely crowded:** electricians (390 to 480 at $25 to $45), property management (210 at $31.88), insurance agencies (320), financial advisors (170), dermatology (170 at $48.56), acupuncture (110; QiSites and acupuncture specialists show up in Brave's results), moving companies (110), martial arts and gymnastics (90 each; likely the same class-software specialists as dance), accountants (320 for "accountants website design").
+- **Not hiring intent:** "tattoo website design" (1,900) is people looking for tattoo designs.
+
 ## Backlog: good candidates for the next batch
 
 Ordered by how open Google looked and how well the trade fits, with the December 4 volumes.
@@ -108,6 +118,8 @@ Four or more specialist agencies already rank, or the trade buys from a platform
 | Artist portfolios, music schools, bakeries | Website builders own the results; owners build their own |
 | Coffee roasters | Online stores, which Elimenti doesn't build |
 | Bed and breakfasts | Hospitality software (Little Hotelier, Lodgify) |
+| Wineries | Wine Works, The Daylight Studio, VinAgency, NextGen Wine Marketing (Dec 5) |
+| Dance studios | Dance Studios Web Design, Studio of Dance, Resourceful Dance, My Best Studio, Redwood Productions (Dec 5) |
 
 ## Competitors running the same play
 
