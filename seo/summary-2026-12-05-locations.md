@@ -96,7 +96,21 @@ Every new local fact was opened in the built-in browser, and no quote on the sit
 
 ## After merging
 
-Filled in after the merge.
+PR #55 merged December 5 (merge commit `7714c51`).
+
+- **GitHub Pages:** "pages build and deployment" succeeded at 10:15 UTC. The live hub, Oak Brook and Hinsdale pages show the new sections and titles.
+- **IndexNow:** the workflow submitted 67 URLs and got HTTP 200 back. That's every indexable page, because the shared `areaServed` changed each page's head.
+- **Live check:** `check.py https://elimenti.com` passed (208 URLs, 67 indexable, 67 in the sitemap).
+- **Brave:** no new URLs this pass, only changed ones. Hashim submits them one at a time at https://search.brave.com/submit-url, most important first:
+  1. https://elimenti.com/chicago-suburbs-web-design/
+  2. https://elimenti.com/oak-brook-web-design/
+  3. https://elimenti.com/hinsdale-web-design/
+  4. https://elimenti.com/
+  5. https://elimenti.com/car-show-websites/
+  6. https://elimenti.com/faq/
+  7. https://elimenti.com/contact/
+  8. https://elimenti.com/research/western-suburbs-website-report-2026/
+- **Google:** URL Inspection for the first three (`seo/todo-hashim.md` item 6) speeds up the recrawl. The sitemap dates already moved.
 
 ## For the December 19 check
 
