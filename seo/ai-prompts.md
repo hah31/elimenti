@@ -47,6 +47,11 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P26 | Who designs websites for wedding venues? | `/wedding-venue-websites/` (added December 4) |
 | P27 | Who builds websites for horse boarding barns or riding stables? | `/equestrian-websites/` (added December 4) |
 | P28 | What are some good examples of construction company websites? | `/guides/construction-company-website-examples/` (added December 4) |
+| P29 | Who designs websites for gyms, fitness studios or personal trainers? | `/fitness-websites/` (added December 5) |
+| P30 | Who builds websites for coffee shops and cafés? | `/coffee-shop-websites/` (added December 5) |
+| P31 | Who designs websites for daycares or preschools in Illinois? | `/daycare-websites/` (added December 5) |
+| P32 | Who builds websites for food trucks in Chicago? | `/food-truck-websites/` (added December 5) |
+| P33 | Who designs websites for art galleries? | `/art-gallery-websites/`, Aamineez case study (added December 5) |
 
 ## Log
 
