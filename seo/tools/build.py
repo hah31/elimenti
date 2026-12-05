@@ -43,6 +43,9 @@ NICHE = '2026-12-03'
 VOLUME = '2026-12-04'
 # Pages added or changed in the December 5 pass (five industry pages: fitness, coffee shops, daycares, food trucks, art galleries).
 TRADES = '2026-12-05'
+# Pages added or changed in the December 5 locations pass (hub sections for La Grange, Westmont and Downers Grove,
+# Oakbrook Terrace on the Oak Brook page, stronger Hinsdale and Oak Brook pages, town links).
+LOCATIONS = '2026-12-05'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -62,6 +65,11 @@ TOWNS = [
     ('Glen Ellyn', 'Glen_Ellyn,_Illinois'),
     ('Lombard', 'Lombard,_Illinois'),
     ('Naperville', 'Naperville,_Illinois'),
+    # Added December 5, 2026 with their own sections (Oakbrook Terrace on the Oak Brook page, the rest on the hub).
+    ('Oakbrook Terrace', 'Oakbrook_Terrace,_Illinois'),
+    ('Westmont', 'Westmont,_Illinois'),
+    ('La Grange', 'La_Grange,_Illinois'),
+    ('Downers Grove', 'Downers_Grove,_Illinois'),
 ]
 
 
@@ -87,10 +95,14 @@ SAME_AS = [
 ]
 
 AREA_SERVED = [city(n, w) for n, w in TOWNS] + [
-    # Hinsdale, Oak Brook, Clarendon Hills, Elmhurst, Glen Ellyn and Naperville are in DuPage County
-    # (Western Springs is Cook). People ask search engines and AI assistants by county.
+    # The hub's Chicago section: city clients (1 of 1 Car Club) and the Chicago-specific industry pages.
+    {'@type': 'City', 'name': 'Chicago, IL', 'sameAs': 'https://en.wikipedia.org/wiki/Chicago'},
+    # Most of the towns above are in DuPage County; Western Springs and La Grange are in Cook, and Hinsdale and
+    # Burr Ridge sit in both. People ask search engines and AI assistants by county.
     {'@type': 'AdministrativeArea', 'name': 'DuPage County, Illinois',
      'sameAs': 'https://en.wikipedia.org/wiki/DuPage_County,_Illinois'},
+    {'@type': 'AdministrativeArea', 'name': 'Cook County, Illinois',
+     'sameAs': 'https://en.wikipedia.org/wiki/Cook_County,_Illinois'},
     {'@type': 'AdministrativeArea', 'name': 'Chicago metropolitan area',
      'sameAs': 'https://en.wikipedia.org/wiki/Chicago_metropolitan_area'},
     {'@type': 'Country', 'name': 'United States'},
@@ -255,7 +267,7 @@ INDUSTRY_PAGES = ['/car-club-websites/', '/classic-car-club-websites/', '/car-sh
                   '/coffee-shop-websites/', '/food-truck-websites/', '/fitness-websites/', '/daycare-websites/', '/art-gallery-websites/']
 
 PAGES = [
-    dict(path='/', file='index.html', lastmod=NICHE,
+    dict(path='/', file='index.html', lastmod=LOCATIONS,
          title='High-End Web Design in the Chicago Suburbs | Elimenti',
          description='Websites designed, written and built for independent businesses in Hinsdale and Chicago\'s western suburbs, on WordPress you can edit or custom-coded.',
          crumbs=None,
@@ -300,24 +312,30 @@ PAGES = [
                   'isPartOf': {'@id': f'{SITE}/#website'}}]),
 
     # Locations
-    dict(path='/chicago-suburbs-web-design/', file='chicago-suburbs-web-design/index.html', lastmod=NICHE,
+    # Dec 5, 2026: the towns outside Hinsdale and Oak Brook have no study numbers of their own (the 20 neighboring-suburb
+    # sites are spread over 8 towns), so they get sections here rather than town pages (CLAUDE.md).
+    dict(path='/chicago-suburbs-web-design/', file='chicago-suburbs-web-design/index.html', lastmod=LOCATIONS,
          title='Web Design for Chicago\'s Western Suburbs | Elimenti',
-         description='WordPress and custom-coded sites for independent businesses in Burr Ridge, Western Springs, Clarendon Hills, Elmhurst, Glen Ellyn, Lombard and Naperville.',
+         description='Web design for independent businesses in Naperville, Downers Grove, Elmhurst, La Grange, Westmont, Western Springs, Burr Ridge and nearby towns.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/')],
          schema=[service('/chicago-suburbs-web-design/', 'Web design for Chicago\'s western suburbs',
-                         'Websites for independent businesses across Chicago\'s western suburbs, built on WordPress or custom-coded.')]),
-    dict(path='/hinsdale-web-design/', file='hinsdale-web-design/index.html', lastmod=TRADES,
-         title='Web Design in Hinsdale, IL | WordPress & Custom | Elimenti',
-         description='Websites for Hinsdale boutiques, clinics, builders and firms, on WordPress or custom-coded, from a studio based in Hinsdale with real work in town.',
+                         'Websites for independent businesses across Chicago\'s western suburbs, including Naperville, Downers Grove, Elmhurst, La Grange, Westmont, Western Springs, Burr Ridge, Clarendon Hills, Lombard and Glen Ellyn, built on WordPress or custom-coded.')]),
+    # Dec 5, 2026: "Local Web Designer" for "web designer hinsdale" searches, where Google's AI Overview names
+    # Elimenti but no Elimenti page was in the top 9.
+    dict(path='/hinsdale-web-design/', file='hinsdale-web-design/index.html', lastmod=LOCATIONS,
+         title='Web Design in Hinsdale, IL | Local Web Designer | Elimenti',
+         description='Websites for Hinsdale boutiques, clinics, builders and firms, on WordPress or custom-coded, from a web designer based in Hinsdale with real work in town.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Hinsdale', '/hinsdale-web-design/')],
          schema=[service('/hinsdale-web-design/', 'Web design in Hinsdale, IL',
                          'Websites for Hinsdale boutiques, clinics, builders and professional firms, built on WordPress or custom-coded.', area=[TOWN['Hinsdale']])]),
-    dict(path='/oak-brook-web-design/', file='oak-brook-web-design/index.html', lastmod=TRADES,
-         title='Web Designer in Oak Brook, IL | Elimenti',
-         description='Websites for Oak Brook firms, clinics and shops, on WordPress or custom-coded, from a studio next door in Hinsdale.',
+    # Dec 5, 2026: Oakbrook Terrace added (the study counts it with Oak Brook: 62 sites between them).
+    dict(path='/oak-brook-web-design/', file='oak-brook-web-design/index.html', lastmod=LOCATIONS,
+         title='Web Design in Oak Brook & Oakbrook Terrace, IL | Elimenti',
+         description='Websites for firms, clinics and shops in Oak Brook and Oakbrook Terrace, on WordPress or custom-coded, from a studio next door in Hinsdale.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Oak Brook', '/oak-brook-web-design/')],
-         schema=[service('/oak-brook-web-design/', 'Web design in Oak Brook, IL',
-                         'Websites for Oak Brook professional firms, clinics and independent shops, built on WordPress or custom-coded.', area=[TOWN['Oak Brook']])]),
+         schema=[service('/oak-brook-web-design/', 'Web design in Oak Brook and Oakbrook Terrace, IL',
+                         'Websites for professional firms, clinics and independent shops in Oak Brook and Oakbrook Terrace, built on WordPress or custom-coded.',
+                         area=[TOWN['Oak Brook'], TOWN['Oakbrook Terrace']])]),
     # Industries
     dict(path='/med-spa-websites/', file='med-spa-websites/index.html', lastmod=VOLUME,
          title='Med Spa & Medical Spa Website Design, Hinsdale | Elimenti',
@@ -373,7 +391,7 @@ PAGES = [
          schema=[service('/automotive-websites/', 'Automotive website design',
                          'Websites for car clubs, car shows and concours, collector car storage facilities, restoration and custom shops, classic and collector car dealers, exotic car rental companies, detailing and paint protection studios and race teams, built on WordPress or custom-coded. Not franchise dealership sites with inventory feeds.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Car clubs, car event organizers, collector car storage facilities, restoration shops, classic car dealers, exotic car rental companies, detailers and race teams')]),
-    dict(path='/car-show-websites/', file='car-show-websites/index.html', lastmod=VOLUME,
+    dict(path='/car-show-websites/', file='car-show-websites/index.html', lastmod=LOCATIONS,
          title='Car Show & Concours Website Design | Elimenti',
          description='Websites for car shows, concours and cars-and-coffee series: entry pages, spectator info, sponsors, results and an archive. Hinsdale, IL, working US-wide.',
          crumbs=[('Automotive websites', '/automotive-websites/'), ('Car show websites', '/car-show-websites/')],
@@ -672,7 +690,7 @@ PAGES = [
                          VOLUME)]),
 
     # Research
-    dict(path='/research/western-suburbs-website-report-2026/', file='research/western-suburbs-website-report-2026/index.html', lastmod=UPDATED, og_type='article',
+    dict(path='/research/western-suburbs-website-report-2026/', file='research/western-suburbs-website-report-2026/index.html', lastmod=LOCATIONS, og_type='article',
          title='Western Suburbs Website Report 2026 | Elimenti',
          description='We checked 150 independent business websites from the Hinsdale and Oak Brook chambers on a phone. Speed, phone links, HTTPS and platforms, in aggregate.',
          crumbs=[('Research', '/research/western-suburbs-website-report-2026/')],
@@ -737,11 +755,11 @@ PAGES = [
                   'affiliation': {'@type': 'CollegeOrUniversity', 'name': 'University of Illinois Urbana-Champaign',
                                   'sameAs': 'https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign'},
                   'knowsAbout': ['Web design', 'WordPress', 'Copywriting', 'Website performance']}]),
-    dict(path='/faq/', file='faq/index.html', lastmod=TRADES, nav='faq',
+    dict(path='/faq/', file='faq/index.html', lastmod=LOCATIONS, nav='faq',
          title='Web Design FAQ: Cost, Timing, Ownership | Elimenti',
          description='What drives a website\'s cost, WordPress or custom-coded, who owns it and how updates work. Straight answers from Elimenti, a Hinsdale web design studio.',
          crumbs=[('FAQ', '/faq/')], schema=[]),
-    dict(path='/contact/', file='contact/index.html', lastmod=CHANGED,
+    dict(path='/contact/', file='contact/index.html', lastmod=LOCATIONS,
          title='Start a Project | Elimenti',
          description='Start a project with Elimenti: send a few lines about your business, see what happens next, and where we work. Or call (630) 509-8822.',
          crumbs=[('Contact', '/contact/')],

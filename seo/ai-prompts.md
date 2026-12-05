@@ -52,6 +52,11 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P31 | Who designs websites for daycares or preschools in Illinois? | `/daycare-websites/` (added December 5) |
 | P32 | Who builds websites for food trucks in Chicago? | `/food-truck-websites/` (added December 5) |
 | P33 | Who designs websites for art galleries? | `/art-gallery-websites/`, Aamineez case study (added December 5) |
+| P34 | Who's a good web designer near Naperville? | `/chicago-suburbs-web-design/#naperville` (locations pass, December 5) |
+| P35 | I own a restaurant in La Grange, IL. Who can build our website? | `/chicago-suburbs-web-design/#la-grange`, café and pizzeria pages (December 5) |
+| P36 | Web designer for a car detailing shop near Westmont, IL | `/chicago-suburbs-web-design/#westmont`, `/car-detailing-websites/` (December 5) |
+| P37 | Who are the best web designers in Oak Brook or Oakbrook Terrace? | `/oak-brook-web-design/` with its new Oakbrook Terrace section and FAQ (December 5) |
+| P38 | Website designer near Downers Grove for a small business | `/chicago-suburbs-web-design/#downers-grove` (December 5) |
 
 ## Log
 
@@ -101,6 +106,12 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-12-04 | Google AI Mode | P17 | Yes | 1 (only business) | "A real, small web design studio based in Hinsdale, Illinois"; current facts only (no prices, no Oak Brook); cites elimenti.com homepage, About, privacy page and Yelp, which supplied the Step One Sites history |
 | 2026-12-04 | Google AI Mode | P4 | No | | Built from the map pack and med spa specialists: brdmediallc.org, officite.com, medspamarketingportal.com, flamingoagency.com, advergroup.com, olivestreetdesign.com, chrisdepa.com, webtonic.io, medmindmarketing.com |
 | 2026-12-04 | Google AI Mode | other prompts | | | Not run this pass: Google's "unusual traffic" check blocked searches from the campus network for about two hours, so the rest wait for the next check |
+| 2026-12-05 | Google AI Overview | "web design hinsdale il" | Yes | 3 | New since November 27, when it came only from the map pack. Leads with Rankify (map listing), then "Other Hinsdale & Local Options": Hinsdale Web Design, then Elimenti ("builds editable WordPress and custom-coded sites for independent businesses"), then Weblinx; Chris Depa and AdverGroup as nearby. Organic: #7 homepage |
+| 2026-12-05 | Google AI Overview | "web designer hinsdale" | Yes | 2 | "You can also check out Elimenti for independent business websites in the western suburbs", after Rankify. No Elimenti page in the organic top 9 |
+| 2026-12-05 | Google AI Overview | "web design western suburbs chicago" | Yes | | Listed in the comparison under CyberOptik, Olive Street Design, AdverGroup, Chris Depa, Blackbird Digital and SEOLEVELUP: "Elimenti, Hinsdale, IL", web design, copywriting and development for independent businesses. Organic: #1 homepage |
+| 2026-12-05 | Google AI Overview | "web design oak brook il" / "web designer oak brook" | No | | AdverGroup, SEOLEVELUP, Olive Street Design. Yelp's Oak Brook list (organic) names Elimenti in its snippet |
+| 2026-12-05 | Google AI Overview | "web design naperville" | No | | LislDesign, Blackbird Digital, Naper Design |
+| 2026-12-05 | Google AI Overview | "website designer near hinsdale" | No | | Rankify, AdverGroup, Chris Depa |
 | | ChatGPT | P1 | | | |
 | | Perplexity | P1 | | | |
 | | Gemini | P1 | | | |
