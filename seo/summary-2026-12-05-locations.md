@@ -112,6 +112,40 @@ PR #55 merged December 5 (merge commit `7714c51`).
   8. https://elimenti.com/research/western-suburbs-website-report-2026/
 - **Google:** URL Inspection for the first three (`seo/todo-hashim.md` item 6) speeds up the recrawl. The sitemap dates already moved.
 
+## Brave submissions, December 6
+
+All 23 URLs still waiting from the December 4, December 5 and locations passes went into https://search.brave.com/submit-url, one at a time, from the built-in browser on Hashim's laptop. That's the 10 left over on December 4, the five December 5 trade pages plus `/industries/` (also on the December 4 list, so it went in once), and the eight above. They went in between about 10:45 and 11:12 p.m. Central (04:45 to 05:12 UTC, December 7).
+
+How it ran: the form reloaded fresh for each URL. After typing, the Submit button stays disabled for about 8 seconds while the page runs its own check. It was clicked only once it was enabled. From the fourth URL on, a "Verifying you're a human being" step ran after the click and cleared by itself within a few seconds, with no input. Submissions were about 60 to 70 seconds apart. Every one showed "Success. Thank you for your submission." The form never stalled, unlike the two quick submissions on December 4.
+
+Order submitted (new pages first):
+
+1. https://elimenti.com/wedding-venue-websites/
+2. https://elimenti.com/equestrian-websites/
+3. https://elimenti.com/guides/construction-company-website-examples/
+4. https://elimenti.com/fitness-websites/
+5. https://elimenti.com/coffee-shop-websites/
+6. https://elimenti.com/daycare-websites/
+7. https://elimenti.com/food-truck-websites/
+8. https://elimenti.com/art-gallery-websites/
+9. https://elimenti.com/industries/
+10. https://elimenti.com/chicago-suburbs-web-design/
+11. https://elimenti.com/oak-brook-web-design/
+12. https://elimenti.com/hinsdale-web-design/
+13. https://elimenti.com/
+14. https://elimenti.com/automotive-websites/
+15. https://elimenti.com/med-spa-websites/
+16. https://elimenti.com/landscape-design-websites/
+17. https://elimenti.com/custom-home-builder-websites/
+18. https://elimenti.com/interior-designer-websites/
+19. https://elimenti.com/construction-company-websites/
+20. https://elimenti.com/car-show-websites/
+21. https://elimenti.com/faq/
+22. https://elimenti.com/contact/
+23. https://elimenti.com/research/western-suburbs-website-report-2026/
+
+With the two from December 4 (`/car-detailing-websites/` and `/catering-websites/`), every new or changed URL from the December 4 and 5 passes has now been submitted to Brave. "Thank you" means Brave took the request, not that it has recrawled the page. Check at the December 19 review whether Brave shows the current titles. `seo/todo-hashim.md` item 6 used to say Brave got all the December 4 pages on December 4. That was wrong and is now fixed.
+
 ## For the December 19 check
 
 - Google: the searches above again, plus "web design oakbrook terrace", "web design westmont il" and "web design la grange il" now that those towns have sections. Keep the 15-second spacing.
