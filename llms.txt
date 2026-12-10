@@ -65,7 +65,7 @@ Key facts:
 - [Web Design Work and Case Studies](https://elimenti.com/work/): Elimenti case studies: a Porsche club website, a calligraphy portfolio, targeted edits for a Hinsdale boutique and site care for a Lombard contractor.
 - [1 of 1 Car Club Website Case Study](https://elimenti.com/work/1-of-1-car-club/): How Elimenti designed and custom-coded the website for 1 of 1 Car Club, a private, invitation-only Porsche club based in Chicago and Dallas.
 - [Aamineez Art Portfolio Website Case Study](https://elimenti.com/work/aamineez-art/): A full build: the custom-coded portfolio site Elimenti designed for Aamineez, an Arabic calligraphy artist, with a gallery and one-tap WhatsApp inquiries.
-- [Burdi Clothing Website Edits Case Study, Hinsdale](https://elimenti.com/work/burdi-clothing/): Elimenti makes targeted edits to Burdi Clothing's existing WordPress site in Hinsdale, including event pages for its charity car shows, live weeks ahead.
+- [Burdi Clothing Website Edits Case Study, Hinsdale](https://elimenti.com/work/burdi-clothing/): Elimenti makes targeted edits to Burdi Clothing's existing WordPress site in Hinsdale, including the pages for its charity car shows and a book signing.
 - [ABN Construction Group Website Care Case Study](https://elimenti.com/work/abn-construction-group/): How Elimenti keeps ABN Construction Group's WordPress site current: eight new project pages with facts and write-ups, and an automotive category.
 
 ## Guides
