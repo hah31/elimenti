@@ -90,8 +90,8 @@ Add the December 3 pages too: https://elimenti.com/industries/, then the eight i
 
 The December 10 pass (`seo/summary-2026-12-10.md`) used only what's public on the clients' sites. These would add proof nobody else can copy. Nothing was invented in their place.
 
-1. **Burdi:** which other pages on burdiclothing.com are yours. Book Signing with Bart Kuykens, Father's Day 2025 and Toys for Tots 2025 all show March 2026 post dates. Also: whether you'll do a Toys for Tots 2026 page, whether the store would give a one- or two-sentence quote for the case study, and a photo from one of the car shows the store is fine publishing.
+1. **Burdi:** answered December 10. All four event pages are yours (now on the case study), and the winter car show photo is up. Still open: whether the store would give a one- or two-sentence quote.
 2. **ABN:** whether ABN would give a short quote for the case study, and whether a before-and-after of the homepage project showcase can be shown.
-3. **1 of 1 Car Club:** any photo of the club's cars or an event that's cleared for use, and the month the site launched.
-4. **Red Devils Garage:** photos from the 200-car charity meet, for the car club pages.
+3. **1 of 1 Car Club:** Hashim is leaving this one alone. Don't ask again.
+4. **Red Devils Garage:** answered December 10. A meet photo is on `/car-club-websites/` with the plates blurred.
 5. **Indexing (optional, adds to item 6):** https://elimenti.com/guides/construction-company-website-examples/, https://elimenti.com/guides/car-club-website-builders/, https://elimenti.com/guides/car-club-website-examples/, https://elimenti.com/car-club-websites/, https://elimenti.com/work/abn-construction-group/, https://elimenti.com/work/burdi-clothing/, https://elimenti.com/menswear-store-websites/. Brave's submit form needs them one at a time.
