@@ -46,6 +46,8 @@ TRADES = '2026-12-05'
 # Pages added or changed in the December 5 locations pass (hub sections for La Grange, Westmont and Downers Grove,
 # Oakbrook Terrace on the Oak Brook page, stronger Hinsdale and Oak Brook pages, town links).
 LOCATIONS = '2026-12-05'
+# Strengthening pass on the pages that already rank: car clubs, construction, menswear. See seo/summary-2026-12-10.md.
+BOOST = '2026-12-10'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -211,6 +213,19 @@ def article(path, headline, description, published, modified=None):
     }
 
 
+def examples_list(path, name, items):
+    """The sites a guide reviews, in page order (unranked). Client entries stay out."""
+    return {
+        '@type': 'ItemList',
+        '@id': f'{SITE}{path}#examples',
+        'name': name,
+        'numberOfItems': len(items),
+        'itemListOrder': 'https://schema.org/ItemListUnordered',
+        'itemListElement': [{'@type': 'ListItem', 'position': i, 'item': {'@type': 'Organization', 'name': n, 'url': u}}
+                            for i, (n, u) in enumerate(items, 1)],
+    }
+
+
 TOWN = {n: city(n, w) for n, w in TOWNS}
 
 RESEARCH_PATH = '/research/western-suburbs-website-report-2026/'
@@ -329,7 +344,7 @@ PAGES = [
          schema=[service('/hinsdale-web-design/', 'Web design in Hinsdale, IL',
                          'Websites for Hinsdale boutiques, clinics, builders and professional firms, built on WordPress or custom-coded.', area=[TOWN['Hinsdale']])]),
     # Dec 5, 2026: Oakbrook Terrace added (the study counts it with Oak Brook: 62 sites between them).
-    dict(path='/oak-brook-web-design/', file='oak-brook-web-design/index.html', lastmod=LOCATIONS,
+    dict(path='/oak-brook-web-design/', file='oak-brook-web-design/index.html', lastmod=BOOST,
          title='Web Design in Oak Brook & Oakbrook Terrace, IL | Elimenti',
          description='Websites for firms, clinics and shops in Oak Brook and Oakbrook Terrace, on WordPress or custom-coded, from a studio next door in Hinsdale.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Oak Brook', '/oak-brook-web-design/')],
@@ -367,8 +382,8 @@ PAGES = [
          crumbs=[('Industries', IND), ('Boutique websites', '/boutique-websites/')],
          schema=[service('/boutique-websites/', 'Boutique website design',
                          'Websites for independent boutiques, showrooms and specialty shops, built on WordPress or custom-coded.', audience='Independent boutiques and showrooms')]),
-    dict(path='/car-club-websites/', file='car-club-websites/index.html', lastmod=VOLUME,
-         title='Car Club Website Design | Elimenti',
+    dict(path='/car-club-websites/', file='car-club-websites/index.html', lastmod=BOOST,
+         title='Car Club Website Design: Private & Modern Clubs | Elimenti',
          description='Websites for private car clubs and automotive groups, from the studio behind 1 of 1 Car Club\'s site. Based in Hinsdale, IL, working US-wide.',
          crumbs=[('Industries', IND), ('Car club websites', '/car-club-websites/')],
          schema=[service('/car-club-websites/', 'Car club website design',
@@ -412,12 +427,12 @@ PAGES = [
          schema=[service('/classic-car-restoration-websites/', 'Classic car restoration shop website design',
                          'Websites for classic car restoration shops, restomod and hot rod builders and marque specialists, built on WordPress or custom-coded: a page for every build documented by stage, services by discipline and an inquiry form that takes photos of the car.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Classic car restoration and custom shops')]),
-    dict(path='/menswear-store-websites/', file='menswear-store-websites/index.html', lastmod=NEW,
-         title='Menswear Store & Tailor Website Design | Elimenti',
-         description='Website design for independent menswear stores, haberdashers and custom tailors: brands, trunk shows, made-to-measure and appointments. Hinsdale, IL.',
+    dict(path='/menswear-store-websites/', file='menswear-store-websites/index.html', lastmod=BOOST,
+         title='Menswear Boutique & Tailor Website Design | Elimenti',
+         description='Website design for independent menswear boutiques, haberdashers and custom tailors: brands, trunk shows, made-to-measure and appointments. Hinsdale, IL.',
          crumbs=[('Industries', IND), ('Menswear store websites', '/menswear-store-websites/')],
          schema=[service('/menswear-store-websites/', 'Menswear store website design',
-                         'Websites for independent menswear stores, haberdashers and custom tailors, built on WordPress or custom-coded: brands, trunk shows, made-to-measure and appointment requests, linked to the store\'s existing online shop.',
+                         'Websites for independent menswear stores and boutiques, haberdashers and custom tailors, built on WordPress or custom-coded: brands, trunk shows and event pages, made-to-measure and appointment requests, linked to the store\'s existing online shop.',
                          audience='Independent menswear stores and tailors')]),
 
     # Niche expansion, added 2026-12-03. Google's results for these searches were mostly templates and
@@ -457,7 +472,7 @@ PAGES = [
          schema=[service('/racquet-club-websites/', 'Pickleball, padel and tennis club website design',
                          'Websites for pickleball, padel and tennis clubs, built on WordPress or custom-coded: court booking through the tool the club already uses, membership tiers, programs, coaches, the facility and a first-visit page.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Pickleball, padel and tennis clubs')]),
-    dict(path='/construction-company-websites/', file='construction-company-websites/index.html', lastmod=VOLUME,
+    dict(path='/construction-company-websites/', file='construction-company-websites/index.html', lastmod=BOOST,
          title='Contractor & Construction Website Design, Chicago | Elimenti',
          description='Websites for commercial contractors in Chicago and the suburbs: projects by sector, delivery methods, prequalification facts and a portfolio kept current.',
          crumbs=[('Industries', IND), ('Construction company websites', '/construction-company-websites/')],
@@ -555,7 +570,7 @@ PAGES = [
                          audience='Art galleries')]),
 
     # Guides
-    dict(path='/guides/', file='guides/index.html', lastmod=VOLUME,
+    dict(path='/guides/', file='guides/index.html', lastmod=BOOST,
          title='Website Guides for Business Owners | Elimenti',
          description='Plain-English website guides for independent business owners, grouped by question: cost, timing, platforms, hiring, redesigns and local search.',
          crumbs=[('Guides', '/guides/')],
@@ -659,35 +674,62 @@ PAGES = [
                          'Local SEO for an independent boutique: your Google Business Profile, reviews, the pages worth having and the small website fixes that make the phone ring.',
                          TODAY)]),
 
-    dict(path='/guides/car-club-website-examples/', file='guides/car-club-website-examples/index.html', lastmod=AEO, og_type='article',
-         title='Car Club Website Examples: What Works and Why | Elimenti',
-         description='Real car club websites, from marque clubs to invitation-only ones: what each does well, one thing it misses, and what your club\'s site needs.',
+    dict(path='/guides/car-club-website-examples/', file='guides/car-club-website-examples/index.html', lastmod=BOOST, og_type='article',
+         title='Car Club Website Examples: 10 Real Club Sites | Elimenti',
+         description='Ten real car club websites, from the Porsche Club of America to invitation-only clubs: what each does well and one thing it misses. Checked Dec 10, 2026.',
          crumbs=[('Guides', '/guides/'), ('Car club website examples', '/guides/car-club-website-examples/')],
          schema=[article('/guides/car-club-website-examples/', 'Car club website examples: what real club sites get right',
-                         'Real car club websites, from national marque clubs to local chapters and invitation-based clubs: what each does well, one thing it misses, and what a club site needs.',
-                         UPDATED, CHANGED)]),
+                         'Ten real car club websites, from national marque clubs to local chapters and invitation-based clubs: what each does well, one thing it misses, and what a club site needs. Rechecked December 10, 2026.',
+                         UPDATED, BOOST),
+                 examples_list('/guides/car-club-website-examples/', 'Car club websites reviewed in this guide', [
+                     ('Porsche Club of America', 'https://www.pca.org/'),
+                     ('Cadillac & LaSalle Club', 'https://cadillaclasalleclub.org/'),
+                     ('Shelby American Automobile Club', 'https://www.saac.com/'),
+                     ("The Ferrari Owners' Club of Great Britain", 'https://www.ferrariownersclub.co.uk/'),
+                     ('Mustang Club of America', 'https://www.mustang.org/'),
+                     ('Windy City BMW Chapter, BMW Car Club of America', 'https://windycitybmw.org/'),
+                     ('Chicago Corvette Club', 'https://www.chicagocorvetteclub.com/'),
+                     ('Fast Lane Drive', 'https://fastlanedrive.com/'),
+                     ('Supercar Owners Circle', 'https://www.supercarownerscircle.com/'),
+                 ])]),
 
-    dict(path='/guides/car-club-website-builders/', file='guides/car-club-website-builders/index.html', lastmod=AEO, og_type='article',
-         title='Car Club Website Builders & Software Compared | Elimenti',
-         description='Car club website builders and membership software compared: published prices for RumbleSeat, Middletwin, WildApricot and more, and which fits your club.',
+    dict(path='/guides/car-club-website-builders/', file='guides/car-club-website-builders/index.html', lastmod=BOOST, og_type='article',
+         title='Car Club Website Builders Compared: 2026 Prices | Elimenti',
+         description='Car club website builders and membership software compared: RumbleSeat, Middletwin, WildApricot and more, with prices rechecked Dec 10, 2026.',
          crumbs=[('Guides', '/guides/'), ('Car club website builders', '/guides/car-club-website-builders/')],
          schema=[article('/guides/car-club-website-builders/', 'Car club website builders and membership software, compared',
-                         'Ten ways to put a car club online, from club platforms like RumbleSeat and Middletwin to WordPress with a membership plugin: published prices, what each handles, and which kind of club each suits.',
-                         NEW)]),
-    dict(path='/guides/car-show-website-examples/', file='guides/car-show-website-examples/index.html', lastmod=AEO, og_type='article',
+                         'Eleven ways to put a car club online, from club platforms like RumbleSeat and Middletwin to WordPress with a membership plugin: published prices rechecked December 10, 2026, what each handles, and which kind of club each suits.',
+                         NEW, BOOST)]),
+    dict(path='/guides/car-show-website-examples/', file='guides/car-show-website-examples/index.html', lastmod=BOOST, og_type='article',
          title='Car Show Website Examples: 7 Real Event Sites | Elimenti',
          description='Seven real car show and concours websites, from Pebble Beach to a Hinsdale cars-and-coffee: what each does well and one thing it misses. Checked Nov 2026.',
          crumbs=[('Guides', '/guides/'), ('Car show website examples', '/guides/car-show-website-examples/')],
          schema=[article('/guides/car-show-website-examples/', 'Car show website examples: what real event sites get right',
                          'Seven real car show, concours and cars-and-coffee websites, grouped by size, with what each does well and one fair miss. Checked November 18, 2026.',
                          NEW)]),
-    dict(path='/guides/construction-company-website-examples/', file='guides/construction-company-website-examples/index.html', lastmod=VOLUME, og_type='article',
-         title='Best Construction Company Websites: 6 Examples | Elimenti',
-         description='Six real general contractor websites, from Pepper and Power to Mortenson: what each does well for owners, subs and recruits. Checked December 4, 2026.',
+    dict(path='/guides/construction-company-website-examples/', file='guides/construction-company-website-examples/index.html', lastmod=BOOST, og_type='article',
+         title='Best Construction Company Websites: 14 Examples | Elimenti',
+         description='Fourteen real general contractor websites, from Pepper and Walsh to Mortenson: what each does well for owners, subs and recruits. Checked December 2026.',
          crumbs=[('Guides', '/guides/'), ('Construction website examples', '/guides/construction-company-website-examples/')],
-         schema=[article('/guides/construction-company-website-examples/', 'Construction company website examples: what six contractor sites get right',
-                         'Six real general contractor websites, from Pepper and Power to Mortenson: what each does well for owners, subcontractors and job seekers, and where we saw a gap.',
-                         VOLUME)]),
+         schema=[article('/guides/construction-company-website-examples/', 'Construction company website examples: what 14 contractor sites get right',
+                         'Fourteen real general contractor websites, from Pepper and Walsh to Mortenson: what each does well for owners, subcontractors and job seekers, and where we saw a gap.',
+                         VOLUME, BOOST),
+                 examples_list('/guides/construction-company-website-examples/', 'Construction company websites reviewed in this guide', [
+                     ('Pepper Construction', 'https://www.pepperconstruction.com/'),
+                     ('Power Construction', 'https://www.powerconstruction.net/'),
+                     ('Walsh Group', 'https://www.walshgroup.com/'),
+                     ('Skender', 'https://www.skender.com/'),
+                     ('Krusinski Construction Company', 'https://www.krusinski.com/'),
+                     ('Leopardo', 'https://leopardo.com/'),
+                     ('McHugh Construction', 'https://mchughconstruction.com/'),
+                     ('Novak Construction', 'https://www.novakconstruction.com/'),
+                     ('Summit Design + Build', 'https://summitdb.com/'),
+                     ('Henry Bros. Co.', 'https://www.henrybros.com/'),
+                     ('Clayco', 'https://claycorp.com/'),
+                     ('ARCO/Murray', 'https://www.arcomurray.com/'),
+                     ('FCL Builders', 'https://fclbuilders.com/'),
+                     ('Mortenson', 'https://www.mortenson.com/'),
+                 ])]),
 
     # Research
     dict(path='/research/western-suburbs-website-report-2026/', file='research/western-suburbs-website-report-2026/index.html', lastmod=LOCATIONS, og_type='article',
@@ -705,7 +747,7 @@ PAGES = [
                   'isPartOf': {'@id': f'{SITE}/#website'},
                   'hasPart': [{'@id': f'{SITE}/work/{s}/#case-study'} for s in
                               ('1-of-1-car-club', 'aamineez-art', 'burdi-clothing', 'abn-construction-group')]}]),
-    dict(path='/work/1-of-1-car-club/', file='work/1-of-1-car-club/index.html', lastmod=NICHE, nav='work',
+    dict(path='/work/1-of-1-car-club/', file='work/1-of-1-car-club/index.html', lastmod=BOOST, nav='work',
          title='1 of 1 Car Club Website Case Study | Elimenti',
          description='How Elimenti designed and custom-coded the website for 1 of 1 Car Club, a private, invitation-only Porsche club based in Chicago and Dallas.',
          crumbs=[('Work', '/work/'), ('1 of 1 Car Club', '/work/1-of-1-car-club/')],
@@ -721,21 +763,21 @@ PAGES = [
                             'A full build: the custom-coded portfolio site Elimenti designed and built for Aamineez, an Arabic calligraphy artist.',
                             {'@type': 'Person', 'name': 'Aamineez', 'url': 'https://aamineez.art/'},
                             ['/assets/img/work/aamineez-art-desktop-1200.webp', '/assets/img/work/aamineez-art-phone.webp'])]),
-    dict(path='/work/burdi-clothing/', file='work/burdi-clothing/index.html', lastmod=NEW, nav='work',
-         title='Burdi Clothing Website Edits, Hinsdale IL | Elimenti',
-         description='Elimenti makes targeted edits to the existing website of Burdi Clothing (Burdi European Boutique) in Hinsdale, including event pages for its car shows.',
+    dict(path='/work/burdi-clothing/', file='work/burdi-clothing/index.html', lastmod=BOOST, nav='work',
+         title='Burdi Clothing Website Edits Case Study, Hinsdale | Elimenti',
+         description='Elimenti makes targeted edits to Burdi Clothing\'s existing WordPress site in Hinsdale, including event pages for its charity car shows, live weeks ahead.',
          crumbs=[('Work', '/work/'), ('Burdi Clothing', '/work/burdi-clothing/')],
          schema=[case_study('/work/burdi-clothing/', 'Burdi Clothing: targeted website edits',
-                            'Elimenti makes targeted edits to the existing website of Burdi Clothing (Burdi European Boutique Inc.) in Hinsdale, including event pages for its car shows.',
+                            'Elimenti makes targeted edits to the existing WordPress site of Burdi Clothing (Burdi European Boutique Inc.) in Hinsdale, including event pages for its charity car shows, published weeks before each show.',
                             {'@type': 'ClothingStore', 'name': 'Burdi Clothing', 'legalName': 'Burdi European Boutique Inc.', 'url': 'https://burdiclothing.com/',
                              'address': {'@type': 'PostalAddress', 'addressLocality': 'Hinsdale', 'addressRegion': 'IL', 'addressCountry': 'US'}},
                             ['/assets/img/work/burdi-clothing-desktop-1200.webp', '/assets/img/work/burdi-clothing-phone.webp'])]),
-    dict(path='/work/abn-construction-group/', file='work/abn-construction-group/index.html', lastmod=VOLUME, nav='work',
-         title='ABN Construction Website Care, Lombard IL | Elimenti',
-         description='Elimenti maintains and edits ABN Construction Group\'s existing WordPress site for the Lombard general contractor, including eight new project pages.',
+    dict(path='/work/abn-construction-group/', file='work/abn-construction-group/index.html', lastmod=BOOST, nav='work',
+         title='ABN Construction Group Website Care Case Study | Elimenti',
+         description='How Elimenti keeps ABN Construction Group\'s WordPress site current: eight new project pages with facts and write-ups, and an automotive category.',
          crumbs=[('Work', '/work/'), ('ABN Construction Group', '/work/abn-construction-group/')],
          schema=[case_study('/work/abn-construction-group/', 'ABN Construction Group: website care',
-                            'Elimenti maintains and edits ABN Construction Group\'s existing WordPress site for the Lombard general contractor.',
+                            'Elimenti maintains and edits ABN Construction Group\'s existing WordPress site for the Lombard general contractor, including eight project pages published in November 2026, each with the job\'s facts, a write-up and photos.',
                             {'@type': 'GeneralContractor', 'name': 'ABN Construction Group', 'url': 'https://abnconstruction.com/',
                              'address': {'@type': 'PostalAddress', 'addressLocality': 'Lombard', 'addressRegion': 'IL', 'addressCountry': 'US'}},
                             ['/assets/img/work/abn-construction-group-desktop-1200.webp', '/assets/img/work/abn-construction-group-phone.webp'])]),
