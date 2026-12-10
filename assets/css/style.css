@@ -74,7 +74,7 @@
     --space-md: 24px;
     --space-lg: 48px;
     --space-xl: 80px;
-    --space-section: 120px;
+    --space-section: 104px;
 
     /* Layout */
     --max-width: 1120px;
@@ -85,7 +85,10 @@
     /* Effects */
     --radius-sm: 4px;
     --radius-md: 8px;
+    --radius-device: 10px;
+    --radius-phone: 26px;
     --blur-nav: 12px;
+    --shadow-device: 0 28px 56px -28px rgba(109, 26, 54, 0.38), 0 2px 6px rgba(23, 19, 21, 0.05);
 
     /* Motion */
     --ease: cubic-bezier(0.22, 1, 0.36, 1);
@@ -362,17 +365,25 @@ strong {
     font-weight: var(--weight-medium);
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--color-text);
+    white-space: nowrap;
+    color: var(--color-on-accent);
+    background-color: var(--color-accent);
     padding: 10px 20px;
-    border: 1px solid var(--color-border-strong);
+    border: 1px solid var(--color-accent);
     border-radius: var(--radius-sm);
-    transition: border-color var(--duration-fast) var(--ease),
-                color var(--duration-fast) var(--ease);
+    transition: background-color var(--duration-fast) var(--ease),
+                border-color var(--duration-fast) var(--ease);
 }
 
 .nav__cta:hover {
-    color: var(--color-accent);
-    border-color: var(--color-accent);
+    background-color: var(--color-text);
+    border-color: var(--color-text);
+}
+
+/* A second copy of the button that sits in the bar on phones, outside the menu,
+   so the one action on the site never hides behind the hamburger. */
+.nav__cta--bar {
+    display: none;
 }
 
 .nav__toggle {
@@ -407,17 +418,14 @@ strong {
 
 .hero {
     position: relative;
-    min-height: 100vh;
-    padding: calc(var(--nav-height) + var(--space-section)) var(--gutter) var(--space-section);
+    padding: calc(var(--nav-height) + var(--space-xl)) var(--gutter) var(--space-xl);
     max-width: var(--max-width);
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 1.2fr 1fr;
-    gap: var(--space-xl);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: var(--space-xl) 64px;
     align-items: center;
-    overflow: hidden;
 }
-
 
 .hero__text,
 .hero__visual {
@@ -425,37 +433,164 @@ strong {
     z-index: 1;
 }
 
+.eyebrow {
+    font-size: var(--size-meta);
+    font-weight: var(--weight-medium);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: var(--space-md);
+}
+
 .hero__text h1 {
     font-weight: var(--weight-light);
+    font-size: clamp(48px, 5.6vw, var(--size-h1));
     margin-bottom: var(--space-md);
     text-wrap: balance;
 }
 
-.hero__text > p {
-    max-width: 50ch;
+.hero__lede {
+    font-size: 18px;
+    max-width: 46ch;
     margin-bottom: var(--space-lg);
 }
 
-.hero__contact {
+.hero__note {
     margin-top: var(--space-md);
     font-size: var(--size-label);
 }
 
-.hero__contact a:hover {
+.hero__note a {
+    color: var(--color-text);
+    white-space: nowrap;
+}
+
+.hero__note a:hover {
     color: var(--color-accent);
 }
 
-.hero__visual {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
+/* ---------- Showcase: real client work in a desktop and a phone frame ---------- */
+
+.showcase {
+    margin: 0;
 }
 
-.hero__visual img {
+.showcase__stage {
+    position: relative;
+    padding-bottom: 12%;
+}
+
+.device {
+    overflow: hidden;
+    background-color: var(--color-surface);
+    box-shadow: var(--shadow-device);
+}
+
+.device img {
+    display: block;
     width: 100%;
-    max-width: 360px;
     height: auto;
-    opacity: 0.95;
+}
+
+.device picture {
+    display: block;
+}
+
+.device--desktop {
+    width: 88%;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-device);
+}
+
+.device__bar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    height: 24px;
+    padding: 0 12px;
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.device__bar i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: var(--color-border-strong);
+}
+
+.device--phone {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 27%;
+    padding: 5px;
+    border-radius: var(--radius-phone);
+    background-color: var(--color-text);
+}
+
+.device--phone img {
+    border-radius: calc(var(--radius-phone) - 5px);
+}
+
+/* Captions set like gallery labels: what it is, and exactly what we did. */
+.showcase__labels {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs) var(--space-md);
+    margin-top: var(--space-md);
+    font-size: 12px;
+    font-weight: var(--weight-medium);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+}
+
+.showcase__labels a {
+    color: var(--color-text);
+    border-bottom: 1px solid var(--color-border-strong);
+    transition: color var(--duration-fast) var(--ease), border-color var(--duration-fast) var(--ease);
+}
+
+.showcase__labels a:hover {
+    color: var(--color-accent);
+    border-color: var(--color-accent);
+}
+
+/* ---------- Pillars: how working with us differs, right under the hero ---------- */
+
+.pillars {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 var(--gutter);
+}
+
+.pillars__list {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-lg) var(--space-md);
+    padding: var(--space-lg) 0;
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.pillar h3 {
+    font-size: 22px;
+    margin-bottom: var(--space-xs);
+}
+
+.pillar h3::before {
+    content: "";
+    display: block;
+    width: 24px;
+    height: 1px;
+    margin-bottom: var(--space-sm);
+    background-color: var(--color-accent);
+}
+
+.pillar p {
+    font-size: 15px;
+    line-height: 1.6;
 }
 
 /* ---------- Section shells ---------- */
@@ -467,7 +602,7 @@ strong {
 }
 
 .section > h2 {
-    margin-bottom: var(--space-xl);
+    margin-bottom: var(--space-lg);
 }
 
 .section__intro {
@@ -475,35 +610,66 @@ strong {
     margin-bottom: var(--space-lg);
 }
 
-/* ---------- Services ---------- */
-
-.services__grid {
+.section__head {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-md);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--space-sm) 64px;
+    align-items: end;
+    margin-bottom: var(--space-lg);
 }
 
-.service-card {
-    padding: var(--space-lg) var(--space-md);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius-md);
-    background-color: var(--color-surface);
-    transition: border-color var(--duration-base) var(--ease);
+.section__head .section__intro {
+    margin-bottom: 0;
+    font-size: 15px;
+    line-height: 1.6;
 }
 
-.service-card:hover {
-    border-color: var(--color-border-strong);
+.section__more {
+    margin-top: var(--space-lg);
 }
 
-.service-card h3 {
-    margin-bottom: var(--space-sm);
+/* ---------- Services: one row per service ---------- */
+
+.services {
+    border-bottom: 1px solid var(--color-border);
 }
 
-/* ---------- Statement (who it's for) ---------- */
+.service {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: var(--space-sm) 64px;
+    padding: var(--space-lg) 0;
+    border-top: 1px solid var(--color-border);
+}
 
-.statement > p {
+.service__title {
+    font-size: clamp(26px, 2.6vw, 32px);
+}
+
+.service__body p + p {
+    margin-top: var(--space-sm);
+}
+
+.service__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-xs) var(--space-md);
+    font-size: 15px;
+}
+
+.services__note {
+    margin-top: var(--space-md);
     font-family: var(--font-display);
-    font-size: 32px;
+    font-style: italic;
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+/* ---------- Statement (who it's for) + industry links ---------- */
+
+.statement__line {
+    font-family: var(--font-display);
+    font-size: clamp(26px, 3vw, 34px);
     font-weight: var(--weight-regular);
     line-height: 1.3;
     letter-spacing: -0.01em;
@@ -512,14 +678,35 @@ strong {
     margin-bottom: var(--space-lg);
 }
 
-.statement > p + p {
-    margin-bottom: 0;
-    padding-top: var(--space-lg);
-    border-top: 1px solid var(--color-border);
-    font-style: italic;
-    font-size: var(--size-h3);
-    color: var(--color-muted);
-    max-width: 52ch;
+.statement__intro {
+    max-width: var(--prose-width);
+}
+
+.chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: var(--space-md) 0 var(--space-lg);
+}
+
+.chips a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 8px 18px;
+    border: 1px solid var(--color-border-strong);
+    border-radius: 999px;
+    font-size: 15px;
+    line-height: 1.3;
+    color: var(--color-text);
+    transition: border-color var(--duration-fast) var(--ease), color var(--duration-fast) var(--ease),
+                background-color var(--duration-fast) var(--ease);
+}
+
+.chips a:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+    background-color: var(--color-accent-tint);
 }
 
 /* ---------- Process ---------- */
@@ -561,23 +748,21 @@ strong {
     line-height: 1.6;
 }
 
-/* ---------- Pricing line ---------- */
+/* ---------- Pricing line (closes the process section) ---------- */
 
 .pricing {
+    margin-top: var(--space-xl);
+    padding-top: var(--space-lg);
     border-top: 1px solid var(--color-border);
-    border-bottom: 1px solid var(--color-border);
-    padding: var(--space-xl) var(--gutter);
-    max-width: var(--max-width);
-    margin: 0 auto;
-    text-align: center;
 }
 
 .pricing p:first-child {
     font-family: var(--font-display);
-    font-size: clamp(26px, 3.4vw, 36px);
+    font-size: clamp(24px, 2.8vw, 30px);
     font-weight: var(--weight-regular);
-    line-height: 1.25;
+    line-height: 1.3;
     color: var(--color-text);
+    max-width: 48ch;
     margin-bottom: var(--space-sm);
 }
 
@@ -690,10 +875,9 @@ strong {
 }
 
 .work-proof {
-    max-width: 60ch;
-    margin: var(--space-lg) auto 0;
-    padding-left: calc(var(--space-md) + 1px);
-    font-size: 15px;
+    max-width: 68ch;
+    margin-top: var(--space-md);
+    font-size: 14px;
     line-height: 1.6;
 }
 
@@ -745,6 +929,16 @@ strong {
     color: var(--color-accent);
 }
 
+.quote--compact {
+    max-width: none;
+    margin: var(--space-lg) 0 0;
+}
+
+.quote--compact blockquote p {
+    font-size: clamp(19px, 1.8vw, 21px);
+    line-height: 1.45;
+}
+
 .section--quote {
     padding-top: 0;
 }
@@ -753,62 +947,134 @@ strong {
     margin-top: 0;
 }
 
-/* ---------- Areas we serve ---------- */
+/* ---------- Homepage questions ---------- */
 
-.areas__list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-xs) var(--space-md);
-    margin: var(--space-md) 0;
-    font-family: var(--font-display);
-    font-size: clamp(24px, 3vw, 32px);
-    font-weight: var(--weight-regular);
-    line-height: 1.3;
-    color: var(--color-text);
+.qa-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-lg) 64px;
 }
 
-.areas__list a {
-    color: var(--color-accent);
-    border-bottom: 1px solid currentColor;
+.qa {
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--color-border);
 }
 
-.areas__list a:hover {
-    color: var(--color-text);
+.qa h3 {
+    margin-bottom: var(--space-sm);
 }
 
-.areas p {
+.qa p {
+    font-size: 16px;
+}
+
+.qa-more {
     max-width: var(--prose-width);
+    margin-top: var(--space-lg);
 }
 
-/* ---------- Contact + form ---------- */
+/* ---------- Contact + form ----------
+   Homepage: heading and next steps on the left, the form on the right.
+   DOM order is heading, form, next steps, which is also the order on phones. */
 
 .contact {
-    max-width: 760px;
+    display: grid;
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    grid-template-areas:
+        "intro form"
+        "aside form";
+    grid-template-rows: auto 1fr;
+    gap: var(--space-lg) 80px;
+    align-items: start;
 }
 
-.contact > h2 {
-    font-size: clamp(44px, 6vw, 80px);
+.contact__intro {
+    grid-area: intro;
+}
+
+.contact > .form {
+    grid-area: form;
+}
+
+.contact__aside {
+    grid-area: aside;
+}
+
+.contact__intro h2 {
+    font-size: clamp(44px, 5.4vw, 72px);
+    font-weight: var(--weight-light);
     margin-bottom: var(--space-md);
 }
 
-.contact > p {
-    margin-bottom: var(--space-lg);
+.contact__intro p {
+    font-size: 18px;
+    max-width: 42ch;
+}
+
+/* The contact page: the form first, the next steps beside it. */
+.contact--page {
+    grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+    grid-template-areas: "form aside";
+    grid-template-rows: auto;
+    padding-top: 0;
+}
+
+.contact__label {
+    font-family: var(--font-body);
+    font-size: var(--size-meta);
+    font-weight: var(--weight-medium);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: var(--space-md);
+}
+
+/* Numbered next steps, used beside the form and on the thank-you page */
+.steps {
+    display: grid;
+    gap: var(--space-sm);
+    counter-reset: next;
+}
+
+.steps li {
+    counter-increment: next;
+    position: relative;
+    padding-left: 40px;
+    color: var(--color-muted);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.steps li::before {
+    content: counter(next);
+    position: absolute;
+    left: 0;
+    top: 1px;
+    width: 26px;
+    height: 26px;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--color-border-strong);
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: var(--weight-medium);
+    color: var(--color-accent);
 }
 
 .form {
     display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-md);
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+    padding: var(--space-lg);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
 }
 
 .form__field {
     display: flex;
     flex-direction: column;
-    gap: var(--space-xs);
-}
-
-.form__field--full {
-    grid-column: 1 / -1;
+    gap: 6px;
 }
 
 .form label {
@@ -819,14 +1085,26 @@ strong {
     color: var(--color-text);
 }
 
+.form__optional {
+    font-weight: var(--weight-regular);
+    letter-spacing: 0;
+    text-transform: none;
+    color: var(--color-muted);
+}
+
+.form__hint {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
 .form input,
 .form select,
 .form textarea {
     width: 100%;
     font: inherit;
-    font-size: 16px;
+    font-size: max(1rem, 16px);
     color: var(--color-text);
-    background-color: var(--color-surface);
+    background-color: var(--color-bg);
     border: 1px solid var(--color-border-input);
     border-radius: var(--radius-sm);
     padding: 12px 14px;
@@ -853,19 +1131,41 @@ strong {
 .form textarea:focus {
     outline: none;
     border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px var(--color-accent-tint);
+}
+
+/* Errors only after the visitor has interacted with a field. */
+.form input:user-invalid,
+.form textarea:user-invalid {
+    border-color: var(--color-accent);
+    background-color: var(--color-accent-tint);
 }
 
 .form__honey {
     display: none;
 }
 
-.form__submit {
-    grid-column: 1 / -1;
-    justify-self: start;
+.form__submit-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-sm) var(--space-md);
+    margin-top: 4px;
+}
+
+.form__submit[disabled] {
+    opacity: 0.7;
+    cursor: progress;
+    transform: none;
+}
+
+.form__note {
+    font-size: 14px;
 }
 
 .contact__alt {
-    margin-top: var(--space-lg);
+    margin-top: var(--space-md);
+    font-size: 15px;
 }
 
 .contact__alt a {
@@ -1160,6 +1460,15 @@ strong {
     grid-template-columns: 1fr;
     max-width: 832px;
     margin: 0;
+}
+
+/* A screenshot or photo inside a section, between paragraphs */
+.prose section .shots {
+    padding-top: var(--space-md);
+}
+
+.prose .shots + p {
+    margin-top: var(--space-md);
 }
 
 /* ---------- Guide components ---------- */
@@ -1505,6 +1814,51 @@ strong {
     margin-top: var(--space-md);
 }
 
+/* ---------- Closing call to action (every page but home, contact, thanks, legal) ---------- */
+
+.cta-band {
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.cta-band__inner {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: var(--space-xl) var(--gutter);
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: var(--space-md) 80px;
+    align-items: end;
+}
+
+.cta-band__title {
+    font-size: clamp(40px, 4.6vw, 60px);
+    font-weight: var(--weight-light);
+    text-wrap: balance;
+}
+
+.cta-band__body p {
+    max-width: 44ch;
+    margin-bottom: var(--space-md);
+}
+
+.cta-band + .breadcrumb {
+    padding-top: var(--space-md);
+}
+
+/* ---------- Thank-you page ---------- */
+
+.thanks .steps {
+    max-width: 56ch;
+    margin-top: var(--space-lg);
+}
+
+.thanks__more {
+    max-width: 56ch;
+    margin-top: var(--space-lg);
+}
+
 /* ---------- Breadcrumb ---------- */
 
 .breadcrumb {
@@ -1650,13 +2004,46 @@ strong {
         grid-template-columns: repeat(2, 1fr);
         row-gap: var(--space-xl);
     }
+
+    .hero {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-lg);
+    }
+
+    .hero__visual {
+        max-width: 560px;
+    }
+
+    .pillars__list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact,
+    .contact--page {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "intro"
+            "form"
+            "aside";
+        grid-template-rows: auto;
+    }
+
+    .contact--page {
+        grid-template-areas:
+            "form"
+            "aside";
+    }
+
+    .contact__aside {
+        max-width: 560px;
+    }
 }
 
 @media (max-width: 768px) {
     :root {
         --size-h1: 52px;
         --size-h2: 36px;
-        --space-section: 80px;
+        --space-section: 72px;
     }
 
     .nav {
@@ -1690,6 +2077,18 @@ strong {
 
     .js .nav__toggle {
         display: flex;
+    }
+
+    .js .nav__cta--bar {
+        display: inline-flex;
+        margin-left: auto;
+        padding: 8px 14px;
+        font-size: 12px;
+        letter-spacing: 0.06em;
+    }
+
+    .js .nav {
+        gap: var(--space-sm);
     }
 
     .js .nav__menu {
@@ -1726,32 +2125,62 @@ strong {
     }
 
     .hero {
-        grid-template-columns: 1fr;
-        gap: var(--space-lg);
-        padding-top: calc(var(--nav-height) + var(--space-xl));
-        min-height: auto;
+        padding-top: calc(var(--nav-height) + var(--space-lg));
+        padding-bottom: var(--space-lg);
     }
 
-    /* The logo mark filled about 40% of the first phone screen, so phones skip it
-       (the <picture> in index.html also stops them downloading it). */
+    .hero__lede {
+        font-size: 17px;
+    }
+
+    /* Phones skip the device frames (the <picture> sources also stop them downloading them):
+       the same screenshots open the work section a scroll later, and the text stays the first
+       thing to paint. */
     .hero__visual {
         display: none;
     }
 
-    .services__grid {
-        grid-template-columns: 1fr;
+    .section__head {
+        grid-template-columns: minmax(0, 1fr);
     }
 
-    .statement > p {
-        font-size: var(--size-h3);
+    .service {
+        grid-template-columns: minmax(0, 1fr);
+        padding: var(--space-md) 0;
     }
 
-    .statement > p + p {
-        font-size: 20px;
+    .qa-list {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-md);
+    }
+
+    .cta-band__inner {
+        grid-template-columns: minmax(0, 1fr);
+        padding-top: var(--space-lg);
+        padding-bottom: var(--space-lg);
+        align-items: start;
+    }
+
+    .form {
+        padding: var(--space-md);
     }
 
     .process__steps {
         grid-template-columns: 1fr;
+        row-gap: var(--space-lg);
+    }
+
+    .process__step {
+        padding-top: var(--space-md);
+    }
+
+    .process__step::before {
+        font-size: 22px;
+        top: -12px;
+    }
+
+    .process__step h3 {
+        margin-bottom: var(--space-xs);
     }
 
     .work-grid {
@@ -1797,10 +2226,6 @@ strong {
         letter-spacing: 0.08em;
     }
 
-    .form {
-        grid-template-columns: 1fr;
-    }
-
     .shots {
         grid-template-columns: 1fr 34%;
         gap: var(--space-sm);
@@ -1831,6 +2256,29 @@ strong {
     .btn {
         padding: 12px 22px;
         font-size: var(--size-meta);
+    }
+
+    .hero__text h1 {
+        font-size: 42px;
+    }
+
+    .pillars__list {
+        grid-template-columns: minmax(0, 1fr);
+        gap: var(--space-md);
+        padding: var(--space-md) 0;
+    }
+
+    .pillar h3::before {
+        margin-bottom: var(--space-xs);
+    }
+
+    .chips a {
+        padding: 8px 14px;
+        font-size: 14px;
+    }
+
+    .form {
+        padding: var(--space-md) var(--space-sm);
     }
 
     .js .nav__link {

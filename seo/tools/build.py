@@ -48,6 +48,9 @@ TRADES = '2026-12-05'
 LOCATIONS = '2026-12-05'
 # Strengthening pass on the pages that already rank: car clubs, construction, menswear. See seo/summary-2026-12-10.md.
 BOOST = '2026-12-10'
+# Conversion pass: new homepage and contact flow, a closing call to action on every page, Industries in the nav.
+# See seo/summary-2026-12-10-conversion.md.
+CONVERT = '2026-12-10'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -282,11 +285,10 @@ INDUSTRY_PAGES = ['/car-club-websites/', '/classic-car-club-websites/', '/car-sh
                   '/coffee-shop-websites/', '/food-truck-websites/', '/fitness-websites/', '/daycare-websites/', '/art-gallery-websites/']
 
 PAGES = [
-    dict(path='/', file='index.html', lastmod=LOCATIONS,
+    dict(path='/', file='index.html', lastmod=CONVERT,
          title='High-End Web Design in the Chicago Suburbs | Elimenti',
          description='Websites designed, written and built for independent businesses in Hinsdale and Chicago\'s western suburbs, on WordPress you can edit or custom-coded.',
-         crumbs=None,
-         extra_head='<link rel="preload" as="image" href="/assets/img/logo-720.webp" imagesrcset="/assets/img/logo-400.webp 400w, /assets/img/logo-720.webp 720w" imagesizes="360px" media="(min-width: 769px)" fetchpriority="high">',
+         crumbs=None, cta=False,
          schema=[]),
 
     # Services
@@ -437,7 +439,7 @@ PAGES = [
 
     # Niche expansion, added 2026-12-03. Google's results for these searches were mostly templates and
     # galleries (checked that day in a signed-in browser); construction was the exception. See seo/summary-2026-12-03.md.
-    dict(path='/industries/', file='industries/index.html', lastmod=TRADES,
+    dict(path='/industries/', file='industries/index.html', lastmod=CONVERT, nav='industries',
          title='Website Design by Industry | Elimenti',
          description='What a website has to do in each trade we design for, from car clubs and classic car dealers to contractors, pizzerias, med spas and racquet clubs.',
          crumbs=[('Industries', '/industries/')],
@@ -785,7 +787,7 @@ PAGES = [
     # Studio
     # Title deliberately avoids "Hinsdale web design": Google was ranking this page for that search
     # instead of /hinsdale-web-design/ (checked 2026-11-18).
-    dict(path='/about/', file='about/index.html', lastmod=AEO, nav='about',
+    dict(path='/about/', file='about/index.html', lastmod=CONVERT, nav='about',
          title='About Elimenti | Who Runs the Studio',
          description='Elimenti is run by Hashim H., an Illinois engineering student from the Hinsdale area. How the studio works, and why it builds on WordPress or custom code.',
          crumbs=[('About', '/about/')],
@@ -801,18 +803,18 @@ PAGES = [
          title='Web Design FAQ: Cost, Timing, Ownership | Elimenti',
          description='What drives a website\'s cost, WordPress or custom-coded, who owns it and how updates work. Straight answers from Elimenti, a Hinsdale web design studio.',
          crumbs=[('FAQ', '/faq/')], schema=[]),
-    dict(path='/contact/', file='contact/index.html', lastmod=LOCATIONS,
-         title='Start a Project | Elimenti',
-         description='Start a project with Elimenti: send a few lines about your business, see what happens next, and where we work. Or call (630) 509-8822.',
+    dict(path='/contact/', file='contact/index.html', lastmod=CONVERT, cta=False,
+         title='Contact Elimenti | Get a Website Proposal',
+         description='Tell Elimenti about your business in a few lines. Hashim replies within one business day, and the first call and written proposal are free.',
          crumbs=[('Contact', '/contact/')],
-         schema=[{'@type': 'ContactPage', '@id': f'{SITE}/contact/#webpage', 'url': f'{SITE}/contact/', 'name': 'Start a project',
+         schema=[{'@type': 'ContactPage', '@id': f'{SITE}/contact/#webpage', 'url': f'{SITE}/contact/', 'name': 'Contact Elimenti',
                   'about': PROVIDER, 'isPartOf': {'@id': f'{SITE}/#website'}}]),
-    dict(path='/privacy/', file='privacy/index.html', lastmod=UPDATED,
+    dict(path='/privacy/', file='privacy/index.html', cta=False, lastmod=UPDATED,
          title='Privacy Policy | Elimenti',
          description='How Elimenti, a Hinsdale web design studio, handles information from elimenti.com: what we collect, how we use it, who we share it with and your choices.',
          crumbs=[('Privacy Policy', '/privacy/')],
          schema=[{'@type': 'WebPage', '@id': f'{SITE}/privacy/#webpage', 'url': f'{SITE}/privacy/', 'name': 'Privacy Policy', 'isPartOf': {'@id': f'{SITE}/#website'}}]),
-    dict(path='/terms/', file='terms/index.html', lastmod='2026-10-03',
+    dict(path='/terms/', file='terms/index.html', cta=False, lastmod='2026-10-03',
          title='Terms of Service | Elimenti',
          description='The terms for using elimenti.com, the site of Elimenti, a Hinsdale web design studio. Client projects are governed by their own signed agreement.',
          crumbs=[('Terms of Service', '/terms/')],
@@ -825,11 +827,46 @@ PAGES = [
          crumbs=None, schema=[]),
     dict(path='/thanks.html', file='thanks.html', robots='noindex', sitemap=False, canonical=False, og_image='home',
          title='Thanks | Elimenti',
-         description='Thanks for reaching out. We\'ll follow up to set up a call.',
-         crumbs=None, schema=[]),
+         description='Thanks for reaching out. Hashim will reply within one business day to set up a call.',
+         crumbs=None, cta=False, schema=[]),
 ]
 
-NAV_ITEMS = [('work', '/work/', 'Work'), ('pricing', '/pricing/', 'Process'), ('about', '/about/', 'About'), ('faq', '/faq/', 'FAQ')]
+NAV_ITEMS = [('work', '/work/', 'Work'), ('industries', '/industries/', 'Industries'), ('pricing', '/pricing/', 'Process'),
+             ('about', '/about/', 'About'), ('faq', '/faq/', 'FAQ')]
+
+# The site's one call to action. On the homepage it points at the form on the page.
+CTA_LABEL = 'Get a proposal'
+
+# Every page except the homepage, the contact page, the thank-you page and the legal pages ends with
+# the same closing band: a heading that names the reader's kind of business, one line on what happens
+# next, and the button. Pages set cta=False to skip it, or cta_title/cta_text/cta_button to override it.
+CTA_NOUN = {
+    '/car-club-websites/': 'your club', '/classic-car-club-websites/': 'your club', '/racquet-club-websites/': 'your club',
+    '/car-show-websites/': 'your show', '/collector-car-storage-websites/': 'your facility',
+    '/classic-car-restoration-websites/': 'your shop', '/classic-car-dealer-websites/': 'your dealership',
+    '/exotic-car-rental-websites/': 'your rental business', '/race-team-websites/': 'your team',
+    '/car-detailing-websites/': 'your detailing business', '/construction-company-websites/': 'your company',
+    '/custom-home-builder-websites/': 'your firm', '/interior-designer-websites/': 'your studio',
+    '/landscape-design-websites/': 'your firm', '/boutique-websites/': 'your boutique', '/menswear-store-websites/': 'your store',
+    '/pizzeria-websites/': 'your pizzeria', '/catering-websites/': 'your catering business', '/wedding-venue-websites/': 'your venue',
+    '/equestrian-websites/': 'your barn', '/med-spa-websites/': 'your med spa', '/calligrapher-websites/': 'your work',
+    '/coffee-shop-websites/': 'your coffee shop', '/food-truck-websites/': 'your truck', '/fitness-websites/': 'your studio',
+    '/daycare-websites/': 'your school', '/art-gallery-websites/': 'your gallery', '/website-redesign/': 'your current site',
+    '/guides/car-club-website-examples/': 'your club', '/guides/car-club-website-builders/': 'your club',
+    '/guides/car-show-website-examples/': 'your show', '/guides/construction-company-website-examples/': 'your company',
+    '/guides/local-seo-for-boutiques/': 'your boutique', '/guides/med-spa-website-cost/': 'your med spa',
+}
+CTA_TEXT = 'A few lines is enough. Hashim replies within one business day, and the first call and the written proposal are free.'
+CTA_OVERRIDES = {
+    '/about/': dict(title='Tell me about your business.',
+                    text='A few lines is enough. I reply within one business day, and the first call and the written proposal are free.'),
+    '/site-care/': dict(title='Tell us about your site.',
+                        text='Which site it is and what it needs. Hashim replies within one business day with the next step.',
+                        button='Ask about Site Care'),
+    '/guides/questions-to-ask-a-web-designer/': dict(
+        title='Ask us these questions.',
+        text='Every one gets a straight answer on the first call. Hashim replies within one business day, and the call and the written proposal are free.'),
+}
 
 FOOTER_GROUPS = [
     ('Services', [('/wordpress-websites/', 'WordPress websites'), ('/custom-websites/', 'Custom websites'), ('/website-redesign/', 'Redesigns'), ('/site-care/', 'Site Care'),
@@ -927,14 +964,17 @@ def breadcrumb_html(crumbs):
     return '    <nav class="breadcrumb" aria-label="Breadcrumb">\n        <ol>\n' + '\n'.join(lis) + '\n        </ol>\n    </nav>\n\n'
 
 
-def nav_html(active):
+def nav_html(active, path=None):
     items = []
     for key, href, label in NAV_ITEMS:
         cur = ' aria-current="page"' if key == active else ''
         items.append(f'                <li><a href="{href}" class="nav__link"{cur}>{label}</a></li>')
+    # The homepage has the form on it, so its button scrolls there instead of loading /contact/.
+    cta_href = '#contact' if path == '/' else '/contact/'
     return f'''    <header>
         <nav class="nav" aria-label="Main">
             <a href="/" class="nav__wordmark">Elimenti</a>
+            <a href="{cta_href}" class="nav__cta nav__cta--bar">{CTA_LABEL}</a>
             <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
                 <span class="visually-hidden">Menu</span>
                 <span class="nav__toggle-bar"></span>
@@ -944,10 +984,34 @@ def nav_html(active):
                 <ul class="nav__links">
 {chr(10).join(items)}
                 </ul>
-                <a href="/contact/" class="nav__cta">Start a project</a>
+                <a href="{cta_href}" class="nav__cta">{CTA_LABEL}</a>
             </div>
         </nav>
     </header>'''
+
+
+def cta_band_html(p):
+    """The closing call to action that ends every page except those with cta=False."""
+    if p.get('cta') is False:
+        return ''
+    o = CTA_OVERRIDES.get(p['path'], {})
+    title = o.get('title') or f"Tell us about {CTA_NOUN.get(p['path'], 'your business')}."
+    text = o.get('text') or CTA_TEXT
+    button = o.get('button') or CTA_LABEL
+    return f'''    <aside class="cta-band" aria-labelledby="cta-band-title">
+        <div class="cta-band__inner">
+            <h2 id="cta-band-title" class="cta-band__title">{esc(title)}</h2>
+            <div class="cta-band__body">
+                <p>{esc(text)}</p>
+                <div class="actions">
+                    <a href="/contact/" class="btn btn--primary">{esc(button)}</a>
+                    <span class="actions__alt">Call or text <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+'''
 
 
 def footer_html():
@@ -1065,7 +1129,8 @@ def build_page(p):
         sys.exit(f'No <main id="main"> in {p["file"]}')
     main_html = m.group(0)
     out = [head_html(p, main_html), '<body>', '    <a class="skip-link" href="#main">Skip to content</a>', '',
-           nav_html(p.get('nav')), '', '    ' + main_html, '']
+           nav_html(p.get('nav'), p['path']), '', '    ' + main_html, '']
+    out.append(cta_band_html(p))
     out.append(breadcrumb_html(p['crumbs']) if p.get('crumbs') else '')
     out += [footer_html(), '</body>', '</html>', '']
     text = '\n'.join(out)
