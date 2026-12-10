@@ -85,3 +85,13 @@ Add the December 3 pages too: https://elimenti.com/industries/, then the eight i
 
 - **Glen Ellyn 301 (Cloudflare).** On November 25, `/glen-ellyn-web-design/` still answered 200 (the meta-refresh stub). Steps: `seo/cloudflare-redirects.md`, Rule 2.
 - **Industry pages that need a real project:** `/med-spa-websites/`, `/interior-designer-websites/`, `/custom-home-builder-websites/`, `/landscape-design-websites/`, from December 3 `/pizzeria-websites/`, `/private-chef-websites/`, `/racquet-club-websites/`, `/exotic-car-rental-websites/`, `/classic-car-dealer-websites/` and `/race-team-websites/`, from December 4 `/car-detailing-websites/`, `/catering-websites/`, `/wedding-venue-websites/` and `/equestrian-websites/`, and from December 5 `/fitness-websites/`, `/coffee-shop-websites/`, `/daycare-websites/` and `/food-truck-websites/`. (`/art-gallery-websites/` has Aamineez Art as real proof, so it's not on this list.) One real project in any of them, written up like the 1 of 1 case study, is the fix. A pizzeria request already came in; if it turns into a project, it becomes the first restaurant case study.
+
+## 8. December 10, 2026: facts and photos that would make the case studies stronger
+
+The December 10 pass (`seo/summary-2026-12-10.md`) used only what's public on the clients' sites. These would add proof nobody else can copy. Nothing was invented in their place.
+
+1. **Burdi:** which other pages on burdiclothing.com are yours. Book Signing with Bart Kuykens, Father's Day 2025 and Toys for Tots 2025 all show March 2026 post dates. Also: whether you'll do a Toys for Tots 2026 page, whether the store would give a one- or two-sentence quote for the case study, and a photo from one of the car shows the store is fine publishing.
+2. **ABN:** whether ABN would give a short quote for the case study, and whether a before-and-after of the homepage project showcase can be shown.
+3. **1 of 1 Car Club:** any photo of the club's cars or an event that's cleared for use, and the month the site launched.
+4. **Red Devils Garage:** photos from the 200-car charity meet, for the car club pages.
+5. **Indexing (optional, adds to item 6):** https://elimenti.com/guides/construction-company-website-examples/, https://elimenti.com/guides/car-club-website-builders/, https://elimenti.com/guides/car-club-website-examples/, https://elimenti.com/car-club-websites/, https://elimenti.com/work/abn-construction-group/, https://elimenti.com/work/burdi-clothing/, https://elimenti.com/menswear-store-websites/. Brave's submit form needs them one at a time.
