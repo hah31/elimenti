@@ -54,6 +54,7 @@ A separate reviewer, who hadn't seen the work, checked the branch against `CLAUD
 ## Round 2, same day: Hashim's review of the preview
 
 - **Hero:** the phone frame shows ABN Construction Group (labeled "Ongoing site care") instead of Aamineez Art.
+- **Hero, round 3 (Dec 11):** two different sites in one showcase read as confusing, so the phone frame now shows the 1 of 1 Car Club collection page ("Twenty-plus Porsches. All of them driven."), captured at 390px from the delivered site on 1of1carclub.pages.dev. One caption: "1 of 1 Car Club · Full build". The rest of the club site still has photo placeholders the client never filled, so other sections were skipped.
 - **Client order everywhere:** 1 of 1 Car Club, ABN Construction Group, Burdi Clothing, Aamineez Art (homepage, `/work/`, About, the work page's schema and the registry). `/work/` is now one list in that order, with a "What the labels mean" section in place of the three scope groups and their jump links.
 - **Burdi's label** is "Targeted edits" (was "Targeted edits to an existing site").
 - **Concept cards** no longer crop their screenshots: the image-left layout stretched them taller than 8:5 and cut off the left edge, where each concept's headline is. They're now four small cards with the screenshot on top, two across on tablets and phones.
