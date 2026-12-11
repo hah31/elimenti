@@ -50,3 +50,19 @@ A separate reviewer, who hadn't seen the work, checked the branch against `CLAUD
 - IndexNow submits every changed page on the push to `main` (every page's nav and footer changed).
 - Brave, one at a time: https://elimenti.com/, https://elimenti.com/contact/, https://elimenti.com/about/, https://elimenti.com/industries/.
 - The site has no analytics, so form submissions are the only measure. Cloudflare Web Analytics (free, no cookies) would give visits per page to compare against submissions; it's Hashim's call, and the privacy policy would need a line if it's added.
+
+## Round 2, same day: Hashim's review of the preview
+
+- **Hero:** the phone frame shows ABN Construction Group (labeled "Ongoing site care") instead of Aamineez Art.
+- **Client order everywhere:** 1 of 1 Car Club, ABN Construction Group, Burdi Clothing, Aamineez Art (homepage, `/work/`, About, the work page's schema and the registry). `/work/` is now one list in that order, with a "What the labels mean" section in place of the three scope groups and their jump links.
+- **Burdi's label** is "Targeted edits" (was "Targeted edits to an existing site").
+- **Concept cards** no longer crop their screenshots: the image-left layout stretched them taller than 8:5 and cut off the left edge, where each concept's headline is. They're now four small cards with the screenshot on top, two across on tablets and phones.
+- **Calls are optional.** Many clients want to do everything by email, so the next steps, the process, the band, the hero note, About, Process, FAQ and about 20 industry and location pages now say projects run "remotely, by email or video call", and Elimenti's own "first call" became the first message or first conversation. (Lines about a client's own customers calling them were left alone.)
+- **Form:** every field is required except the current website. "Not sure yet" moved to the bottom of the budget list. Tested: both forms refuse to send until both dropdowns are chosen, then post every field (intercepted, nothing sent).
+- **Lombard page** (`/lombard-web-design/`): ABN's office is there, so it isn't a town-name swap. Village facts are sourced on the page (Census, NPS, Shaw Local, CoStar, Wikipedia), read December 10. The hub's Lombard section now points to it, and so do the homepage, contact and Hinsdale links that used `#lombard`.
+- **Footer Areas:** Chicago suburbs, Hinsdale, Oak Brook, Lombard, Naperville, Western Springs, Burr Ridge.
+- **Speed:** homepage Lighthouse mobile 100/100/100/100, LCP 1.2 s (median of 5, local server). The homepage line now says 1.2 seconds.
+
+## Next: location pages outside Chicagoland (a separate chat)
+
+Google's spam policies list doorway abuse, and Google has said for years that city landing pages that differ only by the city name count. A US-wide set of "web design in [city]" pages built that way risks a sitewide demotion, not just pages that fail to rank. Each new city page needs something true and specific to that city (a client or project there, original local data, or local facts that change what a site there needs). Today the only out-of-state tie is Dallas: 1 of 1 Car Club is based in Chicago and Dallas. Where there's no tie, industry pages and guides (already ranking for car clubs nationally) are the safer national play.

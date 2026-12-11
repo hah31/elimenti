@@ -835,27 +835,28 @@ strong {
     line-height: 1.6;
 }
 
-/* Concepts: a compact 2-up grid of smaller, image-left cards, so they sit beside the
-   client work without doubling the section. */
+/* Concepts: four small cards in a row, screenshot on top. The screenshots are 8:5 like the
+   box, so nothing is cropped (an image-left layout stretched them taller and cut off their
+   left edge, where the headline is). */
 .work-grid--compact {
-    gap: var(--space-sm);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-md);
 }
 
 .work-grid--compact .work-card {
-    flex-direction: row;
-    align-items: stretch;
+    flex-direction: column;
 }
 
 .work-grid--compact .work-card img {
-    width: 40%;
-    flex-shrink: 0;
-    border-bottom: 0;
-    border-right: 1px solid var(--color-border);
+    width: 100%;
+    height: auto;
+    aspect-ratio: 8 / 5;
+    object-fit: cover;
+    object-position: left top;
 }
 
 .work-grid--compact .work-card__body {
-    padding: var(--space-sm) var(--space-md);
-    align-self: center;
+    padding: var(--space-sm) var(--space-sm) var(--space-md);
 }
 
 .work-grid--compact .work-card h3,
@@ -864,7 +865,7 @@ strong {
     font-weight: var(--weight-regular);
     line-height: var(--line-display);
     color: var(--color-text);
-    font-size: 22px;
+    font-size: 20px;
     letter-spacing: -0.01em;
     margin-bottom: var(--space-xs);
 }
@@ -872,6 +873,11 @@ strong {
 .work-grid--compact .work-card p {
     font-size: 14px;
     line-height: 1.5;
+}
+
+.work-grid--compact .work-card__scope {
+    font-size: 11px;
+    letter-spacing: 0.1em;
 }
 
 .work-proof {
@@ -1405,39 +1411,7 @@ strong {
     border-bottom: none;
 }
 
-/* ---------- Work index: jump links by kind of project ---------- */
-
-.work-filter {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-xs);
-    margin-top: var(--space-lg);
-}
-
-.work-filter a {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-xs);
-    min-height: 44px;
-    padding: 8px 16px;
-    border: 1px solid var(--color-border-strong);
-    border-radius: var(--radius-sm);
-    font-size: var(--size-meta);
-    font-weight: var(--weight-medium);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--color-text);
-    transition: border-color var(--duration-fast) var(--ease), color var(--duration-fast) var(--ease);
-}
-
-.work-filter a:hover {
-    border-color: var(--color-accent);
-    color: var(--color-accent);
-}
-
-.work-filter span {
-    color: var(--color-accent);
-}
+/* ---------- Work index ---------- */
 
 .work-group .work-grid {
     margin-top: var(--space-md);
@@ -2018,6 +1992,10 @@ strong {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
+    .work-grid--compact {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
     .contact,
     .contact--page {
         grid-template-columns: minmax(0, 1fr);
@@ -2223,19 +2201,8 @@ strong {
         gap: var(--space-sm);
     }
 
-    .work-grid--compact .work-card {
-        flex-direction: column;
-    }
-
-    .work-grid--compact .work-card img {
-        width: 100%;
-        border-right: 0;
-        border-bottom: 1px solid var(--color-border);
-    }
-
     .work-grid--compact .work-card__body {
         padding: var(--space-sm);
-        align-self: auto;
     }
 
     .work-grid--compact .work-card h3,

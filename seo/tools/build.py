@@ -322,7 +322,7 @@ PAGES = [
                          service_type='WordPress and website maintenance')]),
     dict(path='/pricing/', file='pricing/index.html', lastmod=CHANGED, nav='pricing',
          title='How a Web Design Project Works | Elimenti',
-         description='How an Elimenti website project works: what\'s included, what moves the price, the steps from first call to launch, timing, payment and ownership.',
+         description='How an Elimenti website project works: what\'s included, what moves the price, the steps from first message to launch, timing, payment and ownership.',
          crumbs=[('Process', '/pricing/')],
          schema=[{'@type': 'WebPage', '@id': f'{SITE}/pricing/#webpage', 'url': f'{SITE}/pricing/', 'name': 'How a project works',
                   'about': [{'@id': f'{SITE}/wordpress-websites/#service'}, {'@id': f'{SITE}/custom-websites/#service'}, {'@id': f'{SITE}/site-care/#service'}],
@@ -353,6 +353,15 @@ PAGES = [
          schema=[service('/oak-brook-web-design/', 'Web design in Oak Brook and Oakbrook Terrace, IL',
                          'Websites for professional firms, clinics and independent shops in Oak Brook and Oakbrook Terrace, built on WordPress or custom-coded.',
                          area=[TOWN['Oak Brook'], TOWN['Oakbrook Terrace']])]),
+    # Dec 10, 2026: Lombard got its own page because there's real work there (ABN Construction Group's office
+    # is in Lombard), not a town-name swap. Its old hub section now points here.
+    dict(path='/lombard-web-design/', file='lombard-web-design/index.html', lastmod=CONVERT,
+         title='Web Design in Lombard, IL | Elimenti',
+         description="Websites for Lombard shops, restaurants, contractors and firms, on WordPress or custom-coded, from a Hinsdale studio with a Lombard client.",
+         crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Lombard', '/lombard-web-design/')],
+         schema=[service('/lombard-web-design/', 'Web design in Lombard, IL',
+                         'Websites for shops, restaurants, contractors and professional firms in Lombard, built on WordPress or custom-coded.',
+                         area=[TOWN['Lombard']])]),
     # Industries
     dict(path='/med-spa-websites/', file='med-spa-websites/index.html', lastmod=VOLUME,
          title='Med Spa & Medical Spa Website Design, Hinsdale | Elimenti',
@@ -744,12 +753,12 @@ PAGES = [
     # Work
     dict(path='/work/', file='work/index.html', lastmod=CHANGED, nav='work',
          title='Web Design Work and Case Studies | Elimenti',
-         description='Elimenti case studies: a Porsche club website, a calligraphy portfolio, targeted edits for a Hinsdale boutique and site care for a Lombard contractor.',
+         description='Elimenti case studies: a Porsche club website, site care for a Lombard contractor, targeted edits for a Hinsdale boutique and a calligraphy portfolio.',
          crumbs=[('Work', '/work/')],
          schema=[{'@type': 'CollectionPage', '@id': f'{SITE}/work/#webpage', 'url': f'{SITE}/work/', 'name': 'Our work',
                   'isPartOf': {'@id': f'{SITE}/#website'},
                   'hasPart': [{'@id': f'{SITE}/work/{s}/#case-study'} for s in
-                              ('1-of-1-car-club', 'aamineez-art', 'burdi-clothing', 'abn-construction-group')]}]),
+                              ('1-of-1-car-club', 'abn-construction-group', 'burdi-clothing', 'aamineez-art')]}]),
     dict(path='/work/1-of-1-car-club/', file='work/1-of-1-car-club/index.html', lastmod=BOOST, nav='work',
          title='1 of 1 Car Club Website Case Study | Elimenti',
          description='How Elimenti designed and custom-coded the website for 1 of 1 Car Club, a private, invitation-only Porsche club based in Chicago and Dallas.',
@@ -758,23 +767,6 @@ PAGES = [
                             'Elimenti designed and custom-coded the website for 1 of 1 Car Club, a private, invitation-only Porsche club based in Chicago and Dallas.',
                             {'@type': 'Organization', 'name': '1 of 1 Car Club', 'url': 'https://1of1carclub.com/'},
                             ['/assets/img/work/1-of-1-car-club-desktop-1200.webp', '/assets/img/work/1-of-1-car-club-phone.webp'])]),
-    dict(path='/work/aamineez-art/', file='work/aamineez-art/index.html', lastmod=TRADES, nav='work',
-         title='Aamineez Art Portfolio Website Case Study | Elimenti',
-         description='A full build: the custom-coded portfolio site Elimenti designed for Aamineez, an Arabic calligraphy artist, with a gallery and one-tap WhatsApp inquiries.',
-         crumbs=[('Work', '/work/'), ('Aamineez Art', '/work/aamineez-art/')],
-         schema=[case_study('/work/aamineez-art/', 'Aamineez Art: portfolio website',
-                            'A full build: the custom-coded portfolio site Elimenti designed and built for Aamineez, an Arabic calligraphy artist.',
-                            {'@type': 'Person', 'name': 'Aamineez', 'url': 'https://aamineez.art/'},
-                            ['/assets/img/work/aamineez-art-desktop-1200.webp', '/assets/img/work/aamineez-art-phone.webp'])]),
-    dict(path='/work/burdi-clothing/', file='work/burdi-clothing/index.html', lastmod=BOOST, nav='work',
-         title='Burdi Clothing Website Edits Case Study, Hinsdale | Elimenti',
-         description='Elimenti makes targeted edits to Burdi Clothing\'s existing WordPress site in Hinsdale, including the pages for its charity car shows and a book signing.',
-         crumbs=[('Work', '/work/'), ('Burdi Clothing', '/work/burdi-clothing/')],
-         schema=[case_study('/work/burdi-clothing/', 'Burdi Clothing: targeted website edits',
-                            'Elimenti makes targeted edits to the existing WordPress site of Burdi Clothing (Burdi European Boutique Inc.) in Hinsdale, including the pages for two Father\'s Day car shows, a Toys for Tots drive and a book signing.',
-                            {'@type': 'ClothingStore', 'name': 'Burdi Clothing', 'legalName': 'Burdi European Boutique Inc.', 'url': 'https://burdiclothing.com/',
-                             'address': {'@type': 'PostalAddress', 'addressLocality': 'Hinsdale', 'addressRegion': 'IL', 'addressCountry': 'US'}},
-                            ['/assets/img/work/burdi-clothing-desktop-1200.webp', '/assets/img/work/burdi-clothing-phone.webp'])]),
     dict(path='/work/abn-construction-group/', file='work/abn-construction-group/index.html', lastmod=BOOST, nav='work',
          title='ABN Construction Group Website Care Case Study | Elimenti',
          description='How Elimenti keeps ABN Construction Group\'s WordPress site current: eight new project pages with facts and write-ups, and an automotive category.',
@@ -784,6 +776,23 @@ PAGES = [
                             {'@type': 'GeneralContractor', 'name': 'ABN Construction Group', 'url': 'https://abnconstruction.com/',
                              'address': {'@type': 'PostalAddress', 'addressLocality': 'Lombard', 'addressRegion': 'IL', 'addressCountry': 'US'}},
                             ['/assets/img/work/abn-construction-group-desktop-1200.webp', '/assets/img/work/abn-construction-group-phone.webp'])]),
+    dict(path='/work/burdi-clothing/', file='work/burdi-clothing/index.html', lastmod=BOOST, nav='work',
+         title='Burdi Clothing Website Edits Case Study, Hinsdale | Elimenti',
+         description='Elimenti makes targeted edits to Burdi Clothing\'s WordPress site in Hinsdale, including the pages for its charity car shows and a book signing.',
+         crumbs=[('Work', '/work/'), ('Burdi Clothing', '/work/burdi-clothing/')],
+         schema=[case_study('/work/burdi-clothing/', 'Burdi Clothing: targeted website edits',
+                            'Elimenti makes targeted edits to the existing WordPress site of Burdi Clothing (Burdi European Boutique Inc.) in Hinsdale, including the pages for two Father\'s Day car shows, a Toys for Tots drive and a book signing.',
+                            {'@type': 'ClothingStore', 'name': 'Burdi Clothing', 'legalName': 'Burdi European Boutique Inc.', 'url': 'https://burdiclothing.com/',
+                             'address': {'@type': 'PostalAddress', 'addressLocality': 'Hinsdale', 'addressRegion': 'IL', 'addressCountry': 'US'}},
+                            ['/assets/img/work/burdi-clothing-desktop-1200.webp', '/assets/img/work/burdi-clothing-phone.webp'])]),
+    dict(path='/work/aamineez-art/', file='work/aamineez-art/index.html', lastmod=TRADES, nav='work',
+         title='Aamineez Art Portfolio Website Case Study | Elimenti',
+         description='A full build: the custom-coded portfolio site Elimenti designed for Aamineez, an Arabic calligraphy artist, with a gallery and one-tap WhatsApp inquiries.',
+         crumbs=[('Work', '/work/'), ('Aamineez Art', '/work/aamineez-art/')],
+         schema=[case_study('/work/aamineez-art/', 'Aamineez Art: portfolio website',
+                            'A full build: the custom-coded portfolio site Elimenti designed and built for Aamineez, an Arabic calligraphy artist.',
+                            {'@type': 'Person', 'name': 'Aamineez', 'url': 'https://aamineez.art/'},
+                            ['/assets/img/work/aamineez-art-desktop-1200.webp', '/assets/img/work/aamineez-art-phone.webp'])]),
 
     # Studio
     # Title deliberately avoids "Hinsdale web design": Google was ranking this page for that search
@@ -806,7 +815,7 @@ PAGES = [
          crumbs=[('FAQ', '/faq/')], schema=[]),
     dict(path='/contact/', file='contact/index.html', lastmod=CONVERT, cta=False,
          title='Contact Elimenti | Get a Website Proposal',
-         description='Tell Elimenti about your business in a few lines. Hashim replies within one business day, and the first call and written proposal are free.',
+         description='Tell Elimenti about your business in a few lines. Hashim replies within one business day, by email or a call, and the written proposal is free.',
          crumbs=[('Contact', '/contact/')],
          schema=[{'@type': 'ContactPage', '@id': f'{SITE}/contact/#webpage', 'url': f'{SITE}/contact/', 'name': 'Contact Elimenti',
                   'about': PROVIDER, 'isPartOf': {'@id': f'{SITE}/#website'}}]),
@@ -857,16 +866,16 @@ CTA_NOUN = {
     '/guides/car-show-website-examples/': 'your show', '/guides/construction-company-website-examples/': 'your company',
     '/guides/local-seo-for-boutiques/': 'your boutique', '/guides/med-spa-website-cost/': 'your med spa',
 }
-CTA_TEXT = 'A few lines is enough. Hashim replies within one business day, and the first call and the written proposal are free.'
+CTA_TEXT = 'A few lines is enough. Hashim replies within one business day, and the proposal is free.'
 CTA_OVERRIDES = {
     '/about/': dict(title='Tell me about your business.',
-                    text='A few lines is enough. I reply within one business day, and the first call and the written proposal are free.'),
+                    text='A few lines is enough. I reply within one business day, and the proposal is free.'),
     '/site-care/': dict(title='Tell us about your site.',
                         text='Send the site\'s address and what it needs. Hashim replies within one business day with the next step.',
                         button='Ask about Site Care'),
     '/guides/questions-to-ask-a-web-designer/': dict(
         title='Ask us these questions.',
-        text='Every one gets a straight answer, on the call or in the written proposal. Hashim replies within one business day, and both are free.'),
+        text='Every one gets a straight answer before you sign anything. Hashim replies within one business day, and the proposal is free.'),
 }
 
 FOOTER_GROUPS = [
@@ -879,7 +888,9 @@ FOOTER_GROUPS = [
                     ('/automotive-websites/', 'Automotive'), ('/menswear-store-websites/', 'Menswear stores'),
                     ('/industries/', 'All industries')]),
     ('Areas', [('/chicago-suburbs-web-design/', 'Chicago suburbs'), ('/hinsdale-web-design/', 'Hinsdale'),
-               ('/oak-brook-web-design/', 'Oak Brook')]),
+               ('/oak-brook-web-design/', 'Oak Brook'), ('/lombard-web-design/', 'Lombard'),
+               ('/chicago-suburbs-web-design/#naperville', 'Naperville'), ('/chicago-suburbs-web-design/#western-springs', 'Western Springs'),
+               ('/chicago-suburbs-web-design/#burr-ridge', 'Burr Ridge')]),
     ('Studio', [('/about/', 'About'), ('/faq/', 'FAQ'), ('/guides/', 'Guides'),
                 ('/research/western-suburbs-website-report-2026/', 'Website report 2026'), ('/contact/', 'Contact')]),
 ]
