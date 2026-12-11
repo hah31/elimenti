@@ -4,6 +4,8 @@ Everything here is final copy. Your job is copy, paste, click.
 
 **Updated November 25, 2026** to match the November decisions: no Elimenti prices, Hinsdale is the only base, WordPress or custom-coded (page builders decided per project), and "high-end" describes the work, never the client. The order to do things in is now in `seo/todo-hashim.md`.
 
+**Updated December 11, 2026** for what changed since: calls are optional (projects run "remotely, by email or video call"), replies go out within one business day, Burdi has four event pages, 1 of 1 Car Club is paused (no review request, no site-credit ask), the service areas include the four towns added on December 5, the directory statuses match `seo/todo-hashim.md`, and the Elimenti site photo shows the December 10 homepage.
+
 **Use these values everywhere, character for character** (consistency across listings is what makes Google and Bing trust the business):
 
 | Field | Value |
@@ -14,10 +16,11 @@ Everything here is final copy. Your job is copy, paste, click.
 | Email | hello@elimenti.com |
 | Address | **Hidden.** Service-area business, no storefront. Never enter a street address that will be shown publicly. |
 | City on listings | **Oak Brook, IL 60523**, the mailing address (Bing, Yelp and Clutch use it as of November 25). The site says Hinsdale; keep listings matching each other. |
-| Images | `seo/off-site-assets/`: `elimenti-logo-square.png` (1080px on the site's off-white, sized to survive circle crops), three work photos (`work-*.jpg`, desktop and phone in one square) and separate desktop and phone screenshots (`portfolio-*.jpg`) for portfolio items. Yelp and Clutch use them as of November 25. |
-| Service areas | Hinsdale, IL · DuPage County, IL · Oak Brook, IL · Burr Ridge, IL · Western Springs, IL · Clarendon Hills, IL · Elmhurst, IL · Glen Ellyn, IL · Naperville, IL · Lombard, IL |
+| Images | `seo/off-site-assets/`: `elimenti-logo-square.png` (1080px on the site's off-white, sized to survive circle crops), three work photos (`work-*.jpg`, desktop and phone in one square) and separate desktop and phone screenshots (`portfolio-*.jpg`) for portfolio items. Yelp and Clutch use them as of November 25. `work-elimenti-site.jpg` was rebuilt on December 11 to show the current homepage (`node seo/tools/listing_images.js`); wherever the November copy is uploaded, replace it. |
+| Service areas | Hinsdale, IL · DuPage County, IL · Oak Brook, IL · Burr Ridge, IL · Western Springs, IL · Clarendon Hills, IL · Elmhurst, IL · Glen Ellyn, IL · Naperville, IL · Lombard, IL · Oakbrook Terrace, IL · Westmont, IL · La Grange, IL · Downers Grove, IL (the same towns as the site's schema, `TOWNS` in `seo/tools/build.py`) |
 | Category | Website designer (where a directory has it); otherwise "Web Design" |
 | Founded by | Hashim H. |
+| Response time | Replies within one business day. People can call or text (630) 509-8822. A call is optional: projects can run entirely by email. |
 | Price | **Not listed.** Every project is scoped individually; the price comes in the written proposal. Leave price fields blank wherever a directory allows it. |
 
 **Short description (145 characters):**
@@ -37,7 +40,7 @@ Everything here is final copy. Your job is copy, paste, click.
 - **Don't add** "Internet marketing service", "Marketing agency" or "Web hosting company". You do basic SEO setup only and don't host, so those categories would overclaim and can draw a suspension.
 
 ### Service areas
-Add every area from the table above (Google allows up to 20). Keep Hinsdale first.
+Add every area from the table above (14 of Google's 20). Keep Hinsdale first.
 
 ### Website field
 `https://elimenti.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp`
@@ -57,9 +60,9 @@ Add every area from the table above (Google allows up to 20). Keep Hinsdale firs
 | Visual identity | Logo, typefaces and color system designed alongside your website. Quoted per project. |
 | Website photography | Photos of your space, product and work, shot for the site. Scoped in the same proposal as the website. |
 
-### Business description (740 characters, paste exactly; limit is 750)
+### Business description (747 characters, paste exactly; limit is 750)
 
-> Elimenti is a web design studio based in Hinsdale, Illinois. We design, write and build websites for independent businesses in Hinsdale, across DuPage County and in Chicago's western suburbs, on WordPress you can edit yourself or custom-coded for maximum speed. Copywriting, a basic SEO setup and up to three rounds of revisions are included. Every project is scoped individually, with the exact price and timeline in a written proposal before any work starts, and the site is yours after the final payment. After launch, Site Care handles WordPress maintenance and edits with a five-business-day turnaround, including existing WordPress sites built by other firms. Projects run over video calls, so we also take clients anywhere in the US.
+> Elimenti is a web design studio based in Hinsdale, Illinois. We design, write and build websites for independent businesses in Hinsdale, across DuPage County and in Chicago's western suburbs, on WordPress you can edit yourself or custom-coded for maximum speed. Copywriting, a basic SEO setup and up to three rounds of revisions are included. Every project is scoped individually, with the exact price and timeline in a written proposal before any work starts, and the site is yours after the final payment. After launch, Site Care handles WordPress maintenance and edits with a five-business-day turnaround, including WordPress sites built by other firms. Projects run remotely, by email or video call, so we also take clients anywhere in the US.
 
 ### 10 posts (Add update → paste text → button → link). One a week.
 
@@ -104,6 +107,8 @@ Replace `https://share.google/your-share-link` with the link you copied, add you
 
 ## 2. Review requests
 
+**Clutch comes first.** Until the Business Profile is verified, review requests go to Clutch (`seo/todo-hashim.md` item 2a, drafts in Gmail). Use the messages below for Google once the profile exists.
+
 Google's rules: ask every client, not just the happy ones; offer nothing in return; never write or edit the review for them. In Business Profile, click **Ask for reviews** and copy the link. **Each message below ends with "Here's the link:". Paste that review link right after it.**
 
 **Send in this order** (easiest yes first, so the profile has reviews before the clients who'll take longer):
@@ -114,11 +119,11 @@ Google's rules: ask every client, not just the happy ones; offer nothing in retu
 **2. Aamineez** (portfolio build)
 > Hi! Hope the site is still bringing in commission inquiries. I'm building up Elimenti's Google reviews, and a few honest sentences from you about how the project went would help a lot: what you needed, how it worked and how the site's doing. Here's the link:
 
-**3. 1 of 1 Car Club** (full build)
+**3. 1 of 1 Car Club** (full build). **Don't send (December 2026).** The project is paused with a balance open, and Hashim is leaving it alone. Kept here in case that changes.
 > Hi, thanks again for trusting me with the 1 of 1 site. I'm asking a few clients for Google reviews as Elimenti grows. If you're up for it, a few honest sentences about the project (the process, the copy, how the site turned out) would mean a lot. No need to mention anything private about the club. Here's the link:
 
 **4. Burdi Clothing** (targeted edits)
-> Hi, thanks for letting me help with the event pages for the Father's Day and Toys for Tots car shows. I'm building Elimenti's Google reviews, and a short, honest note about working together on the site edits would really help a local studio. Here's the link:
+> Hi, thanks for letting me help with the event pages: the two Father's Day car shows, Toys for Tots and the book signing. I'm building Elimenti's Google reviews, and a short, honest note about working together on the site edits would really help a local studio. Here's the link:
 
 **5. ABN Construction Group** (ongoing site care)
 > Hi, I've enjoyed working on ABN's site, including the new Automotive section. I'm collecting Google reviews for Elimenti. If you're comfortable, a few honest sentences about how the site care has gone (estimates, turnaround, communication) would help a lot. Here's the link:
@@ -133,8 +138,8 @@ Ranked by value. "Fields" means paste these exactly; anything not listed comes f
 
 | # | Directory | Signup URL | Cost | Notes |
 |---|---|---|---|---|
-| 1 | **Bing Places** | https://www.bingplaces.com (redirects to bing.com/forbusiness) | Free | **Created November 25, waiting on the postcard PIN** (`seo/todo-hashim.md` item 2). Feeds Bing, Copilot and DuckDuckGo maps. |
-| 2 | **Clutch** | https://clutch.co/get-listed | Free basic | **Created November 25, under review** (clutch.co/profile/elimenti). Minimum project size and hourly rate set to N/A, service lines Web Design 70%, Web Development 20%, Branding 10%, location Oak Brook, IL. Review link: https://review.clutch.co/review?provider_id=2779047. Logo and description added November 25. Portfolio items now come from Clutch's Projects, and adding one sends that client a review request, so add them when the review emails go out. |
+| 1 | **Bing Places** | https://www.bingplaces.com (redirects to bing.com/forbusiness) | Free | **Created November 25, waiting on the postcard PIN** (`seo/todo-hashim.md` item 2; still the latest status there). Feeds Bing, Copilot and DuckDuckGo maps. |
+| 2 | **Clutch** | https://clutch.co/get-listed | Free basic | **Published by November 27, no reviews yet** (clutch.co/profile/elimenti, mirrored at themanifest.com/company/elimenti; both are in the schema's `sameAs`). Minimum project size and hourly rate set to N/A, service lines Web Design 70%, Web Development 20%, Branding 10%, location Oak Brook, IL. Review link: https://review.clutch.co/review?provider_id=2779047. Logo and description added November 25. Portfolio items now come from Clutch's Projects, and adding one sends that client a review request, so add them when the review emails go out. |
 | 3 | **Yelp for Business** | https://biz.yelp.com/signup_business/new | Free (ads optional) | **Live November 25: https://www.yelp.com/biz/elimenti-oak-brook.** Category Web Design (services: web design, website development, website maintenance). No street address entered, so the page shows city and ZIP only. Specialties, history, owner bio, logo, three work photos, two Portfolio projects, five Business Highlights and a call to action filled. A 30-day Yelp Ads trial (restarted November 25) runs to 12/25/26: cancel before then (`seo/todo-hashim.md` item 2). Yelp forbids asking for reviews. |
 | 4 | **LinkedIn Company Page** | https://www.linkedin.com/company/setup/new/ | Free | Name Elimenti; URL linkedin.com/company/elimenti (or closest available); Website; Industry: Design Services; Size 0–1; Type: Self-employed; Tagline: "Websites for independent businesses, on WordPress or custom-coded. Hinsdale, IL." Add the URL to `sameAs` afterward. |
 | 5 | **Instagram (business account)** | In the Instagram app: Settings → Account type → Switch to professional | Free | Handle @elimenti if free. Bio: "Websites for independent businesses · WordPress or custom-coded · Hinsdale, IL". Link: https://elimenti.com/. Your strongest channel; add the URL to `sameAs`. |
@@ -184,7 +189,7 @@ Ranked by value. "Fields" means paste these exactly; anything not listed comes f
 
 Each pitch is under 100 words. Send from hello@elimenti.com.
 
-**1. 1 of 1 Car Club: site credit.** Ask the founder directly.
+**1. 1 of 1 Car Club: site credit.** **Skip.** The domain, 1of1carclub.com, now carries a different site (a Fort Worth development), and the project is paused. Kept for the record.
 > Subject: Small favor on the 1 of 1 site
 > Hi, the site's been live a while and I'm proud of how it turned out. Would you be open to a small "Site by Elimenti" credit in the footer, linking to elimenti.com? It's a common practice and helps a new studio get found. If you're okay with it, I'll add it myself; it takes a couple of minutes. If you'd rather keep the footer clean, no problem at all.
 
@@ -203,7 +208,7 @@ Each pitch is under 100 words. Send from hello@elimenti.com.
 
 **5. The Daily Illini: student entrepreneur story.** Submit via https://www.dailyillini.com/ (Contact / news tips).
 > Subject: Engineering student running a web design studio for Chicago-area businesses
-> Hi, I'm Hashim H., a mechanical engineering freshman. Alongside classes I run Elimenti, a studio that designs custom-coded websites for independent businesses in Chicago's suburbs, from a private Porsche club to a Hinsdale menswear boutique. Before that, I co-founded a car club whose charity meet raised $10,000. If you cover student founders, I'd be glad to talk.
+> Hi, I'm Hashim H., a mechanical engineering freshman. Alongside classes I run Elimenti, a studio that designs websites for independent businesses in Chicago's suburbs, on WordPress or custom-coded, from a private Porsche club to a Hinsdale menswear boutique and a Lombard general contractor. Before that, I co-founded a car club whose charity meet raised $10,000. If you cover student founders, I'd be glad to talk.
 
 **6. Illinois Technology Entrepreneur Center: newsletter feature.** Contact via https://tec.illinois.edu/
 > Subject: Student venture for the TEC newsletter

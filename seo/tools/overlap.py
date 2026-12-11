@@ -3,7 +3,7 @@
 
 Usage (from the repo root):
     python3 seo/tools/overlap.py car-club-websites classic-car-club-websites
-    python3 seo/tools/overlap.py --all          # every pair of industry and location pages
+    python3 seo/tools/overlap.py --all          # every pair of industry and location pages (32 pages)
 
 Text is the page's <main>, lowercased, with punctuation removed. For each pair it prints
 the share of the smaller page's distinct 5-word phrases that also appear on the other page
@@ -18,9 +18,12 @@ from bs4 import BeautifulSoup
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
 N = 5
-GROUP = ['hinsdale-web-design', 'oak-brook-web-design', 'chicago-suburbs-web-design', 'med-spa-websites',
-         'interior-designer-websites', 'custom-home-builder-websites', 'landscape-design-websites',
-         'boutique-websites', 'car-club-websites', 'classic-car-club-websites']
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from build import INDUSTRY_PAGES  # noqa: E402  (importing runs nothing; build.py's work is under __main__)
+
+# The location pages plus every industry page in build.py's registry, so new pages are covered automatically.
+LOCATION_PAGES = ['hinsdale-web-design', 'oak-brook-web-design', 'lombard-web-design', 'chicago-suburbs-web-design']
+GROUP = LOCATION_PAGES + [p.strip('/') for p in INDUSTRY_PAGES]
 
 
 def shingles(slug):

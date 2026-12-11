@@ -55,6 +55,8 @@ LH_MODULES=... node seo/tools/research/audit_lighthouse.mjs PRIVATE_DIR/sample.j
 node seo/tools/research/audit_pages.js PRIVATE_DIR/sample.json PRIVATE_DIR/pages_v2.jsonl
 python3 seo/tools/research/analyze.py PRIVATE_DIR
 python3 seo/tools/research/report_page.py
+python3 seo/tools/build.py                                 # head, schema, nav and footer of the report page
+python3 seo/tools/llms.py
 node seo/tools/research/summary_pdf.js
 ```
 

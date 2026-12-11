@@ -1,5 +1,7 @@
 # Cloudflare redirect rules for elimenti.com
 
+**Status: done December 11, 2026.** Hashim created all three rules in this order, and the test below passed the same day: every www, http, portfolio and Glen Ellyn URL reaches its target in one 301 (Glen Ellyn keeps `#glen-ellyn`), and the real pages answer with zero hops. The fallback below wasn't needed. The rest of this file is kept as the record of how the rules were set up.
+
 **Goal:** every `www` and `http` variant reaches `https://elimenti.com/<same path>` in **one 301**. The two retired URLs (`/portfolio.html` and `/glen-ellyn-web-design/`) become true server-side 301s instead of meta refreshes.
 
 ## Why there are two hops today (checked 2026-11-05)

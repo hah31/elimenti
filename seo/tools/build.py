@@ -51,6 +51,8 @@ BOOST = '2026-12-10'
 # Conversion pass: new homepage and contact flow, a closing call to action on every page, Industries in the nav.
 # See seo/summary-2026-12-10-conversion.md.
 CONVERT = '2026-12-10'
+# Catch-up pass on files untouched since November: the privacy policy now lists the form's required fields and says a call is optional.
+CATCHUP = '2026-12-11'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -819,7 +821,7 @@ PAGES = [
          crumbs=[('Contact', '/contact/')],
          schema=[{'@type': 'ContactPage', '@id': f'{SITE}/contact/#webpage', 'url': f'{SITE}/contact/', 'name': 'Contact Elimenti',
                   'about': PROVIDER, 'isPartOf': {'@id': f'{SITE}/#website'}}]),
-    dict(path='/privacy/', file='privacy/index.html', cta=False, lastmod=UPDATED,
+    dict(path='/privacy/', file='privacy/index.html', cta=False, lastmod=CATCHUP,
          title='Privacy Policy | Elimenti',
          description='How Elimenti, a Hinsdale web design studio, handles information from elimenti.com: what we collect, how we use it, who we share it with and your choices.',
          crumbs=[('Privacy Policy', '/privacy/')],
