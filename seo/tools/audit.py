@@ -128,6 +128,9 @@ def main():
                         if main_el and main_el in t.parents:
                             links_out_main[path].add(tp)
         for t in soup.find_all(['img', 'source'], srcset=True):
+            # A data: URI holds its own commas (the homepage hero's phone placeholder), so it can't be split.
+            if t['srcset'].strip().startswith('data:'):
+                continue
             for c in t['srcset'].split(','):
                 u = c.strip().split(' ')[0]
                 target, _ = local(u, path)

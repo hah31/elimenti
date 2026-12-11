@@ -1,6 +1,6 @@
 # To do: things only Hashim can do
 
-Updated December 5, 2026. Ordered by how much each one moves Google and AI answers, going by what was measured on November 25 (`seo/baseline-2026-11-25.md`), November 27 (`seo/summary-2026-11-27.md`) and December 3 (`seo/summary-2026-12-03.md`). Items 1, 2 and 5 need accounts only you can create or sign in to.
+Updated December 11, 2026 (item 7's redirect check and item 9 are new; items 1 to 6 are as of December 5). Ordered by how much each one moves Google and AI answers, going by what was measured on November 25 (`seo/baseline-2026-11-25.md`), November 27 (`seo/summary-2026-11-27.md`) and December 3 (`seo/summary-2026-12-03.md`). Items 1, 2 and 5 need accounts only you can create or sign in to.
 
 **What the December 5 locations pass added** (`seo/summary-2026-12-05-locations.md`). Three things only you can do. First, the Business Profile in item 1 is now the main thing between Elimenti and the "web designer near [town]" searches: on every town search Google showed map listings, and its AI Overviews for Oak Brook, Naperville and "website designer near hinsdale" were built from them. Second, a call on Naperville, the only suburb with measurable search volume (about 320 a month for "web design naperville"). It got a bigger section, not a page, because no town outside Hinsdale and Oak Brook has its own numbers in the study. Either extend the study to a Naperville sample so a page has real local data (the pipeline is in `seo/tools/research/`; it needs the same name review you did in November), or say a page can stand on districts and facts alone. Third, optional: a Facebook thread in an Oak Brook group asking for website designer recommendations ranks #5 on Google for "web design oak brook il" and #7 for "website designer near hinsdale". If the group allows replies from businesses, one short, plain answer from you would sit on a page Google already ranks for both towns.
 
@@ -83,7 +83,7 @@ Add the December 3 pages too: https://elimenti.com/industries/, then the eight i
 
 ## 7. Still open from earlier passes
 
-- **Glen Ellyn 301 (Cloudflare).** On November 25, `/glen-ellyn-web-design/` still answered 200 (the meta-refresh stub). Steps: `seo/cloudflare-redirects.md`, Rule 2.
+- **Cloudflare redirect rules, including the Glen Ellyn 301.** Rechecked December 11: `/glen-ellyn-web-design/` and `/portfolio.html` still answer 200 (the meta-refresh stubs) and `http://www.elimenti.com/` still takes two hops, so none of the three rules is set up. Steps: `seo/cloudflare-redirects.md` (all three rules, in order).
 - **Industry pages that need a real project:** `/med-spa-websites/`, `/interior-designer-websites/`, `/custom-home-builder-websites/`, `/landscape-design-websites/`, from December 3 `/pizzeria-websites/`, `/private-chef-websites/`, `/racquet-club-websites/`, `/exotic-car-rental-websites/`, `/classic-car-dealer-websites/` and `/race-team-websites/`, from December 4 `/car-detailing-websites/`, `/catering-websites/`, `/wedding-venue-websites/` and `/equestrian-websites/`, and from December 5 `/fitness-websites/`, `/coffee-shop-websites/`, `/daycare-websites/` and `/food-truck-websites/`. (`/art-gallery-websites/` has Aamineez Art as real proof, so it's not on this list.) One real project in any of them, written up like the 1 of 1 case study, is the fix. A pizzeria request already came in; if it turns into a project, it becomes the first restaurant case study.
 
 ## 8. December 10, 2026: facts and photos that would make the case studies stronger
@@ -95,3 +95,7 @@ The December 10 pass (`seo/summary-2026-12-10.md`) used only what's public on th
 3. **1 of 1 Car Club:** Hashim is leaving this one alone. Don't ask again.
 4. **Red Devils Garage:** answered December 10. A meet photo is on `/car-club-websites/` with the plates blurred.
 5. **Indexing (optional, adds to item 6):** https://elimenti.com/guides/construction-company-website-examples/, https://elimenti.com/guides/car-club-website-builders/, https://elimenti.com/guides/car-club-website-examples/, https://elimenti.com/car-club-websites/, https://elimenti.com/work/abn-construction-group/, https://elimenti.com/work/burdi-clothing/, https://elimenti.com/menswear-store-websites/. Brave's submit form needs them one at a time.
+
+## 9. December 11, 2026: replace the old photo of the Elimenti site on listings
+
+`seo/off-site-assets/work-elimenti-site.jpg` showed the November homepage ("Start a project", the logo-mark hero). It now shows the December 10 homepage ("Get a proposal", 1 of 1 Car Club in the hero). If the old one is uploaded anywhere (Yelp's photos or Business Highlights, Clutch, the Business Profile once it exists), delete it there and upload the new file. The other work photos and the logo are unchanged.

@@ -1,5 +1,7 @@
 # Cloudflare redirect rules for elimenti.com
 
+**Status, checked December 11, 2026: not set up yet.** `http://www.elimenti.com/pricing/` still takes two hops, and `/glen-ellyn-web-design/` and `/portfolio.html` still answer 200 (the meta-refresh stubs), so none of the three rules below exists. The steps are unchanged.
+
 **Goal:** every `www` and `http` variant reaches `https://elimenti.com/<same path>` in **one 301**. The two retired URLs (`/portfolio.html` and `/glen-ellyn-web-design/`) become true server-side 301s instead of meta refreshes.
 
 ## Why there are two hops today (checked 2026-11-05)

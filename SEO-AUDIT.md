@@ -1,5 +1,14 @@
 # Elimenti — Full SEO Audit
 
+> **Historical record, not current guidance (status checked December 11, 2026).** This audit describes the site as it was on August 2, 2026: one page, no form, no local copy. Nearly all of its recommendations have since shipped, and some were deliberately done differently. Where this file and `CLAUDE.md` disagree, `CLAUDE.md` wins. In particular:
+>
+> - **Contact forms use Web3Forms**, not FormSubmit, with hidden attribution fields filled by `assets/js/attribution.js`. The thank-you page is `/thanks.html`.
+> - **No prices**, including no `priceRange` in the schema. **No "high-end businesses"**: "high-end" describes the work. The call to action is **"Get a proposal"**, not "Start a project".
+> - **Hinsdale is the only base.** Town pages exist only where they have distinct content: Hinsdale, Oak Brook and Lombard, plus the `/chicago-suburbs-web-design/` hub for the rest.
+> - **`/portfolio.html` and its iframes are gone.** Work lives at `/work/` with static screenshots and four case studies.
+> - **`sameAs`** lists the live Yelp, Clutch and The Manifest profiles (`SAME_AS` in `seo/tools/build.py`).
+> - The latest state of search and AI visibility is in the newest `seo/summary-*.md`, and what's left for Hashim is in `seo/todo-hashim.md`.
+
 **Date:** 2026-08-02
 **Repo state audited:** commit `7139d48`, branch `claude/elimenti-seo-audit-r40jff`
 **Method:** every file in the repo was opened and read. Claims below cite file and line. Nothing is inferred from a filename.

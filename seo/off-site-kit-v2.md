@@ -1,6 +1,8 @@
 # Elimenti off-site kit v2
 
-Paste-ready. Use alongside `off-site-kit.md` (v1: Business Profile setup, directories, review asks), which still applies. Everything here promotes the research report: `https://elimenti.com/research/western-suburbs-website-report-2026/`.
+Paste-ready. Use alongside `off-site-kit.md` (v1: Business Profile setup, directories, review asks), which still applies.
+
+**Status, December 11, 2026:** the five pitches in section 1 are already drafted in Gmail (`seo/todo-hashim.md` item 2b). The draft below now says "In November" instead of "This month", since the study was collected on November 4. Everything here promotes the research report: `https://elimenti.com/research/western-suburbs-website-report-2026/`.
 
 **Numbers to quote** (all from `seo/data/western-suburbs-2026-summary.json`, collected 2026-11-04): 150 independent businesses from the Hinsdale and Oak Brook chamber directories; median mobile performance score 46 out of 100; 53% scored under 50; 19% of sites showing a phone number didn't make it tappable; 38% had local business structured data; WordPress ran 49% of the sites that loaded. Never name a business, in any channel.
 
@@ -12,7 +14,7 @@ Paste-ready. Use alongside `off-site-kit.md` (v1: Business Profile setup, direct
 
 > (Greeting from the table below)
 >
-> I'm Hashim, a Hinsdale web designer and University of Illinois engineering student. This month I tested the websites of 150 independent businesses from the Hinsdale and Oak Brook chamber directories on a phone. The median scored 46 out of 100 for mobile speed, and 19% of the sites showing a phone number didn't make it tappable. No business is named: it's totals, charts and a fix-first list owners can use.
+> I'm Hashim, a Hinsdale web designer and University of Illinois engineering student. In November I tested the websites of 150 independent businesses from the Hinsdale and Oak Brook chamber directories on a phone. The median scored 46 out of 100 for mobile speed, and 19% of the sites showing a phone number didn't make it tappable. No business is named: it's totals, charts and a fix-first list owners can use.
 >
 > Report: elimenti.com/research/western-suburbs-website-report-2026/
 >
