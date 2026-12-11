@@ -734,7 +734,8 @@ PAGES = [
                  ])]),
 
     # Research
-    dict(path='/research/western-suburbs-website-report-2026/', file='research/western-suburbs-website-report-2026/index.html', lastmod=LOCATIONS, og_type='article',
+    # Ends with its own offer to chamber members ("Own one of these businesses?"), so no closing band.
+    dict(path='/research/western-suburbs-website-report-2026/', file='research/western-suburbs-website-report-2026/index.html', lastmod=LOCATIONS, og_type='article', cta=False,
          title='Western Suburbs Website Report 2026 | Elimenti',
          description='We checked 150 independent business websites from the Hinsdale and Oak Brook chambers on a phone. Speed, phone links, HTTPS and platforms, in aggregate.',
          crumbs=[('Research', '/research/western-suburbs-website-report-2026/')],
@@ -839,7 +840,7 @@ CTA_LABEL = 'Get a proposal'
 
 # Every page except the homepage, the contact page, the thank-you page and the legal pages ends with
 # the same closing band: a heading that names the reader's kind of business, one line on what happens
-# next, and the button. Pages set cta=False to skip it, or cta_title/cta_text/cta_button to override it.
+# next, and the button. Pages set cta=False to skip it; CTA_OVERRIDES changes its wording on one page.
 CTA_NOUN = {
     '/car-club-websites/': 'your club', '/classic-car-club-websites/': 'your club', '/racquet-club-websites/': 'your club',
     '/car-show-websites/': 'your show', '/collector-car-storage-websites/': 'your facility',
@@ -861,11 +862,11 @@ CTA_OVERRIDES = {
     '/about/': dict(title='Tell me about your business.',
                     text='A few lines is enough. I reply within one business day, and the first call and the written proposal are free.'),
     '/site-care/': dict(title='Tell us about your site.',
-                        text='Which site it is and what it needs. Hashim replies within one business day with the next step.',
+                        text='Send the site\'s address and what it needs. Hashim replies within one business day with the next step.',
                         button='Ask about Site Care'),
     '/guides/questions-to-ask-a-web-designer/': dict(
         title='Ask us these questions.',
-        text='Every one gets a straight answer on the first call. Hashim replies within one business day, and the call and the written proposal are free.'),
+        text='Every one gets a straight answer, on the call or in the written proposal. Hashim replies within one business day, and both are free.'),
 }
 
 FOOTER_GROUPS = [
@@ -970,11 +971,13 @@ def nav_html(active, path=None):
         cur = ' aria-current="page"' if key == active else ''
         items.append(f'                <li><a href="{href}" class="nav__link"{cur}>{label}</a></li>')
     # The homepage has the form on it, so its button scrolls there instead of loading /contact/.
+    # The thank-you page drops the button: the visitor has just sent the form.
     cta_href = '#contact' if path == '/' else '/contact/'
+    bar_cta = '' if path == '/thanks.html' else f'\n            <a href="{cta_href}" class="nav__cta nav__cta--bar">{CTA_LABEL}</a>'
+    menu_cta = '' if path == '/thanks.html' else f'\n                <a href="{cta_href}" class="nav__cta">{CTA_LABEL}</a>'
     return f'''    <header>
         <nav class="nav" aria-label="Main">
-            <a href="/" class="nav__wordmark">Elimenti</a>
-            <a href="{cta_href}" class="nav__cta nav__cta--bar">{CTA_LABEL}</a>
+            <a href="/" class="nav__wordmark">Elimenti</a>{bar_cta}
             <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
                 <span class="visually-hidden">Menu</span>
                 <span class="nav__toggle-bar"></span>
@@ -983,8 +986,7 @@ def nav_html(active, path=None):
             <div class="nav__menu" id="nav-menu">
                 <ul class="nav__links">
 {chr(10).join(items)}
-                </ul>
-                <a href="{cta_href}" class="nav__cta">{CTA_LABEL}</a>
+                </ul>{menu_cta}
             </div>
         </nav>
     </header>'''
