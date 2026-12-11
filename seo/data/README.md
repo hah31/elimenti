@@ -61,3 +61,16 @@ node seo/tools/research/summary_pdf.js
 ```
 
 All requests went through the session's HTTPS proxy. Lighthouse ran two at a time on a 4-core machine, except for a few minutes when three overlapped; the CPU benchmark index is in the site-level CSV, and its range is in the summary.
+
+## Town website checks, 2026 (`us-towns-2026-summary.json`)
+
+Behind the town pages outside Chicagoland and the table on `/areas/`. Collected 2026-12-11 with `seo/tools/research/towns.py`: businesses with a website mapped in OpenStreetMap inside each area's municipal boundaries (Overpass API), chains, franchises, public bodies and nonprofits removed, one entry per website, up to 60 per area at random. Homepages went through `audit_pages.js` unchanged and the same definitions as `analyze.py`. No Lighthouse: scores depend on the test machine's CPU and wouldn't compare with the November runs. Only aggregates are committed (the samples are small); the samples, keys and raw OpenStreetMap results stay private.
+
+```
+python3 seo/tools/research/towns.py frame PRIVATE_DIR KEY [KEY ...]
+node seo/tools/research/audit_pages.js PRIVATE_DIR/KEY.sample.json PRIVATE_DIR/KEY.pages.jsonl
+python3 seo/tools/research/towns.py analyze PRIVATE_DIR KEY [KEY ...]
+python3 seo/tools/research/towns_pages.py
+```
+
+`audit_pages.js` needs `NODE_PATH` pointing at a Playwright install. The public Overpass mirrors time out under load; `towns.py` retries.

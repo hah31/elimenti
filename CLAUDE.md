@@ -25,6 +25,7 @@ python3 seo/tools/check.py http://127.0.0.1:<port>   # against a local server of
 python3 seo/tools/validate_schema.py                 # official Schema Markup Validator
 python3 seo/tools/schema_vocab_check.py              # offline schema.org check, if the validator refuses (HTTP 405 on Nov 27, 2026)
 python3 seo/tools/llms.py --check                    # fails if llms.txt is out of date
+python3 seo/tools/research/towns_pages.py --check     # town findings match seo/data/us-towns-2026-summary.json
 ```
 
 ## Content rules
@@ -43,6 +44,7 @@ python3 seo/tools/llms.py --check                    # fails if llms.txt is out 
 - "High-end" describes the work ("high-end web design", "what makes a website look high-end"), never the client: no "high-end businesses". Say "independent businesses" or name the trade. No copy asks visitors to decide whether they qualify.
 - `check.py` enforces the last three rules on every non-concept page and llms.txt (`BANNED_SITE`).
 - No town pages that only swap the town name. New town pages need genuinely distinct content; otherwise add a section to `/chicago-suburbs-web-design/`. `/lombard-web-design/` (December 10, 2026) qualifies because a client, ABN Construction Group, has its office there; its facts are sourced on the page. The Glen Ellyn page was merged into that hub (`#glen-ellyn`) and `glen-ellyn-web-design/index.html` is a meta-refresh stub; keep it out of `PAGES`.
+- Town pages outside Chicagoland (December 11, 2026: Lake Geneva, New Buffalo and Harbor Country, Saugatuck and Douglas, Park City, Greenwich) sit under `/areas/`. Each has its own website checks from `seo/tools/research/towns.py` plus local facts sourced on the page; a new one needs both. Write each town's findings in its own words (a shared template paragraph makes the pages near-duplicates), take every number from `seo/data/us-towns-2026-summary.json`, and run `towns_pages.py`, which also rebuilds the `/areas/` table. Add the page to `AREA_PAGES` in `build.py`. No pages for big, saturated cities without something specific to say. Research and picks: `seo/summary-2026-12-11-national.md`.
 
 ## Research report (western suburbs website study)
 

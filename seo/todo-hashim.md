@@ -99,3 +99,13 @@ The December 10 pass (`seo/summary-2026-12-10.md`) used only what's public on th
 ## 9. December 11, 2026: replace the old photo of the Elimenti site on listings
 
 `seo/off-site-assets/work-elimenti-site.jpg` showed the November homepage ("Start a project", the logo-mark hero). It now shows the December 10 homepage ("Get a proposal", 1 of 1 Car Club in the hero). If the old one is uploaded anywhere (Yelp's photos or Business Highlights, Clutch, the Business Profile once it exists), delete it there and upload the new file. The other work photos and the logo are unchanged.
+
+## 10. December 11, 2026: get the new town pages crawled
+
+Six new pages: https://elimenti.com/areas/, https://elimenti.com/lake-geneva-web-design/, https://elimenti.com/new-buffalo-web-design/, https://elimenti.com/saugatuck-web-design/, https://elimenti.com/park-city-web-design/, https://elimenti.com/greenwich-web-design/
+
+1. **Brave:** submit each one at https://search.brave.com/submit-url, one at a time, about a minute apart.
+2. **Google (optional, speeds things up):** URL Inspection → Request indexing for each, as in item 6.
+3. **Nothing to do for Bing:** the IndexNow workflow submits them on merge.
+
+These pages target the regular results, not the map: a Business Profile can't cover towns more than about two hours from Hinsdale. Results take weeks; the next check is January 8, 2027 (`seo/summary-2026-12-11-national.md`).
