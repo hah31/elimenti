@@ -50,6 +50,27 @@
         }
     }
 
+    /* ---------- Contact form ----------
+     * The submit event only fires once the browser's own checks pass, so disabling
+     * the button here stops a second click from sending the inquiry twice. If the
+     * visitor comes back with the Back button, the page can be restored from cache
+     * with the button still disabled, so pageshow resets it.
+     */
+
+    document.querySelectorAll('form.form').forEach(function (form) {
+        var button = form.querySelector('button[type="submit"]');
+        if (!button) return;
+        var label = button.textContent;
+        form.addEventListener('submit', function () {
+            button.disabled = true;
+            button.textContent = 'Sending…';
+        });
+        window.addEventListener('pageshow', function () {
+            button.disabled = false;
+            button.textContent = label;
+        });
+    });
+
     /* ---------- Mobile menu ----------
      * The links live in the HTML. Below 768px the .js class (set in <head>)
      * turns the menu into an overlay that this button opens and closes.
