@@ -102,7 +102,7 @@ The December 10 pass (`seo/summary-2026-12-10.md`) used only what's public on th
 
 ## 10. December 11, 2026: get the new town pages crawled
 
-Six new pages: https://elimenti.com/areas/, https://elimenti.com/lake-geneva-web-design/, https://elimenti.com/new-buffalo-web-design/, https://elimenti.com/saugatuck-web-design/, https://elimenti.com/park-city-web-design/, https://elimenti.com/greenwich-web-design/
+Nine new pages: https://elimenti.com/areas/, https://elimenti.com/lake-geneva-web-design/, https://elimenti.com/new-buffalo-web-design/, https://elimenti.com/saugatuck-web-design/, https://elimenti.com/door-county-web-design/, https://elimenti.com/park-city-web-design/, https://elimenti.com/napa-web-design/, https://elimenti.com/hilton-head-web-design/, https://elimenti.com/greenwich-web-design/
 
 1. **Brave:** submit each one at https://search.brave.com/submit-url, one at a time, about a minute apart.
 2. **Google (optional, speeds things up):** URL Inspection → Request indexing for each, as in item 6.

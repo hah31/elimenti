@@ -4,10 +4,10 @@ Branch `seo-national-dec-11`. Hashim's brief: start ranking for "web design [tow
 
 ## Next
 
-1. **Brave:** submit the six new URLs one at a time at https://search.brave.com/submit-url (list at the end).
-2. **Google:** URL Inspection → Request indexing for `/areas/` and the five town pages (`seo/todo-hashim.md` item 6 has the steps).
+1. **Brave:** submit the nine new URLs one at a time at https://search.brave.com/submit-url (list at the end).
+2. **Google:** URL Inspection → Request indexing for `/areas/` and the eight town pages (`seo/todo-hashim.md` item 10).
 3. **Check on January 8, 2027:** the Google searches in the table below, 15+ seconds apart. A new page from a young domain usually takes weeks to settle.
-4. **Wave 2 (next chat):** Door County, Hilton Head and Bluffton, Napa Valley, Aspen and Vero Beach. Door County's OpenStreetMap frame is already downloaded (216 listings). Vero Beach's isn't usable (2 listings), so it needs another source.
+4. **Wave 3 (next chat):** Aspen, Vero Beach and Galena. Their OpenStreetMap downloads failed on December 11 (the mirror timed out for Aspen and Galena; Vero Beach's boundary returned 2 listings), so start by re-running `towns.py frame` for them. After that, the medium markets where a national agency's town page already ranks (Bozeman, Destin, Palm Springs) are the next step up in difficulty.
 
 ## What can and can't rank
 
@@ -103,6 +103,26 @@ Every local fact on the new pages was opened in the built-in browser. No quote i
 - Screenshots at 375 and 1280 px of `/areas/` and the Lake Geneva findings: the table stacks into labeled blocks on phones; no sideways scrolling.
 - OG cards generated for the six new pages only (`og.js` re-rendered 36 existing cards with pixel-level differences; those were restored).
 
+## Wave 2, same day: Door County, Hilton Head and Bluffton, Napa Valley
+
+Picked from the same research: weak results in Door County and Hilton Head, medium in Napa (local freelancers), and OpenStreetMap frames big enough to sample 60 sites each (130, 76 and 121 eligible).
+
+| Area | Loaded | Phone not tap-to-call | Copyright 2+ years old | No business markup | WordPress |
+|---|---|---|---|---|---|
+| Door County, WI | 49 of 60 | 10 of 36 | 5 of 28 | 40 of 49 | 16 of 49 |
+| Hilton Head Island and Bluffton, SC | 46 of 60 | 4 of 29 | 1 of 31 | 34 of 46 | 17 of 46 |
+| Napa Valley, CA | 56 of 60 | 5 of 42 | 3 of 39 | 37 of 56 | 18 of 56 |
+
+Also quoted: Door County 18 of 49 with no contact link and 3 of 31 contact links broken, 17 of 49 with no meta description; Hilton Head 8 of 54 with an HTTPS problem (about twice the western suburbs share) and 13 of 46 with no contact link; Napa 0 HTTPS problems, 7 of 56 with a tap-to-call link whose number isn't 10 or 11 digits (`towns_pages.py --check` now accepts that pair), 17 of 56 with no contact link.
+
+**Facts checked in the browser:**
+
+- **Door County:** Wikipedia's Door County (30,066 in 2020; 44th in Wisconsin by population, 8th by tourism impact, over $600 million in 2023; 298 miles of shoreline; six state parks; ten historic lighthouses still lit; Chicago tourists by train and steamboat; about 1.9 million visitors by 1995; Fish Creek, Ephraim, Egg Harbor, Baileys Harbor, Sister Bay and Washington Island named on the page).
+- **Hilton Head and Bluffton:** Wikipedia's Hilton Head Island (37,661 in 2020, up to 150,000 in summer; 12 miles of beach; 2.5 million visitors a year; the RBC Heritage at Harbour Town; about 70% of the island, including most tourist areas, inside gated communities; 20 miles from Savannah, 95 from Charleston) and Bluffton (27,716 in 2020, up more than 120% since 2010; Old Town on the May River bluff; Buckwalter to the northwest). "Every April" for the Heritage wasn't on the page and was cut.
+- **Napa Valley:** Visit Napa Valley's 2025 study release (3.8 million visitors spent $2.2 billion; $2.8 billion impact; about one job in seven; day-trippers 62% of visitors, overnight guests 88% of spending); Wikipedia's Napa Valley AVA (established 1981; 475 wineries in the infobox); Tom Wark, Fermentation, March 2, 2010 (the 1990 Winery Definition Ordinance kept newer wineries from opening tours and tastings to the public; "by appointment only" signs).
+
+**Overlap.** The first drafts shared up to 13.7% of five-word phrases with each other (the lede, the client-work sentence and the method link were word for word). After rewriting those per page, the highest pair among all eight town pages is 8.7%.
+
 ## Brave submissions (Hashim, one at a time)
 
 1. https://elimenti.com/areas/
@@ -111,3 +131,6 @@ Every local fact on the new pages was opened in the built-in browser. No quote i
 4. https://elimenti.com/saugatuck-web-design/
 5. https://elimenti.com/park-city-web-design/
 6. https://elimenti.com/greenwich-web-design/
+7. https://elimenti.com/door-county-web-design/
+8. https://elimenti.com/hilton-head-web-design/
+9. https://elimenti.com/napa-web-design/
