@@ -249,10 +249,17 @@ US_TOWN = {
                   {'@type': 'City', 'name': 'Douglas, MI', 'sameAs': 'https://en.wikipedia.org/wiki/Douglas,_Michigan'}],
     'Park City': [{'@type': 'City', 'name': 'Park City, UT', 'sameAs': 'https://en.wikipedia.org/wiki/Park_City,_Utah'}],
     'Greenwich': [{'@type': 'City', 'name': 'Greenwich, CT', 'sameAs': 'https://en.wikipedia.org/wiki/Greenwich,_Connecticut'}],
+    # Wave 2, same day.
+    'Door County': [{'@type': 'AdministrativeArea', 'name': 'Door County, Wisconsin', 'sameAs': 'https://en.wikipedia.org/wiki/Door_County,_Wisconsin'}],
+    'Hilton Head': [{'@type': 'City', 'name': 'Hilton Head Island, SC', 'sameAs': 'https://en.wikipedia.org/wiki/Hilton_Head_Island,_South_Carolina'},
+                    {'@type': 'City', 'name': 'Bluffton, SC', 'sameAs': 'https://en.wikipedia.org/wiki/Bluffton,_South_Carolina'}],
+    'Napa Valley': [{'@type': 'Place', 'name': 'Napa Valley, CA', 'sameAs': 'https://en.wikipedia.org/wiki/Napa_Valley_AVA'},
+                    {'@type': 'City', 'name': 'Napa, CA', 'sameAs': 'https://en.wikipedia.org/wiki/Napa,_California'}],
 }
 AREA_PAGES = ['/chicago-suburbs-web-design/', '/hinsdale-web-design/', '/oak-brook-web-design/', '/lombard-web-design/',
               '/lake-geneva-web-design/', '/new-buffalo-web-design/', '/saugatuck-web-design/',
-              '/park-city-web-design/', '/greenwich-web-design/']
+              '/park-city-web-design/', '/greenwich-web-design/',
+              '/door-county-web-design/', '/hilton-head-web-design/', '/napa-web-design/']
 
 RESEARCH_PATH = '/research/western-suburbs-website-report-2026/'
 DATASET_ORG = {'@type': 'Organization', '@id': f'{SITE}/#business', 'name': 'Elimenti', 'url': f'{SITE}/'}
@@ -390,7 +397,7 @@ PAGES = [
     # (out-of-town pages already rank there): seo/summary-2026-12-11-national.md.
     dict(path='/areas/', file='areas/index.html', lastmod=NATIONAL,
          title='Areas We Serve | Web Design Across the US | Elimenti',
-         description='Where Elimenti designs websites: Chicago\'s western suburbs, Lake Geneva, Harbor Country, Saugatuck, Park City and Greenwich, with local website checks.',
+         description='Where Elimenti designs websites: Chicago\'s western suburbs, Lake Geneva, Door County, Michigan\'s shore, Park City, Napa, Hilton Head and Greenwich.',
          crumbs=[('Areas', '/areas/')],
          schema=[{'@type': 'CollectionPage', '@id': f'{SITE}/areas/#webpage', 'url': f'{SITE}/areas/', 'name': 'Areas we serve',
                   'about': PROVIDER, 'isPartOf': {'@id': f'{SITE}/#website'},
@@ -430,6 +437,27 @@ PAGES = [
          schema=[service('/greenwich-web-design/', 'Web design in Greenwich, CT',
                          'Websites for boutiques, clinics, interior designers, builders, landscape firms and professional practices in Greenwich, built on WordPress or custom-coded.',
                          area=US_TOWN['Greenwich'])]),
+    dict(path='/door-county-web-design/', file='door-county-web-design/index.html', lastmod=NATIONAL,
+         title='Web Design in Door County, WI | Elimenti',
+         description='Websites for Door County inns, restaurants, orchards, galleries, shops and home trades, from Sturgeon Bay to Sister Bay, built for visitors.',
+         crumbs=[('Areas', '/areas/'), ('Door County', '/door-county-web-design/')],
+         schema=[service('/door-county-web-design/', 'Web design in Door County, WI',
+                         'Websites for inns, cottages, restaurants, orchards, wineries, galleries, shops and home trades in Door County, built on WordPress or custom-coded.',
+                         area=US_TOWN['Door County'])]),
+    dict(path='/hilton-head-web-design/', file='hilton-head-web-design/index.html', lastmod=NATIONAL,
+         title='Web Design in Hilton Head Island & Bluffton, SC | Elimenti',
+         description='Websites for Hilton Head Island and Bluffton businesses: rentals, restaurants, golf, clinics and builders, for visitors and new residents alike.',
+         crumbs=[('Areas', '/areas/'), ('Hilton Head', '/hilton-head-web-design/')],
+         schema=[service('/hilton-head-web-design/', 'Web design in Hilton Head Island and Bluffton, SC',
+                         'Websites for rentals, inns, restaurants, outfitters, clinics and home trades on Hilton Head Island and in Bluffton, built on WordPress or custom-coded.',
+                         area=US_TOWN['Hilton Head'])]),
+    dict(path='/napa-web-design/', file='napa-web-design/index.html', lastmod=NATIONAL,
+         title='Web Design in Napa Valley, CA | Elimenti',
+         description='Websites for Napa Valley wineries, inns, restaurants and shops in Napa, Yountville, St. Helena and Calistoga, with booking that works on a phone.',
+         crumbs=[('Areas', '/areas/'), ('Napa Valley', '/napa-web-design/')],
+         schema=[service('/napa-web-design/', 'Web design in Napa Valley, CA',
+                         'Websites for wineries, tasting rooms, inns, restaurants, shops and home trades in Napa, Yountville, St. Helena and Calistoga, built on WordPress or custom-coded.',
+                         area=US_TOWN['Napa Valley'])]),
     # Industries
     dict(path='/med-spa-websites/', file='med-spa-websites/index.html', lastmod=VOLUME,
          title='Med Spa & Medical Spa Website Design, Hinsdale | Elimenti',

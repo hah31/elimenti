@@ -4,7 +4,10 @@
   "harbor-country": "2026-12-11",
   "saugatuck": "2026-12-11",
   "park-city": "2026-12-11",
-  "greenwich": "2026-12-11"
+  "greenwich": "2026-12-11",
+  "door-county": "2026-12-11",
+  "hilton-head": "2026-12-11",
+  "napa": "2026-12-11"
  },
  "towns": {
   "lake-geneva": {
@@ -477,6 +480,310 @@
     "Duda": {
      "n": 1,
      "pct": 2.7
+    }
+   }
+  },
+  "door-county": {
+   "label": "Door County, WI",
+   "municipalities": [
+    "Door County"
+   ],
+   "frame": {
+    "osm_listings_with_website": 216,
+    "excluded": {
+     "public body, nonprofit or not a business": 54,
+     "chain or franchise (location page)": 1,
+     "chain or franchise (brand tag)": 20,
+     "same website as another listing": 8,
+     "no website of its own": 2,
+     "chain or franchise (national domain)": 1
+    },
+    "eligible": 130,
+    "sampled": 60
+   },
+   "sampled": 60,
+   "loaded": 49,
+   "blocked_by_bot_check": 1,
+   "phone": {
+    "shown_count": 36,
+    "not_tappable_count": 10,
+    "not_tappable_of_shown": 27.8,
+    "partly_tappable_count": 6,
+    "malformed_tel_link_count": 5
+   },
+   "copyright": {
+    "year_found_count": 28,
+    "two_plus_years_old_count": 5,
+    "two_plus_years_old_of_found": 17.9,
+    "five_plus_years_old_count": 2,
+    "oldest": 2020,
+    "current_year_count": 18
+   },
+   "https": {
+    "n_known": 53,
+    "problem_count": 4,
+    "problem_pct": 7.5
+   },
+   "contact": {
+    "contact_link_count": 31,
+    "contact_link_broken_count": 3,
+    "no_contact_link_count": 18,
+    "email_link_count": 19
+   },
+   "mobile": {
+    "any_issue_count": 1,
+    "any_issue_pct": 2.0,
+    "no_viewport_tag_count": 0,
+    "scrolls_sideways_count": 0
+   },
+   "local_business_markup": {
+    "count": 9,
+    "pct": 18.4,
+    "missing_count": 40
+   },
+   "meta_description_missing": {
+    "count": 17,
+    "pct": 34.7
+   },
+   "platforms": {
+    "WordPress": {
+     "n": 16,
+     "pct": 32.7
+    },
+    "No builder detected": {
+     "n": 10,
+     "pct": 20.4
+    },
+    "Squarespace": {
+     "n": 6,
+     "pct": 12.2
+    },
+    "Shopify": {
+     "n": 4,
+     "pct": 8.2
+    },
+    "Wix": {
+     "n": 4,
+     "pct": 8.2
+    },
+    "GoDaddy Website Builder": {
+     "n": 3,
+     "pct": 6.1
+    },
+    "Weebly": {
+     "n": 3,
+     "pct": 6.1
+    },
+    "Duda": {
+     "n": 1,
+     "pct": 2.0
+    },
+    "Joomla": {
+     "n": 1,
+     "pct": 2.0
+    },
+    "Hibu or other hosted builder": {
+     "n": 1,
+     "pct": 2.0
+    }
+   }
+  },
+  "hilton-head": {
+   "label": "Hilton Head Island and Bluffton, SC",
+   "municipalities": [
+    "Hilton Head Island",
+    "Bluffton"
+   ],
+   "frame": {
+    "osm_listings_with_website": 178,
+    "excluded": {
+     "public body, nonprofit or not a business": 18,
+     "chain or franchise (brand tag)": 66,
+     "same website as another listing": 13,
+     "chain or franchise (location page)": 4,
+     "no website of its own": 1
+    },
+    "eligible": 76,
+    "sampled": 60
+   },
+   "sampled": 60,
+   "loaded": 46,
+   "blocked_by_bot_check": 2,
+   "phone": {
+    "shown_count": 29,
+    "not_tappable_count": 4,
+    "not_tappable_of_shown": 13.8,
+    "partly_tappable_count": 4,
+    "malformed_tel_link_count": 3
+   },
+   "copyright": {
+    "year_found_count": 31,
+    "two_plus_years_old_count": 1,
+    "two_plus_years_old_of_found": 3.2,
+    "five_plus_years_old_count": 0,
+    "oldest": 2024,
+    "current_year_count": 28
+   },
+   "https": {
+    "n_known": 54,
+    "problem_count": 8,
+    "problem_pct": 14.8
+   },
+   "contact": {
+    "contact_link_count": 33,
+    "contact_link_broken_count": 3,
+    "no_contact_link_count": 13,
+    "email_link_count": 21
+   },
+   "mobile": {
+    "any_issue_count": 2,
+    "any_issue_pct": 4.3,
+    "no_viewport_tag_count": 1,
+    "scrolls_sideways_count": 0
+   },
+   "local_business_markup": {
+    "count": 12,
+    "pct": 26.1,
+    "missing_count": 34
+   },
+   "meta_description_missing": {
+    "count": 6,
+    "pct": 13.0
+   },
+   "platforms": {
+    "No builder detected": {
+     "n": 20,
+     "pct": 43.5
+    },
+    "WordPress": {
+     "n": 17,
+     "pct": 37.0
+    },
+    "Squarespace": {
+     "n": 2,
+     "pct": 4.3
+    },
+    "Shopify": {
+     "n": 2,
+     "pct": 4.3
+    },
+    "Drupal": {
+     "n": 2,
+     "pct": 4.3
+    },
+    "Joomla": {
+     "n": 1,
+     "pct": 2.2
+    },
+    "Webflow": {
+     "n": 1,
+     "pct": 2.2
+    },
+    "Wix": {
+     "n": 1,
+     "pct": 2.2
+    }
+   }
+  },
+  "napa": {
+   "label": "Napa Valley, CA",
+   "municipalities": [
+    "Napa",
+    "Yountville",
+    "St. Helena",
+    "Calistoga"
+   ],
+   "frame": {
+    "osm_listings_with_website": 295,
+    "excluded": {
+     "public body, nonprofit or not a business": 44,
+     "chain or franchise (brand tag)": 114,
+     "chain or franchise (location page)": 4,
+     "same website as another listing": 12
+    },
+    "eligible": 121,
+    "sampled": 60
+   },
+   "sampled": 60,
+   "loaded": 56,
+   "blocked_by_bot_check": 2,
+   "phone": {
+    "shown_count": 42,
+    "not_tappable_count": 5,
+    "not_tappable_of_shown": 11.9,
+    "partly_tappable_count": 3,
+    "malformed_tel_link_count": 7
+   },
+   "copyright": {
+    "year_found_count": 39,
+    "two_plus_years_old_count": 3,
+    "two_plus_years_old_of_found": 7.7,
+    "five_plus_years_old_count": 2,
+    "oldest": 2019,
+    "current_year_count": 35
+   },
+   "https": {
+    "n_known": 58,
+    "problem_count": 0,
+    "problem_pct": 0.0
+   },
+   "contact": {
+    "contact_link_count": 39,
+    "contact_link_broken_count": 0,
+    "no_contact_link_count": 17,
+    "email_link_count": 23
+   },
+   "mobile": {
+    "any_issue_count": 3,
+    "any_issue_pct": 5.4,
+    "no_viewport_tag_count": 0,
+    "scrolls_sideways_count": 0
+   },
+   "local_business_markup": {
+    "count": 19,
+    "pct": 33.9,
+    "missing_count": 37
+   },
+   "meta_description_missing": {
+    "count": 7,
+    "pct": 12.5
+   },
+   "platforms": {
+    "No builder detected": {
+     "n": 21,
+     "pct": 37.5
+    },
+    "WordPress": {
+     "n": 18,
+     "pct": 32.1
+    },
+    "Squarespace": {
+     "n": 5,
+     "pct": 8.9
+    },
+    "Wix": {
+     "n": 4,
+     "pct": 7.1
+    },
+    "Shopify": {
+     "n": 3,
+     "pct": 5.4
+    },
+    "Drupal": {
+     "n": 2,
+     "pct": 3.6
+    },
+    "Webflow": {
+     "n": 1,
+     "pct": 1.8
+    },
+    "Weebly": {
+     "n": 1,
+     "pct": 1.8
+    },
+    "Joomla": {
+     "n": 1,
+     "pct": 1.8
     }
    }
   }

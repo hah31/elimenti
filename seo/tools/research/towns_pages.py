@@ -19,7 +19,9 @@ SUMMARY = os.path.join(ROOT, 'seo', 'data', 'us-towns-2026-summary.json')
 WEST = os.path.join(ROOT, 'seo', 'data', 'western-suburbs-2026-summary.json')
 HUB = os.path.join(ROOT, 'areas', 'index.html')
 PAGES = {'lake-geneva': '/lake-geneva-web-design/', 'harbor-country': '/new-buffalo-web-design/',
-         'saugatuck': '/saugatuck-web-design/', 'park-city': '/park-city-web-design/', 'greenwich': '/greenwich-web-design/'}
+         'saugatuck': '/saugatuck-web-design/', 'door-county': '/door-county-web-design/',
+         'park-city': '/park-city-web-design/', 'napa': '/napa-web-design/', 'hilton-head': '/hilton-head-web-design/',
+         'greenwich': '/greenwich-web-design/'}
 START, END = '<!-- STUDY:table -->', '<!-- /STUDY:table -->'
 
 
@@ -102,6 +104,7 @@ def town_numbers_ok():
                      (t['contact']['no_contact_link_count'], t['loaded']),
                      (t['contact']['contact_link_broken_count'], t['contact']['contact_link_count']),
                      (t['https']['problem_count'], t['https']['n_known']),
+                     (t['phone']['malformed_tel_link_count'], t['loaded']),
                      (t['loaded'], t['sampled'])] + [(v['n'], t['loaded']) for v in t['platforms'].values()]:
             pairs.add((a, b))
         text = re.sub(r'<[^>]+>', ' ', m.group(1))
