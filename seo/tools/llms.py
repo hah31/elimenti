@@ -30,7 +30,8 @@ SECTIONS = [
     ('Services', lambda p: p == '/' or (p in FOOTER['Services'] and not p.startswith('/work/'))),
     # Industry pages that sit under a hub (e.g. /automotive-websites/) aren't in the footer, so match by slug too.
     ('Industries', lambda p: p in FOOTER['Industries'] or p.endswith('-websites/')),
-    ('Areas', lambda p: p in FOOTER['Areas']),
+    # Town pages outside the footer (December 11, 2026) sit under /areas/, so match the hub and the slug too.
+    ('Areas', lambda p: p in FOOTER['Areas'] or p == '/areas/' or p.endswith('-web-design/')),
     ('Work', lambda p: p.startswith('/work/')),
     ('Guides', lambda p: p.startswith('/guides/')),
     ('Research', lambda p: p.startswith('/research/')),

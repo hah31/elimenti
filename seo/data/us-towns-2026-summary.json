@@ -1,0 +1,485 @@
+{
+ "collected": {
+  "lake-geneva": "2026-12-11",
+  "harbor-country": "2026-12-11",
+  "saugatuck": "2026-12-11",
+  "park-city": "2026-12-11",
+  "greenwich": "2026-12-11"
+ },
+ "towns": {
+  "lake-geneva": {
+   "label": "Lake Geneva, WI",
+   "municipalities": [
+    "Lake Geneva",
+    "Williams Bay",
+    "Fontana-on-Geneva Lake"
+   ],
+   "frame": {
+    "osm_listings_with_website": 99,
+    "excluded": {
+     "chain or franchise (brand tag)": 39,
+     "public body, nonprofit or not a business": 9,
+     "same website as another listing": 2
+    },
+    "eligible": 49,
+    "sampled": 49
+   },
+   "sampled": 49,
+   "loaded": 39,
+   "blocked_by_bot_check": 1,
+   "phone": {
+    "shown_count": 29,
+    "not_tappable_count": 13,
+    "not_tappable_of_shown": 44.8,
+    "partly_tappable_count": 1,
+    "malformed_tel_link_count": 2
+   },
+   "copyright": {
+    "year_found_count": 22,
+    "two_plus_years_old_count": 2,
+    "two_plus_years_old_of_found": 9.1,
+    "five_plus_years_old_count": 2,
+    "oldest": 2020,
+    "current_year_count": 20
+   },
+   "https": {
+    "n_known": 46,
+    "problem_count": 7,
+    "problem_pct": 15.2
+   },
+   "contact": {
+    "contact_link_count": 28,
+    "contact_link_broken_count": 0,
+    "no_contact_link_count": 11,
+    "email_link_count": 7
+   },
+   "mobile": {
+    "any_issue_count": 0,
+    "any_issue_pct": 0.0,
+    "no_viewport_tag_count": 0,
+    "scrolls_sideways_count": 0
+   },
+   "local_business_markup": {
+    "count": 7,
+    "pct": 17.9,
+    "missing_count": 32
+   },
+   "meta_description_missing": {
+    "count": 12,
+    "pct": 30.8
+   },
+   "platforms": {
+    "WordPress": {
+     "n": 15,
+     "pct": 38.5
+    },
+    "No builder detected": {
+     "n": 14,
+     "pct": 35.9
+    },
+    "Shopify": {
+     "n": 4,
+     "pct": 10.3
+    },
+    "Squarespace": {
+     "n": 3,
+     "pct": 7.7
+    },
+    "Wix": {
+     "n": 2,
+     "pct": 5.1
+    },
+    "Webflow": {
+     "n": 1,
+     "pct": 2.6
+    }
+   }
+  },
+  "harbor-country": {
+   "label": "New Buffalo and Harbor Country, MI",
+   "municipalities": [
+    "New Buffalo",
+    "Three Oaks",
+    "Chikaming Township",
+    "New Buffalo Township",
+    "Three Oaks Township",
+    "Bridgman"
+   ],
+   "frame": {
+    "osm_listings_with_website": 94,
+    "excluded": {
+     "public body, nonprofit or not a business": 38,
+     "chain or franchise (brand tag)": 23,
+     "chain or franchise (location page)": 1,
+     "chain or franchise (national domain)": 2,
+     "chain or franchise (same site in more than one town)": 1
+    },
+    "eligible": 29,
+    "sampled": 29
+   },
+   "sampled": 29,
+   "loaded": 24,
+   "blocked_by_bot_check": 0,
+   "phone": {
+    "shown_count": 13,
+    "not_tappable_count": 4,
+    "not_tappable_of_shown": 30.8,
+    "partly_tappable_count": 1,
+    "malformed_tel_link_count": 0
+   },
+   "copyright": {
+    "year_found_count": 12,
+    "two_plus_years_old_count": 4,
+    "two_plus_years_old_of_found": 33.3,
+    "five_plus_years_old_count": 1,
+    "oldest": 2017,
+    "current_year_count": 8
+   },
+   "https": {
+    "n_known": 27,
+    "problem_count": 3,
+    "problem_pct": 11.1
+   },
+   "contact": {
+    "contact_link_count": 15,
+    "contact_link_broken_count": 0,
+    "no_contact_link_count": 9,
+    "email_link_count": 8
+   },
+   "mobile": {
+    "any_issue_count": 3,
+    "any_issue_pct": 12.5,
+    "no_viewport_tag_count": 1,
+    "scrolls_sideways_count": 1
+   },
+   "local_business_markup": {
+    "count": 7,
+    "pct": 29.2,
+    "missing_count": 17
+   },
+   "meta_description_missing": {
+    "count": 8,
+    "pct": 33.3
+   },
+   "platforms": {
+    "No builder detected": {
+     "n": 8,
+     "pct": 33.3
+    },
+    "Squarespace": {
+     "n": 7,
+     "pct": 29.2
+    },
+    "WordPress": {
+     "n": 3,
+     "pct": 12.5
+    },
+    "Weebly": {
+     "n": 2,
+     "pct": 8.3
+    },
+    "Wix": {
+     "n": 2,
+     "pct": 8.3
+    },
+    "GoDaddy Website Builder": {
+     "n": 1,
+     "pct": 4.2
+    },
+    "Shopify": {
+     "n": 1,
+     "pct": 4.2
+    }
+   }
+  },
+  "saugatuck": {
+   "label": "Saugatuck and Douglas, MI",
+   "municipalities": [
+    "Saugatuck",
+    "Douglas",
+    "Saugatuck Township"
+   ],
+   "frame": {
+    "osm_listings_with_website": 52,
+    "excluded": {
+     "chain or franchise (brand tag)": 4,
+     "public body, nonprofit or not a business": 23,
+     "same website as another listing": 1,
+     "chain or franchise (same site in more than one town)": 1
+    },
+    "eligible": 23,
+    "sampled": 23
+   },
+   "sampled": 23,
+   "loaded": 21,
+   "blocked_by_bot_check": 0,
+   "phone": {
+    "shown_count": 18,
+    "not_tappable_count": 7,
+    "not_tappable_of_shown": 38.9,
+    "partly_tappable_count": 0,
+    "malformed_tel_link_count": 1
+   },
+   "copyright": {
+    "year_found_count": 14,
+    "two_plus_years_old_count": 1,
+    "two_plus_years_old_of_found": 7.1,
+    "five_plus_years_old_count": 0,
+    "oldest": 2023,
+    "current_year_count": 13
+   },
+   "https": {
+    "n_known": 23,
+    "problem_count": 1,
+    "problem_pct": 4.3
+   },
+   "contact": {
+    "contact_link_count": 15,
+    "contact_link_broken_count": 0,
+    "no_contact_link_count": 6,
+    "email_link_count": 7
+   },
+   "mobile": {
+    "any_issue_count": 1,
+    "any_issue_pct": 4.8,
+    "no_viewport_tag_count": 1,
+    "scrolls_sideways_count": 0
+   },
+   "local_business_markup": {
+    "count": 2,
+    "pct": 9.5,
+    "missing_count": 19
+   },
+   "meta_description_missing": {
+    "count": 8,
+    "pct": 38.1
+   },
+   "platforms": {
+    "WordPress": {
+     "n": 9,
+     "pct": 42.9
+    },
+    "No builder detected": {
+     "n": 5,
+     "pct": 23.8
+    },
+    "Weebly": {
+     "n": 2,
+     "pct": 9.5
+    },
+    "Shopify": {
+     "n": 2,
+     "pct": 9.5
+    },
+    "Drupal": {
+     "n": 1,
+     "pct": 4.8
+    },
+    "GoDaddy Website Builder": {
+     "n": 1,
+     "pct": 4.8
+    },
+    "Hibu or other hosted builder": {
+     "n": 1,
+     "pct": 4.8
+    }
+   }
+  },
+  "park-city": {
+   "label": "Park City, UT",
+   "municipalities": [
+    "Park City"
+   ],
+   "frame": {
+    "osm_listings_with_website": 104,
+    "excluded": {
+     "public body, nonprofit or not a business": 7,
+     "chain or franchise (brand tag)": 9,
+     "chain or franchise (location page)": 1,
+     "same website as another listing": 20
+    },
+    "eligible": 67,
+    "sampled": 60
+   },
+   "sampled": 60,
+   "loaded": 47,
+   "blocked_by_bot_check": 4,
+   "phone": {
+    "shown_count": 28,
+    "not_tappable_count": 5,
+    "not_tappable_of_shown": 17.9,
+    "partly_tappable_count": 1,
+    "malformed_tel_link_count": 2
+   },
+   "copyright": {
+    "year_found_count": 33,
+    "two_plus_years_old_count": 4,
+    "two_plus_years_old_of_found": 12.1,
+    "five_plus_years_old_count": 2,
+    "oldest": 2017,
+    "current_year_count": 25
+   },
+   "https": {
+    "n_known": 49,
+    "problem_count": 2,
+    "problem_pct": 4.1
+   },
+   "contact": {
+    "contact_link_count": 31,
+    "contact_link_broken_count": 3,
+    "no_contact_link_count": 16,
+    "email_link_count": 16
+   },
+   "mobile": {
+    "any_issue_count": 1,
+    "any_issue_pct": 2.1,
+    "no_viewport_tag_count": 1,
+    "scrolls_sideways_count": 0
+   },
+   "local_business_markup": {
+    "count": 15,
+    "pct": 31.9,
+    "missing_count": 32
+   },
+   "meta_description_missing": {
+    "count": 8,
+    "pct": 17.0
+   },
+   "platforms": {
+    "No builder detected": {
+     "n": 15,
+     "pct": 31.9
+    },
+    "WordPress": {
+     "n": 10,
+     "pct": 21.3
+    },
+    "Wix": {
+     "n": 8,
+     "pct": 17.0
+    },
+    "Squarespace": {
+     "n": 5,
+     "pct": 10.6
+    },
+    "Shopify": {
+     "n": 5,
+     "pct": 10.6
+    },
+    "Weebly": {
+     "n": 1,
+     "pct": 2.1
+    },
+    "Drupal": {
+     "n": 1,
+     "pct": 2.1
+    },
+    "GoDaddy Website Builder": {
+     "n": 1,
+     "pct": 2.1
+    },
+    "Webflow": {
+     "n": 1,
+     "pct": 2.1
+    }
+   }
+  },
+  "greenwich": {
+   "label": "Greenwich, CT",
+   "municipalities": [
+    "Greenwich"
+   ],
+   "frame": {
+    "osm_listings_with_website": 107,
+    "excluded": {
+     "public body, nonprofit or not a business": 36,
+     "chain or franchise (brand tag)": 23,
+     "no website of its own": 1,
+     "chain or franchise (location page)": 1,
+     "same website as another listing": 2
+    },
+    "eligible": 44,
+    "sampled": 44
+   },
+   "sampled": 44,
+   "loaded": 37,
+   "blocked_by_bot_check": 3,
+   "phone": {
+    "shown_count": 24,
+    "not_tappable_count": 5,
+    "not_tappable_of_shown": 20.8,
+    "partly_tappable_count": 3,
+    "malformed_tel_link_count": 2
+   },
+   "copyright": {
+    "year_found_count": 21,
+    "two_plus_years_old_count": 4,
+    "two_plus_years_old_of_found": 19.0,
+    "five_plus_years_old_count": 3,
+    "oldest": 2018,
+    "current_year_count": 16
+   },
+   "https": {
+    "n_known": 37,
+    "problem_count": 0,
+    "problem_pct": 0.0
+   },
+   "contact": {
+    "contact_link_count": 27,
+    "contact_link_broken_count": 1,
+    "no_contact_link_count": 10,
+    "email_link_count": 9
+   },
+   "mobile": {
+    "any_issue_count": 2,
+    "any_issue_pct": 5.4,
+    "no_viewport_tag_count": 0,
+    "scrolls_sideways_count": 0
+   },
+   "local_business_markup": {
+    "count": 5,
+    "pct": 13.5,
+    "missing_count": 32
+   },
+   "meta_description_missing": {
+    "count": 12,
+    "pct": 32.4
+   },
+   "platforms": {
+    "No builder detected": {
+     "n": 19,
+     "pct": 51.4
+    },
+    "WordPress": {
+     "n": 8,
+     "pct": 21.6
+    },
+    "Squarespace": {
+     "n": 4,
+     "pct": 10.8
+    },
+    "Webflow": {
+     "n": 2,
+     "pct": 5.4
+    },
+    "Drupal": {
+     "n": 1,
+     "pct": 2.7
+    },
+    "Wix": {
+     "n": 1,
+     "pct": 2.7
+    },
+    "Weebly": {
+     "n": 1,
+     "pct": 2.7
+    },
+    "Duda": {
+     "n": 1,
+     "pct": 2.7
+    }
+   }
+  }
+ },
+ "method": "We took every business mapped in OpenStreetMap inside each area's municipal boundaries with a website, removed chains, franchises, public bodies, nonprofits and listings without a site of their own, kept one entry per website and, where more than 60 qualified, picked 60 at random. Homepages were loaded on a phone-sized screen (390 by 844) with the page checks from the western suburbs study. We didn't run speed scores: they depend on the test machine, so they wouldn't compare fairly with the report's."
+}

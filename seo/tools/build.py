@@ -53,6 +53,9 @@ BOOST = '2026-12-10'
 CONVERT = '2026-12-10'
 # Catch-up pass on files untouched since November: the privacy policy now lists the form's required fields and says a call is optional.
 CATCHUP = '2026-12-11'
+# National locations pass: town pages outside Chicagoland, each with its own website checks
+# (seo/data/us-towns-2026-summary.json), and the /areas/ hub. See seo/summary-2026-12-11-national.md.
+NATIONAL = '2026-12-11'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -233,6 +236,24 @@ def examples_list(path, name, items):
 
 TOWN = {n: city(n, w) for n, w in TOWNS}
 
+# Towns outside Chicagoland with their own pages (December 11, 2026). Kept out of the shared AREA_SERVED
+# block: each page's Service node names its own area.
+US_TOWN = {
+    'Lake Geneva': [{'@type': 'City', 'name': 'Lake Geneva, WI', 'sameAs': 'https://en.wikipedia.org/wiki/Lake_Geneva,_Wisconsin'},
+                    {'@type': 'City', 'name': 'Williams Bay, WI', 'sameAs': 'https://en.wikipedia.org/wiki/Williams_Bay,_Wisconsin'},
+                    {'@type': 'City', 'name': 'Fontana-on-Geneva Lake, WI', 'sameAs': 'https://en.wikipedia.org/wiki/Fontana-on-Geneva_Lake,_Wisconsin'}],
+    'Harbor Country': [{'@type': 'Place', 'name': 'Harbor Country, MI', 'sameAs': 'https://en.wikipedia.org/wiki/Harbor_Country'},
+                       {'@type': 'City', 'name': 'New Buffalo, MI', 'sameAs': 'https://en.wikipedia.org/wiki/New_Buffalo,_Michigan'},
+                       {'@type': 'City', 'name': 'Three Oaks, MI', 'sameAs': 'https://en.wikipedia.org/wiki/Three_Oaks,_Michigan'}],
+    'Saugatuck': [{'@type': 'City', 'name': 'Saugatuck, MI', 'sameAs': 'https://en.wikipedia.org/wiki/Saugatuck,_Michigan'},
+                  {'@type': 'City', 'name': 'Douglas, MI', 'sameAs': 'https://en.wikipedia.org/wiki/Douglas,_Michigan'}],
+    'Park City': [{'@type': 'City', 'name': 'Park City, UT', 'sameAs': 'https://en.wikipedia.org/wiki/Park_City,_Utah'}],
+    'Greenwich': [{'@type': 'City', 'name': 'Greenwich, CT', 'sameAs': 'https://en.wikipedia.org/wiki/Greenwich,_Connecticut'}],
+}
+AREA_PAGES = ['/chicago-suburbs-web-design/', '/hinsdale-web-design/', '/oak-brook-web-design/', '/lombard-web-design/',
+              '/lake-geneva-web-design/', '/new-buffalo-web-design/', '/saugatuck-web-design/',
+              '/park-city-web-design/', '/greenwich-web-design/']
+
 RESEARCH_PATH = '/research/western-suburbs-website-report-2026/'
 DATASET_ORG = {'@type': 'Organization', '@id': f'{SITE}/#business', 'name': 'Elimenti', 'url': f'{SITE}/'}
 RESEARCH_SCHEMA = [
@@ -333,7 +354,7 @@ PAGES = [
     # Locations
     # Dec 5, 2026: the towns outside Hinsdale and Oak Brook have no study numbers of their own (the 20 neighboring-suburb
     # sites are spread over 8 towns), so they get sections here rather than town pages (CLAUDE.md).
-    dict(path='/chicago-suburbs-web-design/', file='chicago-suburbs-web-design/index.html', lastmod=LOCATIONS,
+    dict(path='/chicago-suburbs-web-design/', file='chicago-suburbs-web-design/index.html', lastmod=NATIONAL,
          title='Web Design for Chicago\'s Western Suburbs | Elimenti',
          description='Web design for independent businesses in Naperville, Downers Grove, Elmhurst, La Grange, Westmont, Western Springs, Burr Ridge and nearby towns.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/')],
@@ -364,6 +385,51 @@ PAGES = [
          schema=[service('/lombard-web-design/', 'Web design in Lombard, IL',
                          'Websites for shops, restaurants, contractors and professional firms in Lombard, built on WordPress or custom-coded.',
                          area=[TOWN['Lombard']])]),
+    # National locations (December 11, 2026). Each page has its own website checks from towns.py and sourced
+    # local facts, so none is a town-name swap (CLAUDE.md). Picked by weak Google results for "web design [town]"
+    # (out-of-town pages already rank there): seo/summary-2026-12-11-national.md.
+    dict(path='/areas/', file='areas/index.html', lastmod=NATIONAL,
+         title='Areas We Serve | Web Design Across the US | Elimenti',
+         description='Where Elimenti designs websites: Chicago\'s western suburbs, Lake Geneva, Harbor Country, Saugatuck, Park City and Greenwich, with local website checks.',
+         crumbs=[('Areas', '/areas/')],
+         schema=[{'@type': 'CollectionPage', '@id': f'{SITE}/areas/#webpage', 'url': f'{SITE}/areas/', 'name': 'Areas we serve',
+                  'about': PROVIDER, 'isPartOf': {'@id': f'{SITE}/#website'},
+                  'hasPart': [{'@id': f'{SITE}{a}#webpage'} for a in AREA_PAGES]}]),
+    dict(path='/lake-geneva-web-design/', file='lake-geneva-web-design/index.html', lastmod=NATIONAL,
+         title='Web Design in Lake Geneva, WI | Elimenti',
+         description='Websites for Lake Geneva lodging, restaurants, marinas, shops and the trades behind lake homes, built for visitors from Chicago and Milwaukee.',
+         crumbs=[('Areas', '/areas/'), ('Lake Geneva', '/lake-geneva-web-design/')],
+         schema=[service('/lake-geneva-web-design/', 'Web design in Lake Geneva, WI',
+                         'Websites for lodging, restaurants, marinas, shops, venues and home trades around Geneva Lake, built on WordPress or custom-coded.',
+                         area=US_TOWN['Lake Geneva'])]),
+    dict(path='/new-buffalo-web-design/', file='new-buffalo-web-design/index.html', lastmod=NATIONAL,
+         title='Web Design in New Buffalo & Harbor Country, MI | Elimenti',
+         description='Websites for New Buffalo, Three Oaks, Union Pier and the rest of Harbor Country, built for Chicago weekenders, with hours labeled in Eastern Time.',
+         crumbs=[('Areas', '/areas/'), ('New Buffalo', '/new-buffalo-web-design/')],
+         schema=[service('/new-buffalo-web-design/', 'Web design in New Buffalo and Harbor Country, MI',
+                         'Websites for inns, cottages, restaurants, wineries, galleries, shops and home trades in Harbor Country, built on WordPress or custom-coded.',
+                         area=US_TOWN['Harbor Country'])]),
+    dict(path='/saugatuck-web-design/', file='saugatuck-web-design/index.html', lastmod=NATIONAL,
+         title='Web Design in Saugatuck & Douglas, MI | Elimenti',
+         description='Websites for Saugatuck and Douglas galleries, inns, shops and restaurants, built to keep selling after the summer crowd goes home.',
+         crumbs=[('Areas', '/areas/'), ('Saugatuck', '/saugatuck-web-design/')],
+         schema=[service('/saugatuck-web-design/', 'Web design in Saugatuck and Douglas, MI',
+                         'Websites for galleries, inns, bed and breakfasts, shops and restaurants in Saugatuck and Douglas, built on WordPress or custom-coded.',
+                         area=US_TOWN['Saugatuck'])]),
+    dict(path='/park-city-web-design/', file='park-city-web-design/index.html', lastmod=NATIONAL,
+         title='Web Design in Park City, UT | Elimenti',
+         description='Websites for Park City galleries, restaurants, lodging and mountain-home trades, built for visitors planning from out of state.',
+         crumbs=[('Areas', '/areas/'), ('Park City', '/park-city-web-design/')],
+         schema=[service('/park-city-web-design/', 'Web design in Park City, UT',
+                         'Websites for galleries, restaurants, lodging, outfitters and mountain-home trades in Park City, built on WordPress or custom-coded.',
+                         area=US_TOWN['Park City'])]),
+    dict(path='/greenwich-web-design/', file='greenwich-web-design/index.html', lastmod=NATIONAL,
+         title='Web Design in Greenwich, CT | Elimenti',
+         description='Websites for businesses in Greenwich, Old Greenwich, Riverside and Cos Cob: boutiques, clinics, designers, builders and professional firms.',
+         crumbs=[('Areas', '/areas/'), ('Greenwich', '/greenwich-web-design/')],
+         schema=[service('/greenwich-web-design/', 'Web design in Greenwich, CT',
+                         'Websites for boutiques, clinics, interior designers, builders, landscape firms and professional practices in Greenwich, built on WordPress or custom-coded.',
+                         area=US_TOWN['Greenwich'])]),
     # Industries
     dict(path='/med-spa-websites/', file='med-spa-websites/index.html', lastmod=VOLUME,
          title='Med Spa & Medical Spa Website Design, Hinsdale | Elimenti',
@@ -811,11 +877,11 @@ PAGES = [
                   'affiliation': {'@type': 'CollegeOrUniversity', 'name': 'University of Illinois Urbana-Champaign',
                                   'sameAs': 'https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign'},
                   'knowsAbout': ['Web design', 'WordPress', 'Copywriting', 'Website performance']}]),
-    dict(path='/faq/', file='faq/index.html', lastmod=LOCATIONS, nav='faq',
+    dict(path='/faq/', file='faq/index.html', lastmod=NATIONAL, nav='faq',
          title='Web Design FAQ: Cost, Timing, Ownership | Elimenti',
          description='What drives a website\'s cost, WordPress or custom-coded, who owns it and how updates work. Straight answers from Elimenti, a Hinsdale web design studio.',
          crumbs=[('FAQ', '/faq/')], schema=[]),
-    dict(path='/contact/', file='contact/index.html', lastmod=CONVERT, cta=False,
+    dict(path='/contact/', file='contact/index.html', lastmod=NATIONAL, cta=False,
          title='Contact Elimenti | Get a Website Proposal',
          description='Tell Elimenti about your business in a few lines. Hashim replies within one business day, by email or a call, and the written proposal is free.',
          crumbs=[('Contact', '/contact/')],
@@ -892,7 +958,8 @@ FOOTER_GROUPS = [
     ('Areas', [('/chicago-suburbs-web-design/', 'Chicago suburbs'), ('/hinsdale-web-design/', 'Hinsdale'),
                ('/oak-brook-web-design/', 'Oak Brook'), ('/lombard-web-design/', 'Lombard'),
                ('/chicago-suburbs-web-design/#naperville', 'Naperville'), ('/chicago-suburbs-web-design/#western-springs', 'Western Springs'),
-               ('/chicago-suburbs-web-design/#burr-ridge', 'Burr Ridge')]),
+               ('/chicago-suburbs-web-design/#burr-ridge', 'Burr Ridge'),
+               ('/areas/', 'All areas')]),
     ('Studio', [('/about/', 'About'), ('/faq/', 'FAQ'), ('/guides/', 'Guides'),
                 ('/research/western-suburbs-website-report-2026/', 'Website report 2026'), ('/contact/', 'Contact')]),
 ]
