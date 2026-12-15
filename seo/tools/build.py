@@ -56,6 +56,10 @@ CATCHUP = '2026-12-11'
 # National locations pass: town pages outside Chicagoland, each with its own website checks
 # (seo/data/us-towns-2026-summary.json), and the /areas/ hub. See seo/summary-2026-12-11-national.md.
 NATIONAL = '2026-12-11'
+# Western suburbs pass: town pages for Naperville, Downers Grove, La Grange and Western Springs, each with its
+# own website checks (towns.py, December 14), the hub's town table, and stronger Hinsdale and Lombard pages.
+# See seo/summary-2026-12-14-suburbs.md.
+SUBURBS = '2026-12-14'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -257,6 +261,7 @@ US_TOWN = {
                     {'@type': 'City', 'name': 'Napa, CA', 'sameAs': 'https://en.wikipedia.org/wiki/Napa,_California'}],
 }
 AREA_PAGES = ['/chicago-suburbs-web-design/', '/hinsdale-web-design/', '/oak-brook-web-design/', '/lombard-web-design/',
+              '/naperville-web-design/', '/downers-grove-web-design/', '/la-grange-web-design/', '/western-springs-web-design/',
               '/lake-geneva-web-design/', '/new-buffalo-web-design/', '/saugatuck-web-design/',
               '/park-city-web-design/', '/greenwich-web-design/',
               '/door-county-web-design/', '/hilton-head-web-design/', '/napa-web-design/']
@@ -359,9 +364,11 @@ PAGES = [
                   'isPartOf': {'@id': f'{SITE}/#website'}}]),
 
     # Locations
-    # Dec 5, 2026: the towns outside Hinsdale and Oak Brook have no study numbers of their own (the 20 neighboring-suburb
-    # sites are spread over 8 towns), so they get sections here rather than town pages (CLAUDE.md).
-    dict(path='/chicago-suburbs-web-design/', file='chicago-suburbs-web-design/index.html', lastmod=NATIONAL,
+    # Dec 5, 2026: the towns outside Hinsdale and Oak Brook had no study numbers of their own (the 20 neighboring-suburb
+    # sites are spread over 8 towns), so they got sections here. Dec 14: towns.py gave Naperville, Downers Grove,
+    # La Grange, Western Springs and Lombard their own checks, so those have pages; the hub lists them, carries the
+    # town table and keeps sections for the towns without one (Burr Ridge and Clarendon Hills were too small to sample).
+    dict(path='/chicago-suburbs-web-design/', file='chicago-suburbs-web-design/index.html', lastmod=SUBURBS,
          title='Web Design for Chicago\'s Western Suburbs | Elimenti',
          description='Web design for independent businesses in Naperville, Downers Grove, Elmhurst, La Grange, Westmont, Western Springs, Burr Ridge and nearby towns.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/')],
@@ -369,14 +376,15 @@ PAGES = [
                          'Websites for independent businesses across Chicago\'s western suburbs, including Naperville, Downers Grove, Elmhurst, La Grange, Westmont, Western Springs, Burr Ridge, Clarendon Hills, Lombard and Glen Ellyn, built on WordPress or custom-coded.')]),
     # Dec 5, 2026: "Local Web Designer" for "web designer hinsdale" searches, where Google's AI Overview names
     # Elimenti but no Elimenti page was in the top 9.
-    dict(path='/hinsdale-web-design/', file='hinsdale-web-design/index.html', lastmod=LOCATIONS,
+    # Dec 14, 2026: the Chamber's event calendar, a photo of a Burdi show on Hinsdale Avenue, an events FAQ.
+    dict(path='/hinsdale-web-design/', file='hinsdale-web-design/index.html', lastmod=SUBURBS,
          title='Web Design in Hinsdale, IL | Local Web Designer | Elimenti',
          description='Websites for Hinsdale boutiques, clinics, builders and firms, on WordPress or custom-coded, from a web designer based in Hinsdale with real work in town.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Hinsdale', '/hinsdale-web-design/')],
          schema=[service('/hinsdale-web-design/', 'Web design in Hinsdale, IL',
                          'Websites for Hinsdale boutiques, clinics, builders and professional firms, built on WordPress or custom-coded.', area=[TOWN['Hinsdale']])]),
     # Dec 5, 2026: Oakbrook Terrace added (the study counts it with Oak Brook: 62 sites between them).
-    dict(path='/oak-brook-web-design/', file='oak-brook-web-design/index.html', lastmod=BOOST,
+    dict(path='/oak-brook-web-design/', file='oak-brook-web-design/index.html', lastmod=SUBURBS,
          title='Web Design in Oak Brook & Oakbrook Terrace, IL | Elimenti',
          description='Websites for firms, clinics and shops in Oak Brook and Oakbrook Terrace, on WordPress or custom-coded, from a studio next door in Hinsdale.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Oak Brook', '/oak-brook-web-design/')],
@@ -385,17 +393,50 @@ PAGES = [
                          area=[TOWN['Oak Brook'], TOWN['Oakbrook Terrace']])]),
     # Dec 10, 2026: Lombard got its own page because there's real work there (ABN Construction Group's office
     # is in Lombard), not a town-name swap. Its old hub section now points here.
-    dict(path='/lombard-web-design/', file='lombard-web-design/index.html', lastmod=CONVERT,
+    # Dec 14, 2026: its own website checks (towns.py).
+    dict(path='/lombard-web-design/', file='lombard-web-design/index.html', lastmod=SUBURBS,
          title='Web Design in Lombard, IL | Elimenti',
          description="Websites for Lombard shops, restaurants, contractors and firms, on WordPress or custom-coded, from a Hinsdale studio with a Lombard client.",
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Lombard', '/lombard-web-design/')],
          schema=[service('/lombard-web-design/', 'Web design in Lombard, IL',
                          'Websites for shops, restaurants, contractors and professional firms in Lombard, built on WordPress or custom-coded.',
                          area=[TOWN['Lombard']])]),
+    # Dec 14, 2026: western suburbs with their own website checks (towns.py) and sourced local facts, so none is a
+    # town-name swap (CLAUDE.md). Picked by Google results on December 14: out-of-town agencies' copy-paste pages rank
+    # for every one, and the hub's sections ranked for none. Naperville is the one suburb with measurable volume
+    # (320 a month for "web design naperville", seodata.dev).
+    dict(path='/naperville-web-design/', file='naperville-web-design/index.html', lastmod=SUBURBS,
+         title='Web Design in Naperville, IL | Elimenti',
+         description='Websites for Naperville shops, restaurants, practices and firms, from downtown and Route 59 to the I-88 offices, on WordPress or custom-coded.',
+         crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Naperville', '/naperville-web-design/')],
+         schema=[service('/naperville-web-design/', 'Web design in Naperville, IL',
+                         'Websites for shops, restaurants, practices, professional firms and home services in Naperville, built on WordPress or custom-coded.',
+                         area=[TOWN['Naperville']])]),
+    dict(path='/downers-grove-web-design/', file='downers-grove-web-design/index.html', lastmod=SUBURBS,
+         title='Web Design in Downers Grove, IL | Elimenti',
+         description='Websites for Downers Grove shops, restaurants, business services and builders, on WordPress or custom-coded, from a Hinsdale studio on the same Metra line.',
+         crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Downers Grove', '/downers-grove-web-design/')],
+         schema=[service('/downers-grove-web-design/', 'Web design in Downers Grove, IL',
+                         'Websites for restaurants, shops, studios, business services, builders and designers in Downers Grove, built on WordPress or custom-coded.',
+                         area=[TOWN['Downers Grove']])]),
+    dict(path='/la-grange-web-design/', file='la-grange-web-design/index.html', lastmod=SUBURBS,
+         title='Web Design in La Grange, IL | Elimenti',
+         description='Websites for La Grange restaurants, shops and home trades, built for a downtown that runs on events, on WordPress or custom-coded.',
+         crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('La Grange', '/la-grange-web-design/')],
+         schema=[service('/la-grange-web-design/', 'Web design in La Grange, IL',
+                         'Websites for restaurants, shops, salons, contractors and designers in La Grange, built on WordPress or custom-coded.',
+                         area=[TOWN['La Grange']])]),
+    dict(path='/western-springs-web-design/', file='western-springs-web-design/index.html', lastmod=SUBURBS,
+         title='Web Design in Western Springs, IL | Elimenti',
+         description='Websites for Western Springs shops, cafés, studios and home businesses, on WordPress or custom-coded, from a web designer next door in Hinsdale.',
+         crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Western Springs', '/western-springs-web-design/')],
+         schema=[service('/western-springs-web-design/', 'Web design in Western Springs, IL',
+                         'Websites for shops, cafés, studios, design firms and home trades in Western Springs, built on WordPress or custom-coded.',
+                         area=[TOWN['Western Springs']])]),
     # National locations (December 11, 2026). Each page has its own website checks from towns.py and sourced
     # local facts, so none is a town-name swap (CLAUDE.md). Picked by weak Google results for "web design [town]"
     # (out-of-town pages already rank there): seo/summary-2026-12-11-national.md.
-    dict(path='/areas/', file='areas/index.html', lastmod=NATIONAL,
+    dict(path='/areas/', file='areas/index.html', lastmod=SUBURBS,
          title='Areas We Serve | Web Design Across the US | Elimenti',
          description='Where Elimenti designs websites: Chicago\'s western suburbs, Lake Geneva, Door County, Michigan\'s shore, Park City, Napa, Hilton Head and Greenwich.',
          crumbs=[('Areas', '/areas/')],
@@ -863,7 +904,7 @@ PAGES = [
                             'Elimenti designed and custom-coded the website for 1 of 1 Car Club, a private, invitation-only Porsche club based in Chicago and Dallas.',
                             {'@type': 'Organization', 'name': '1 of 1 Car Club', 'url': 'https://1of1carclub.com/'},
                             ['/assets/img/work/1-of-1-car-club-desktop-1200.webp', '/assets/img/work/1-of-1-car-club-phone.webp'])]),
-    dict(path='/work/abn-construction-group/', file='work/abn-construction-group/index.html', lastmod=BOOST, nav='work',
+    dict(path='/work/abn-construction-group/', file='work/abn-construction-group/index.html', lastmod=SUBURBS, nav='work',
          title='ABN Construction Group Website Care Case Study | Elimenti',
          description='How Elimenti keeps ABN Construction Group\'s WordPress site current: eight new project pages with facts and write-ups, and an automotive category.',
          crumbs=[('Work', '/work/'), ('ABN Construction Group', '/work/abn-construction-group/')],
@@ -872,7 +913,7 @@ PAGES = [
                             {'@type': 'GeneralContractor', 'name': 'ABN Construction Group', 'url': 'https://abnconstruction.com/',
                              'address': {'@type': 'PostalAddress', 'addressLocality': 'Lombard', 'addressRegion': 'IL', 'addressCountry': 'US'}},
                             ['/assets/img/work/abn-construction-group-desktop-1200.webp', '/assets/img/work/abn-construction-group-phone.webp'])]),
-    dict(path='/work/burdi-clothing/', file='work/burdi-clothing/index.html', lastmod=BOOST, nav='work',
+    dict(path='/work/burdi-clothing/', file='work/burdi-clothing/index.html', lastmod=SUBURBS, nav='work',
          title='Burdi Clothing Website Edits Case Study, Hinsdale | Elimenti',
          description='Elimenti makes targeted edits to Burdi Clothing\'s WordPress site in Hinsdale, including the pages for its charity car shows and a book signing.',
          crumbs=[('Work', '/work/'), ('Burdi Clothing', '/work/burdi-clothing/')],
@@ -984,9 +1025,9 @@ FOOTER_GROUPS = [
                     ('/automotive-websites/', 'Automotive'), ('/menswear-store-websites/', 'Menswear stores'),
                     ('/industries/', 'All industries')]),
     ('Areas', [('/chicago-suburbs-web-design/', 'Chicago suburbs'), ('/hinsdale-web-design/', 'Hinsdale'),
-               ('/oak-brook-web-design/', 'Oak Brook'), ('/lombard-web-design/', 'Lombard'),
-               ('/chicago-suburbs-web-design/#naperville', 'Naperville'), ('/chicago-suburbs-web-design/#western-springs', 'Western Springs'),
-               ('/chicago-suburbs-web-design/#burr-ridge', 'Burr Ridge'),
+               ('/oak-brook-web-design/', 'Oak Brook'), ('/naperville-web-design/', 'Naperville'),
+               ('/downers-grove-web-design/', 'Downers Grove'), ('/lombard-web-design/', 'Lombard'),
+               ('/la-grange-web-design/', 'La Grange'), ('/western-springs-web-design/', 'Western Springs'),
                ('/areas/', 'All areas')]),
     ('Studio', [('/about/', 'About'), ('/faq/', 'FAQ'), ('/guides/', 'Guides'),
                 ('/research/western-suburbs-website-report-2026/', 'Website report 2026'), ('/contact/', 'Contact')]),
