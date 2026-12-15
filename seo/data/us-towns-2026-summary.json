@@ -7,7 +7,14 @@
   "greenwich": "2026-12-11",
   "door-county": "2026-12-11",
   "hilton-head": "2026-12-11",
-  "napa": "2026-12-11"
+  "napa": "2026-12-11",
+  "naperville": "2026-12-15",
+  "lombard": "2026-12-15",
+  "western-springs": "2026-12-15",
+  "burr-ridge": "2026-12-15",
+  "la-grange": "2026-12-15",
+  "clarendon-hills": "2026-12-15",
+  "downers-grove": "2026-12-15"
  },
  "towns": {
   "lake-geneva": {
@@ -784,6 +791,638 @@
     "Joomla": {
      "n": 1,
      "pct": 1.8
+    }
+   }
+  },
+  "naperville": {
+   "label": "Naperville, IL",
+   "municipalities": [
+    "Naperville"
+   ],
+   "frame": {
+    "osm_listings_with_website": 1409,
+    "excluded": {
+     "chain or franchise (brand tag)": 680,
+     "no website of its own": 4,
+     "chain or franchise (location page)": 48,
+     "chain or franchise (same site in more than one town)": 7,
+     "same website as another listing": 6,
+     "public body, nonprofit or not a business": 92,
+     "chain or franchise (national domain)": 3
+    },
+    "eligible": 569,
+    "sampled": 60
+   },
+   "sampled": 60,
+   "loaded": 48,
+   "blocked_by_bot_check": 2,
+   "phone": {
+    "shown_count": 38,
+    "not_tappable_count": 6,
+    "not_tappable_of_shown": 15.8,
+    "partly_tappable_count": 6,
+    "malformed_tel_link_count": 4
+   },
+   "copyright": {
+    "year_found_count": 39,
+    "two_plus_years_old_count": 6,
+    "two_plus_years_old_of_found": 15.4,
+    "five_plus_years_old_count": 2,
+    "oldest": 2015,
+    "current_year_count": 30
+   },
+   "https": {
+    "n_known": 53,
+    "problem_count": 5,
+    "problem_pct": 9.4
+   },
+   "contact": {
+    "contact_link_count": 38,
+    "contact_link_broken_count": 3,
+    "no_contact_link_count": 10,
+    "email_link_count": 18
+   },
+   "mobile": {
+    "any_issue_count": 2,
+    "any_issue_pct": 4.2,
+    "no_viewport_tag_count": 0,
+    "scrolls_sideways_count": 1
+   },
+   "local_business_markup": {
+    "count": 17,
+    "pct": 35.4,
+    "missing_count": 31
+   },
+   "meta_description_missing": {
+    "count": 15,
+    "pct": 31.2
+   },
+   "platforms": {
+    "WordPress": {
+     "n": 25,
+     "pct": 52.1
+    },
+    "No builder detected": {
+     "n": 10,
+     "pct": 20.8
+    },
+    "Wix": {
+     "n": 4,
+     "pct": 8.3
+    },
+    "Duda": {
+     "n": 3,
+     "pct": 6.2
+    },
+    "Shopify": {
+     "n": 2,
+     "pct": 4.2
+    },
+    "Squarespace": {
+     "n": 1,
+     "pct": 2.1
+    },
+    "Hibu or other hosted builder": {
+     "n": 1,
+     "pct": 2.1
+    },
+    "Webflow": {
+     "n": 1,
+     "pct": 2.1
+    },
+    "GoDaddy Website Builder": {
+     "n": 1,
+     "pct": 2.1
+    }
+   }
+  },
+  "lombard": {
+   "label": "Lombard, IL",
+   "municipalities": [
+    "Lombard"
+   ],
+   "frame": {
+    "osm_listings_with_website": 139,
+    "excluded": {
+     "chain or franchise (brand tag)": 86,
+     "chain or franchise (same site in more than one town)": 1,
+     "chain or franchise (location page)": 3,
+     "public body, nonprofit or not a business": 7,
+     "same website as another listing": 1
+    },
+    "eligible": 41,
+    "sampled": 41
+   },
+   "sampled": 41,
+   "loaded": 29,
+   "blocked_by_bot_check": 1,
+   "phone": {
+    "shown_count": 16,
+    "not_tappable_count": 3,
+    "not_tappable_of_shown": 18.8,
+    "partly_tappable_count": 2,
+    "malformed_tel_link_count": 1
+   },
+   "copyright": {
+    "year_found_count": 18,
+    "two_plus_years_old_count": 4,
+    "two_plus_years_old_of_found": 22.2,
+    "five_plus_years_old_count": 1,
+    "oldest": 2020,
+    "current_year_count": 13
+   },
+   "https": {
+    "n_known": 34,
+    "problem_count": 4,
+    "problem_pct": 11.8
+   },
+   "contact": {
+    "contact_link_count": 16,
+    "contact_link_broken_count": 1,
+    "no_contact_link_count": 13,
+    "email_link_count": 8
+   },
+   "mobile": {
+    "any_issue_count": 1,
+    "any_issue_pct": 3.4,
+    "no_viewport_tag_count": 0,
+    "scrolls_sideways_count": 0
+   },
+   "local_business_markup": {
+    "count": 8,
+    "pct": 27.6,
+    "missing_count": 21
+   },
+   "meta_description_missing": {
+    "count": 5,
+    "pct": 17.2
+   },
+   "platforms": {
+    "No builder detected": {
+     "n": 15,
+     "pct": 51.7
+    },
+    "WordPress": {
+     "n": 5,
+     "pct": 17.2
+    },
+    "Hibu or other hosted builder": {
+     "n": 2,
+     "pct": 6.9
+    },
+    "Wix": {
+     "n": 2,
+     "pct": 6.9
+    },
+    "Squarespace": {
+     "n": 2,
+     "pct": 6.9
+    },
+    "Webflow": {
+     "n": 1,
+     "pct": 3.4
+    },
+    "Shopify": {
+     "n": 1,
+     "pct": 3.4
+    },
+    "Duda": {
+     "n": 1,
+     "pct": 3.4
+    }
+   }
+  },
+  "western-springs": {
+   "label": "Western Springs, IL",
+   "municipalities": [
+    "Western Springs"
+   ],
+   "frame": {
+    "osm_listings_with_website": 38,
+    "excluded": {
+     "chain or franchise (brand tag)": 12,
+     "public body, nonprofit or not a business": 7
+    },
+    "eligible": 19,
+    "sampled": 19
+   },
+   "sampled": 19,
+   "loaded": 17,
+   "blocked_by_bot_check": 1,
+   "phone": {
+    "shown_count": 13,
+    "not_tappable_count": 6,
+    "not_tappable_of_shown": 46.2,
+    "partly_tappable_count": 1,
+    "malformed_tel_link_count": 2
+   },
+   "copyright": {
+    "year_found_count": 12,
+    "two_plus_years_old_count": 4,
+    "two_plus_years_old_of_found": 33.3,
+    "five_plus_years_old_count": 2,
+    "oldest": 2018,
+    "current_year_count": 8
+   },
+   "https": {
+    "n_known": 18,
+    "problem_count": 1,
+    "problem_pct": 5.6
+   },
+   "contact": {
+    "contact_link_count": 12,
+    "contact_link_broken_count": 1,
+    "no_contact_link_count": 5,
+    "email_link_count": 5
+   },
+   "mobile": {
+    "any_issue_count": 0,
+    "any_issue_pct": 0.0,
+    "no_viewport_tag_count": 0,
+    "scrolls_sideways_count": 0
+   },
+   "local_business_markup": {
+    "count": 9,
+    "pct": 52.9,
+    "missing_count": 8
+   },
+   "meta_description_missing": {
+    "count": 3,
+    "pct": 17.6
+   },
+   "platforms": {
+    "WordPress": {
+     "n": 7,
+     "pct": 41.2
+    },
+    "Squarespace": {
+     "n": 4,
+     "pct": 23.5
+    },
+    "No builder detected": {
+     "n": 3,
+     "pct": 17.6
+    },
+    "Wix": {
+     "n": 2,
+     "pct": 11.8
+    },
+    "Duda": {
+     "n": 1,
+     "pct": 5.9
+    }
+   }
+  },
+  "burr-ridge": {
+   "label": "Burr Ridge, IL",
+   "municipalities": [
+    "Burr Ridge"
+   ],
+   "frame": {
+    "osm_listings_with_website": 29,
+    "excluded": {
+     "chain or franchise (brand tag)": 10,
+     "chain or franchise (same site in more than one town)": 1,
+     "public body, nonprofit or not a business": 6,
+     "website address is malformed": 1,
+     "chain or franchise (location page)": 1
+    },
+    "eligible": 10,
+    "sampled": 10
+   },
+   "sampled": 10,
+   "loaded": 7,
+   "blocked_by_bot_check": 0,
+   "phone": {
+    "shown_count": 4,
+    "not_tappable_count": 1,
+    "not_tappable_of_shown": 25.0,
+    "partly_tappable_count": 0,
+    "malformed_tel_link_count": 0
+   },
+   "copyright": {
+    "year_found_count": 4,
+    "two_plus_years_old_count": 1,
+    "two_plus_years_old_of_found": 25.0,
+    "five_plus_years_old_count": 1,
+    "oldest": 2018,
+    "current_year_count": 2
+   },
+   "https": {
+    "n_known": 9,
+    "problem_count": 0,
+    "problem_pct": 0.0
+   },
+   "contact": {
+    "contact_link_count": 7,
+    "contact_link_broken_count": 0,
+    "no_contact_link_count": 0,
+    "email_link_count": 3
+   },
+   "mobile": {
+    "any_issue_count": 1,
+    "any_issue_pct": 14.3,
+    "no_viewport_tag_count": 0,
+    "scrolls_sideways_count": 1
+   },
+   "local_business_markup": {
+    "count": 4,
+    "pct": 57.1,
+    "missing_count": 3
+   },
+   "meta_description_missing": {
+    "count": 2,
+    "pct": 28.6
+   },
+   "platforms": {
+    "WordPress": {
+     "n": 3,
+     "pct": 42.9
+    },
+    "No builder detected": {
+     "n": 2,
+     "pct": 28.6
+    },
+    "Wix": {
+     "n": 1,
+     "pct": 14.3
+    },
+    "Squarespace": {
+     "n": 1,
+     "pct": 14.3
+    }
+   }
+  },
+  "la-grange": {
+   "label": "La Grange, IL",
+   "municipalities": [
+    "La Grange"
+   ],
+   "frame": {
+    "osm_listings_with_website": 122,
+    "excluded": {
+     "chain or franchise (brand tag)": 56,
+     "chain or franchise (same site in more than one town)": 3,
+     "chain or franchise (location page)": 2,
+     "public body, nonprofit or not a business": 21
+    },
+    "eligible": 40,
+    "sampled": 40
+   },
+   "sampled": 40,
+   "loaded": 33,
+   "blocked_by_bot_check": 1,
+   "phone": {
+    "shown_count": 25,
+    "not_tappable_count": 7,
+    "not_tappable_of_shown": 28.0,
+    "partly_tappable_count": 2,
+    "malformed_tel_link_count": 2
+   },
+   "copyright": {
+    "year_found_count": 23,
+    "two_plus_years_old_count": 6,
+    "two_plus_years_old_of_found": 26.1,
+    "five_plus_years_old_count": 3,
+    "oldest": 2018,
+    "current_year_count": 17
+   },
+   "https": {
+    "n_known": 38,
+    "problem_count": 4,
+    "problem_pct": 10.5
+   },
+   "contact": {
+    "contact_link_count": 22,
+    "contact_link_broken_count": 0,
+    "no_contact_link_count": 11,
+    "email_link_count": 12
+   },
+   "mobile": {
+    "any_issue_count": 1,
+    "any_issue_pct": 3.0,
+    "no_viewport_tag_count": 1,
+    "scrolls_sideways_count": 0
+   },
+   "local_business_markup": {
+    "count": 8,
+    "pct": 24.2,
+    "missing_count": 25
+   },
+   "meta_description_missing": {
+    "count": 8,
+    "pct": 24.2
+   },
+   "platforms": {
+    "WordPress": {
+     "n": 15,
+     "pct": 45.5
+    },
+    "No builder detected": {
+     "n": 6,
+     "pct": 18.2
+    },
+    "Wix": {
+     "n": 4,
+     "pct": 12.1
+    },
+    "Squarespace": {
+     "n": 2,
+     "pct": 6.1
+    },
+    "Shopify": {
+     "n": 2,
+     "pct": 6.1
+    },
+    "Duda": {
+     "n": 2,
+     "pct": 6.1
+    },
+    "Webflow": {
+     "n": 1,
+     "pct": 3.0
+    },
+    "Weebly": {
+     "n": 1,
+     "pct": 3.0
+    }
+   }
+  },
+  "clarendon-hills": {
+   "label": "Clarendon Hills, IL",
+   "municipalities": [
+    "Clarendon Hills"
+   ],
+   "frame": {
+    "osm_listings_with_website": 18,
+    "excluded": {
+     "chain or franchise (same site in more than one town)": 1,
+     "chain or franchise (brand tag)": 4,
+     "public body, nonprofit or not a business": 5
+    },
+    "eligible": 8,
+    "sampled": 8
+   },
+   "sampled": 8,
+   "loaded": 8,
+   "blocked_by_bot_check": 0,
+   "phone": {
+    "shown_count": 6,
+    "not_tappable_count": 3,
+    "not_tappable_of_shown": 50.0,
+    "partly_tappable_count": 1,
+    "malformed_tel_link_count": 0
+   },
+   "copyright": {
+    "year_found_count": 6,
+    "two_plus_years_old_count": 1,
+    "two_plus_years_old_of_found": 16.7,
+    "five_plus_years_old_count": 0,
+    "oldest": 2024,
+    "current_year_count": 5
+   },
+   "https": {
+    "n_known": 8,
+    "problem_count": 0,
+    "problem_pct": 0.0
+   },
+   "contact": {
+    "contact_link_count": 6,
+    "contact_link_broken_count": 0,
+    "no_contact_link_count": 2,
+    "email_link_count": 2
+   },
+   "mobile": {
+    "any_issue_count": 0,
+    "any_issue_pct": 0.0,
+    "no_viewport_tag_count": 0,
+    "scrolls_sideways_count": 0
+   },
+   "local_business_markup": {
+    "count": 4,
+    "pct": 50.0,
+    "missing_count": 4
+   },
+   "meta_description_missing": {
+    "count": 2,
+    "pct": 25.0
+   },
+   "platforms": {
+    "WordPress": {
+     "n": 4,
+     "pct": 50.0
+    },
+    "No builder detected": {
+     "n": 1,
+     "pct": 12.5
+    },
+    "Wix": {
+     "n": 1,
+     "pct": 12.5
+    },
+    "GoDaddy Website Builder": {
+     "n": 1,
+     "pct": 12.5
+    },
+    "Squarespace": {
+     "n": 1,
+     "pct": 12.5
+    }
+   }
+  },
+  "downers-grove": {
+   "label": "Downers Grove, IL",
+   "municipalities": [
+    "Downers Grove"
+   ],
+   "frame": {
+    "osm_listings_with_website": 171,
+    "excluded": {
+     "chain or franchise (brand tag)": 103,
+     "same website as another listing": 2,
+     "chain or franchise (same site in more than one town)": 1,
+     "chain or franchise (location page)": 4,
+     "public body, nonprofit or not a business": 4
+    },
+    "eligible": 57,
+    "sampled": 57
+   },
+   "sampled": 57,
+   "loaded": 46,
+   "blocked_by_bot_check": 1,
+   "phone": {
+    "shown_count": 37,
+    "not_tappable_count": 10,
+    "not_tappable_of_shown": 27.0,
+    "partly_tappable_count": 3,
+    "malformed_tel_link_count": 1
+   },
+   "copyright": {
+    "year_found_count": 26,
+    "two_plus_years_old_count": 3,
+    "two_plus_years_old_of_found": 11.5,
+    "five_plus_years_old_count": 3,
+    "oldest": 2018,
+    "current_year_count": 20
+   },
+   "https": {
+    "n_known": 49,
+    "problem_count": 2,
+    "problem_pct": 4.1
+   },
+   "contact": {
+    "contact_link_count": 38,
+    "contact_link_broken_count": 1,
+    "no_contact_link_count": 8,
+    "email_link_count": 18
+   },
+   "mobile": {
+    "any_issue_count": 1,
+    "any_issue_pct": 2.2,
+    "no_viewport_tag_count": 0,
+    "scrolls_sideways_count": 0
+   },
+   "local_business_markup": {
+    "count": 11,
+    "pct": 23.9,
+    "missing_count": 35
+   },
+   "meta_description_missing": {
+    "count": 11,
+    "pct": 23.9
+   },
+   "platforms": {
+    "WordPress": {
+     "n": 20,
+     "pct": 43.5
+    },
+    "No builder detected": {
+     "n": 16,
+     "pct": 34.8
+    },
+    "Duda": {
+     "n": 3,
+     "pct": 6.5
+    },
+    "Hibu or other hosted builder": {
+     "n": 2,
+     "pct": 4.3
+    },
+    "Drupal": {
+     "n": 2,
+     "pct": 4.3
+    },
+    "HubSpot CMS": {
+     "n": 1,
+     "pct": 2.2
+    },
+    "Squarespace": {
+     "n": 1,
+     "pct": 2.2
+    },
+    "Joomla": {
+     "n": 1,
+     "pct": 2.2
     }
    }
   }

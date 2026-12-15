@@ -64,7 +64,7 @@ All requests went through the session's HTTPS proxy. Lighthouse ran two at a tim
 
 ## Town website checks, 2026 (`us-towns-2026-summary.json`)
 
-Behind the town pages outside Chicagoland and the table on `/areas/`. Collected 2026-12-11 with `seo/tools/research/towns.py`: businesses with a website mapped in OpenStreetMap inside each area's municipal boundaries (Overpass API), chains, franchises, public bodies and nonprofits removed, one entry per website, up to 60 per area at random. Homepages went through `audit_pages.js` unchanged and the same definitions as `analyze.py`. No Lighthouse: scores depend on the test machine's CPU and wouldn't compare with the November runs. Only aggregates are committed (the samples are small); the samples, keys and raw OpenStreetMap results stay private.
+Behind the town pages outside Chicagoland, the western suburbs pages added December 14 (Naperville, Downers Grove, La Grange, Western Springs, and Lombard's checks), the table on `/areas/` and the suburbs table on `/chicago-suburbs-web-design/`. Collected 2026-12-11 with `seo/tools/research/towns.py`: businesses with a website mapped in OpenStreetMap inside each area's municipal boundaries (Overpass API), chains, franchises, public bodies and nonprofits removed, one entry per website, up to 60 per area at random. Homepages went through `audit_pages.js` unchanged and the same definitions as `analyze.py`. No Lighthouse: scores depend on the test machine's CPU and wouldn't compare with the November runs. Only aggregates are committed (the samples are small); the samples, keys and raw OpenStreetMap results stay private.
 
 ```
 python3 seo/tools/research/towns.py frame PRIVATE_DIR KEY [KEY ...]
@@ -72,5 +72,13 @@ node seo/tools/research/audit_pages.js PRIVATE_DIR/KEY.sample.json PRIVATE_DIR/K
 python3 seo/tools/research/towns.py analyze PRIVATE_DIR KEY [KEY ...]
 python3 seo/tools/research/towns_pages.py
 ```
+
+**Western suburbs, December 14, 2026** (the evening of December 14 in Chicago, so the file records `2026-12-15`, the UTC date). Seven suburbs went through the same pipeline in one run (`naperville lombard western-springs burr-ridge la-grange clarendon-hills downers-grove`), so a website mapped in two of them counts as a chain. Pass the same keys to `frame` and `analyze`: `analyze` re-runs the frame, and a different key set can change which domains count as shared and so which 60 Naperville sites are drawn. Changes made that day, none of which alter the December 11 towns' results:
+
+- The Overpass mirror timed out on the one-query union for Naperville (1,409 mapped listings with a website), so `overpass()` now sends one selector at a time on the municipality's area, with a short server timeout, retries on a `runtime error` remark (a timed-out query still answers 200 with partial results) and caches each selector's result in `PRIVATE_DIR/KEY.partN.json` so a failed run resumes. `OVERPASS_URL` overrides the mirror.
+- A fourth value in `TOWNS` limits a match to municipal boundaries (`admin_level` 8): "Clarendon Hills" also names a neighbourhood boundary elsewhere.
+- A website address with a space in it is excluded as malformed (one in Burr Ridge); `audit_pages.js` stops on it otherwise.
+- Burr Ridge (10 sampled, 7 loaded) and Clarendon Hills (8 sampled, all loaded) are in the summary file but too small to publish; `towns_pages.py` leaves them out of the hub's table.
+- Node needs `NODE_PATH` pointing at a global Playwright install in this workspace (`/opt/npm-tools/node_modules`).
 
 `audit_pages.js` needs `NODE_PATH` pointing at a Playwright install. The public Overpass mirrors time out under load; `towns.py` retries.
