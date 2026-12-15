@@ -38,7 +38,7 @@ sys.path.insert(0, HERE)
 from analyze import LOCAL_TYPES, CURRENT_YEAR, digits, tel_ok, platform, https_status, pct  # noqa: E402
 from select_sample import NATIONAL_DOMAINS, SHORTENERS, domain  # noqa: E402
 
-OVERPASS = 'https://maps.mail.ru/osm/tools/overpass/api/interpreter'
+OVERPASS = os.environ.get('OVERPASS_URL', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter')
 SEED = 20261211
 CAP = 60
 SUMMARY = os.path.join(ROOT, 'seo', 'data', 'us-towns-2026-summary.json')
@@ -57,6 +57,17 @@ TOWNS = {
     'aspen': ('Aspen, CO', 'US-CO', ['Aspen', 'Snowmass Village', 'Basalt']),
     'galena': ('Galena, IL', 'US-IL', ['Galena']),
     'vero-beach': ('Vero Beach, FL', 'US-FL', ['Vero Beach', 'Indian River Shores']),
+    # Chicago's western suburbs (December 14, 2026). The November study's chamber directories
+    # cover only Hinsdale and Oak Brook well, so towns that get their own page use this method.
+    # The fourth value limits the match to municipal boundaries (admin_level 8): "Clarendon Hills"
+    # also names a neighbourhood boundary elsewhere in OpenStreetMap.
+    'naperville': ('Naperville, IL', 'US-IL', ['Naperville'], '8'),
+    'lombard': ('Lombard, IL', 'US-IL', ['Lombard'], '8'),
+    'western-springs': ('Western Springs, IL', 'US-IL', ['Western Springs'], '8'),
+    'burr-ridge': ('Burr Ridge, IL', 'US-IL', ['Burr Ridge'], '8'),
+    'la-grange': ('La Grange, IL', 'US-IL', ['La Grange'], '8'),
+    'clarendon-hills': ('Clarendon Hills, IL', 'US-IL', ['Clarendon Hills'], '8'),
+    'downers-grove': ('Downers Grove, IL', 'US-IL', ['Downers Grove'], '8'),
 }
 
 # OpenStreetMap tag values that are never an independent business: public bodies, places of
@@ -80,32 +91,61 @@ NOT_OWN_SITE = SHORTENERS | {'tripadvisor.com', 'opentable.com', 'toasttab.com',
 LOCATION_PAGE = re.compile(r'^(locations?|stores?|local)\.|/(locations?|stores?|store-locator|find-a-|branch|office-locator)(/|$)', re.I)
 
 
-def overpass(state, names):
-    rels = ''.join(f'rel(area.s)["boundary"="administrative"]["name"="{n}"];' for n in names)
-    q = f'''[out:json][timeout:120];
+SELECTORS = ['["website"]["shop"]', '["website"]["amenity"]', '["website"]["tourism"]', '["website"]["office"]',
+             '["website"]["craft"]', '["website"]["leisure"]', '["website"]["healthcare"]', '["contact:website"]']
+
+
+def overpass(state, names, level=None, cache=None):
+    """Same selection as one union query, sent one selector at a time and merged by element.
+    On December 14, 2026 the mirror's gateway timed out (HTTP 504) on the union for Naperville,
+    a town of 150,000, while each selector alone, on the area, returned in seconds."""
+    # The municipalities' areas are selected directly. Overpass derives an area from each named
+    # administrative boundary relation, so this is the same boundary that map_to_area returned;
+    # map_to_area itself was what timed out.
+    lvl = f'["admin_level"="{level}"]' if level else ''
+    areas = ''.join(f'area(area.s)["boundary"="administrative"]["name"="{n}"]{lvl};' for n in names)
+    merged = {}
+    for n, sel in enumerate(SELECTORS):
+        part = f'{cache}.part{n}.json' if cache else None
+        if part and os.path.exists(part):  # resume after a failed run
+            for e in json.load(open(part)):
+                merged[(e['type'], e['id'])] = e
+            continue
+        # A short server timeout gets the query scheduled sooner on a busy mirror (December 14:
+        # [timeout:120] queued until the gateway gave up; [timeout:25] returned in under a minute).
+        q = f'''[out:json][timeout:40];
 area["ISO3166-2"="{state}"]->.s;
-({rels})->.r;
-.r map_to_area->.a;
-(
-  nwr(area.a)["website"]["shop"]; nwr(area.a)["website"]["amenity"]; nwr(area.a)["website"]["tourism"];
-  nwr(area.a)["website"]["office"]; nwr(area.a)["website"]["craft"]; nwr(area.a)["website"]["leisure"];
-  nwr(area.a)["website"]["healthcare"]; nwr(area.a)["contact:website"];
-);
+({areas})->.a;
+nwr(area.a){sel};
 out tags center;'''
-    data = urllib.parse.urlencode({'data': q}).encode()
-    for attempt in range(6):
-        try:
-            with urllib.request.urlopen(urllib.request.Request(OVERPASS, data=data), timeout=180) as r:
-                return json.loads(r.read()).get('elements', [])
-        except Exception as e:  # the public mirrors time out under load
-            print('  overpass retry:', e, flush=True)
-            time.sleep(30)
-    raise SystemExit('Overpass failed')
+        data = urllib.parse.urlencode({'data': q}).encode()
+        for attempt in range(8):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(OVERPASS, data=data), timeout=180) as r:
+                    body = json.loads(r.read())
+                # A query that runs out of time still answers 200, with a remark and partial results.
+                if 'runtime error' in (body.get('remark') or ''):
+                    raise RuntimeError(body['remark'][:120])
+                els = body.get('elements', [])
+                break
+            except Exception as e:  # the public mirrors time out under load
+                print('  overpass retry:', sel, e, flush=True)
+                time.sleep(30)
+        else:
+            raise SystemExit('Overpass failed')
+        if part:
+            json.dump(els, open(part, 'w'))
+        for e in els:
+            merged[(e['type'], e['id'])] = e
+        time.sleep(3)
+    return list(merged.values())
 
 
 def why_excluded(tags, url, shared):
     if any(k in tags for k in ('brand', 'brand:wikidata', 'operator:wikidata')):
         return 'chain or franchise (brand tag)'
+    if re.search(r'\s', url):  # e.g. "https://www example.com/": no browser can open it (December 14, 2026)
+        return 'website address is malformed'
     for k, vals in NOT_BUSINESS.items():
         if tags.get(k) in vals:
             return 'public body, nonprofit or not a business'
@@ -131,8 +171,8 @@ def frame(private_dir, keys):
         if os.path.exists(p):
             raw[k] = json.load(open(p))
         else:
-            label, state, names = TOWNS[k]
-            raw[k] = overpass(state, names)
+            label, state, names, *level = TOWNS[k]
+            raw[k] = overpass(state, names, *(level or [None]), cache=os.path.join(private_dir, k))
             json.dump(raw[k], open(p, 'w'))
             time.sleep(15)
     # A domain mapped in more than one town of the study is a chain or a regional group.

@@ -1,6 +1,6 @@
 # To do: things only Hashim can do
 
-Updated December 11, 2026 (item 7's redirects are done and item 9 is new; items 1 to 6 are as of December 5). Ordered by how much each one moves Google and AI answers, going by what was measured on November 25 (`seo/baseline-2026-11-25.md`), November 27 (`seo/summary-2026-11-27.md`) and December 3 (`seo/summary-2026-12-03.md`). Items 1, 2 and 5 need accounts only you can create or sign in to.
+Updated December 14, 2026 (item 11 is new; item 7's redirects are done; items 1 to 6 are as of December 5). Ordered by how much each one moves Google and AI answers, going by what was measured on November 25 (`seo/baseline-2026-11-25.md`), November 27 (`seo/summary-2026-11-27.md`) and December 3 (`seo/summary-2026-12-03.md`). Items 1, 2 and 5 need accounts only you can create or sign in to.
 
 **What the December 5 locations pass added** (`seo/summary-2026-12-05-locations.md`). Three things only you can do. First, the Business Profile in item 1 is now the main thing between Elimenti and the "web designer near [town]" searches: on every town search Google showed map listings, and its AI Overviews for Oak Brook, Naperville and "website designer near hinsdale" were built from them. Second, a call on Naperville, the only suburb with measurable search volume (about 320 a month for "web design naperville"). It got a bigger section, not a page, because no town outside Hinsdale and Oak Brook has its own numbers in the study. Either extend the study to a Naperville sample so a page has real local data (the pipeline is in `seo/tools/research/`; it needs the same name review you did in November), or say a page can stand on districts and facts alone. Third, optional: a Facebook thread in an Oak Brook group asking for website designer recommendations ranks #5 on Google for "web design oak brook il" and #7 for "website designer near hinsdale". If the group allows replies from businesses, one short, plain answer from you would sit on a page Google already ranks for both towns.
 
@@ -109,3 +109,13 @@ Nine new pages: https://elimenti.com/areas/, https://elimenti.com/lake-geneva-we
 3. **Nothing to do for Bing:** the IndexNow workflow submits them on merge.
 
 These pages target the regular results, not the map: a Business Profile can't cover towns more than about two hours from Hinsdale. Results take weeks; the next check is January 8, 2027 (`seo/summary-2026-12-11-national.md`).
+
+## 11. December 14, 2026: the western suburbs pages
+
+Four new town pages, each with its own website checks: https://elimenti.com/naperville-web-design/, https://elimenti.com/downers-grove-web-design/, https://elimenti.com/la-grange-web-design/ and https://elimenti.com/western-springs-web-design/. The hub, Hinsdale and Lombard pages changed too (`seo/summary-2026-12-14-suburbs.md`).
+
+1. **Brave:** submit the seven URLs listed under "After merging" in that summary, one at a time, about a minute apart.
+2. **Google (optional):** URL Inspection → Request indexing for the same seven.
+3. **The Business Profile (item 1) matters more than ever here.** On December 14 every suburb search showed a map pack, and the AI Overview for "web design hinsdale il" was written from map listings again, without Elimenti. These pages carry the regular results under the map; the profile and its reviews carry the map itself.
+4. **Optional, your call:** Evanston has the second-largest suburban volume (260 a month for "web design evanston") but sits on the North Shore, where Elimenti has no client or connection. Say the word if you want the North Shore covered the same way.
+
