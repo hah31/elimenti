@@ -1,0 +1,36 @@
+{
+ "checked": "2026-12-16",
+ "what": "Totals for the table in /guides/catering-website-examples/: 20 caterers' homepages (the catering page for two firms whose homepage covers more) read at 1440x900 and 390x844. Per-site rows are not committed.",
+ "totals": {
+  "sites": 20,
+  "careers_link": 17,
+  "venues_page": 15,
+  "menu_link": 14,
+  "wordpress": 12,
+  "wix": 3,
+  "squarespace": 1,
+  "hubspot": 1,
+  "other_platform": 3,
+  "call_link": 11,
+  "phone_text_only": 4,
+  "no_phone": 5,
+  "faq_link": 11,
+  "faq_link_broken": 1,
+  "online_ordering": 7,
+  "h1_names_place": 3,
+  "title_starts_home": 2,
+  "price_per_guest": 0
+ },
+ "definitions": {
+  "careers_link": "a homepage link to careers, jobs or joining the team",
+  "venues_page": "a homepage link to a page or list of venues it works in",
+  "menu_link": "a homepage link to its menus",
+  "call_link": "at least one tel: link on the phone-size page",
+  "phone_text_only": "a phone number in the text and no tel: link",
+  "faq_link": "a homepage link to an FAQ",
+  "online_ordering": "a homepage link to order food online",
+  "h1_names_place": "the main heading, in view, names a city or region",
+  "title_starts_home": "the page title starts with the word Home",
+  "price_per_guest": "a price per guest anywhere on the homepage"
+ }
+}
