@@ -103,6 +103,16 @@ Ordered by how open Google looked and how well the trade fits, with the December
 | Golf simulator and indoor golf venues | Muddled (simulator sellers) | Not checked | Fast-growing venue type |
 | Antique dealers, rug dealers | Open, little demand visible | Not checked | Low budgets |
 
+## December 16: example guides by trade
+
+The contractor guide's format (real homepages, screenshots, what to copy, what's missing) now exists for landscaping and catering too. What Google showed on December 16 for the next candidates:
+
+| Trade | Page 1 for "best [trade] websites" | Verdict |
+|---|---|---|
+| Home builders | A mix of lists and builders | The next guide to write, if the first two move. Only about 50 searches a month for that phrase, but "website design for home builders" costs $30.52 a click |
+| Roofing | Roofing marketing agencies | Skip unless there's a roofing client |
+| Med spas | Specialist agencies only | Skip |
+
 ## Checked and set aside
 
 Four or more specialist agencies already rank, or the trade buys from a platform.

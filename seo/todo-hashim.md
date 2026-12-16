@@ -1,6 +1,6 @@
 # To do: things only Hashim can do
 
-Updated December 15, 2026 (the paragraph below is new). Before that, December 14 (item 11 is new; item 7's redirects are done; items 1 to 6 are as of December 5). Ordered by how much each one moves Google and AI answers, going by what was measured on November 25 (`seo/baseline-2026-11-25.md`), November 27 (`seo/summary-2026-11-27.md`) and December 3 (`seo/summary-2026-12-03.md`). Items 1, 2 and 5 need accounts only you can create or sign in to.
+Updated December 16, 2026 (item 12 is new). Before that, December 15 (the paragraph below). Before that, December 14 (item 11 is new; item 7's redirects are done; items 1 to 6 are as of December 5). Ordered by how much each one moves Google and AI answers, going by what was measured on November 25 (`seo/baseline-2026-11-25.md`), November 27 (`seo/summary-2026-11-27.md`) and December 3 (`seo/summary-2026-12-03.md`). Items 1, 2 and 5 need accounts only you can create or sign in to.
 
 **What December 15 added** (`seo/summary-2026-12-15-contractors.md`). The contractor examples guide now covers 25 firms across the US with pictures, and the construction, custom website and Site Care pages speak to the whole country. The site now says local clients can meet you in person, which is what Google asks of a service-area business, so the Business Profile in item 1 (yours, over winter break) has matching wording to point at. Three things are still only yours: the Clutch review emails in item 2a, a LinkedIn company page, and one decision, whether the contractor guide should offer a contractor three free written fixes for their own site.
 
@@ -121,3 +121,11 @@ Four new town pages, each with its own website checks: https://elimenti.com/nape
 3. **The Business Profile (item 1) matters more than ever here.** On December 14 every suburb search showed a map pack, and the AI Overview for "web design hinsdale il" was written from map listings again, without Elimenti. These pages carry the regular results under the map; the profile and its reviews carry the map itself.
 4. **Optional, your call:** Evanston has the second-largest suburban volume (260 a month for "web design evanston") but sits on the North Shore, where Elimenti has no client or connection. Say the word if you want the North Shore covered the same way.
 
+## 12. December 16, 2026: landscaping and catering
+
+Two new guides, https://elimenti.com/guides/landscaping-website-examples/ and https://elimenti.com/guides/catering-website-examples/, and five stronger pages (`seo/summary-2026-12-16-landscaping-catering.md`).
+
+1. **Brave:** submit the seven URLs listed under "After merging" in that summary, one at a time, about a minute apart.
+2. **Google (optional):** URL Inspection → Request indexing for the two guides.
+3. **If a firm in either guide writes in** about its entry or its screenshot, fix or remove it the same day. The note at the bottom of each guide promises that.
+4. **Still your call:** whether the example guides should offer three free written fixes. It now applies to three guides instead of one.

@@ -25,8 +25,8 @@ Key facts:
 
 - [Med Spa & Medical Spa Website Design, Hinsdale](https://elimenti.com/med-spa-websites/): Med spa and medical spa websites for Hinsdale, Oak Brook and clinics US-wide: a page per treatment, booking on every page and consent-based galleries.
 - [Website Design for Interior Designers](https://elimenti.com/interior-designer-websites/): Website design for interior designers in Hinsdale, Western Springs and US-wide: project pages, a clear process and an inquiry form that qualifies.
-- [Home Builder Website Design for Custom Builders](https://elimenti.com/custom-home-builder-websites/): Website design for custom home builders in Hinsdale, Western Springs and US-wide: galleries by type of work, a process page and a clear service area.
-- [Landscaping Website Design for Design-Build Firms](https://elimenti.com/landscape-design-websites/): Website design for landscapers and design-build firms in Hinsdale, Burr Ridge and US-wide: projects by problem solved, process and service area.
+- [Custom Home Builder Website Design, US-Wide](https://elimenti.com/custom-home-builder-websites/): Website design for custom home builders in Hinsdale, Western Springs and US-wide: galleries by type of work, a process page and a clear service area.
+- [Landscaping Website Design & Lawn Care Websites](https://elimenti.com/landscape-design-websites/): Website design for landscapers, design-build firms and lawn care companies near Chicago and US-wide: projects, prices, towns and license numbers.
 - [Boutique Website Design for Independent Shops](https://elimenti.com/boutique-websites/): Websites for independent boutiques and showrooms in the Chicago suburbs: photo-led, fast on phones and linked to your store.
 - [Car Club Website Design: Private & Modern Clubs](https://elimenti.com/car-club-websites/): Websites for private car clubs and automotive groups, from the studio behind 1 of 1 Car Club's site. Based in Hinsdale, IL, working US-wide.
 - [Classic and Marque Car Club Websites](https://elimenti.com/classic-car-club-websites/): Websites for classic and marque car clubs: chapters, archives, member directories, magazines and events, and moving off Joomla or Drupal to WordPress.
@@ -85,7 +85,7 @@ Key facts:
 ## Guides
 
 - [Website Guides for Business Owners](https://elimenti.com/guides/): Plain-English website guides for independent business owners, grouped by question: cost, timing, platforms, hiring, redesigns and local search.
-- [What a High-End Website Costs in Chicago](https://elimenti.com/guides/website-cost-western-suburbs/): What a custom website costs an independent business in Chicago and the western suburbs, what each price level gets you and what to ask before you hire.
+- [Web Design Cost in Chicago: 2026 Website Prices](https://elimenti.com/guides/website-cost-western-suburbs/): What web design costs in Chicago in 2026: builder plans, agency quotes and upkeep, each price with its source, and what to ask before you hire.
 - [Squarespace vs Custom Website: Which Fits?](https://elimenti.com/guides/squarespace-vs-custom-website/): An honest comparison for independent businesses: what Squarespace does well, where a custom site pulls ahead, three-year costs and how to choose.
 - [What Makes a Website Look High-End](https://elimenti.com/guides/what-makes-a-website-look-high-end/): The details that make a business website look high-end or cheap: type, photography, restraint, copy, speed and the small things customers notice first.
 - [Wix vs Squarespace vs WordPress vs Custom](https://elimenti.com/guides/wix-squarespace-wordpress-or-custom/): Wix, Squarespace, WordPress or custom code for an independent business: cost, speed, editing and ownership compared, with data from 150 local sites.
@@ -101,6 +101,8 @@ Key facts:
 - [Car Club Software & Website Builders: 2026 Prices](https://elimenti.com/guides/car-club-website-builders/): Car club software and website builders compared: RumbleSeat, Middletwin, WildApricot and more, with published prices rechecked December 10, 2026.
 - [Car Show Website Examples: 7 Real Event Sites](https://elimenti.com/guides/car-show-website-examples/): Seven real car show and concours websites, from Pebble Beach to a Hinsdale cars-and-coffee: what each does well and one thing it misses. Checked Nov 2026.
 - [Best Contractor & Construction Websites: 25 Examples](https://elimenti.com/guides/construction-company-website-examples/): 25 real contractor websites from across the US, with screenshots: builders, roofers, electricians and remodelers. What to copy and what each one misses.
+- [Best Landscaping & Lawn Care Websites: 25 Examples](https://elimenti.com/guides/landscaping-website-examples/): 25 real landscaping websites from across the US, with screenshots: design-build, commercial, lawn care and design studios. What to copy from each one.
+- [Best Catering Websites: 20 Real Examples](https://elimenti.com/guides/catering-website-examples/): 20 real catering websites from across the US, with screenshots: weddings, corporate, drop-off and barbecue. What to copy from each, and what it misses.
 
 ## Research
 
