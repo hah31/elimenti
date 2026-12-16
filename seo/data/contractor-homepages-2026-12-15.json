@@ -1,0 +1,28 @@
+{
+ "checked": "2026-12-15",
+ "what": "Totals for the table in /guides/construction-company-website-examples/: 25 contractor homepages read at 1440x900 and 390x844. Per-site rows are not committed.",
+ "totals": {
+  "sites": 25,
+  "careers_link": 25,
+  "subcontractor_link": 15,
+  "call_link": 13,
+  "phone_text_only": 7,
+  "no_phone": 5,
+  "license_number": 4,
+  "title_starts_home": 8,
+  "h1_names_place": 1,
+  "prices_link": 1,
+  "wordpress": 20
+ },
+ "definitions": {
+  "careers_link": "a homepage link to careers, jobs or joining the team",
+  "subcontractor_link": "a homepage link for subcontractors, trade partners, prequalification or bidding",
+  "call_link": "at least one tel: link on the phone-size homepage",
+  "phone_text_only": "a phone number in the text and no tel: link",
+  "license_number": "a contractor license number in the homepage text",
+  "title_starts_home": "the page title starts with the word Home",
+  "h1_names_place": "an H1 names a city or region",
+  "prices_link": "a homepage link to a pricing page",
+  "wordpress": "wp-content in the page source"
+ }
+}

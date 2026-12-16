@@ -18,6 +18,8 @@ This repository is public, and so is the `elimenti.pages.dev` copy of it. The br
 | `western-suburbs-2026-sites.csv` | One row per sampled site, pseudonymous (columns below). |
 | `western-suburbs-2026-summary.json` | Every aggregate the report quotes. Each number on the report page, the guides and the town pages comes from this file. |
 
+Two other files sit here. `us-towns-2026-summary.json` holds the town pages' website checks, and `contractor-homepages-2026-12-15.json` holds the totals behind the table in the contractor examples guide (totals only, for the same reason: no per-site rows).
+
 The aggregate table offered for download on the site is `research/western-suburbs-website-report-2026/western-suburbs-2026-findings.csv`.
 
 ## Columns in `western-suburbs-2026-sites.csv`
