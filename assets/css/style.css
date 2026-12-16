@@ -1445,6 +1445,180 @@ strong {
     margin-top: var(--space-md);
 }
 
+/* ---------- Example galleries (guides that review other companies' sites) ---------- */
+
+/* Contact sheet: every site's first screen, labeled by trade down the left, linking to its review */
+.prose > section.contact-sheet {
+    max-width: none;
+}
+
+.contact-sheet > p {
+    max-width: var(--prose-width);
+}
+
+.contact-sheet__group {
+    display: grid;
+    grid-template-columns: 168px minmax(0, 1fr);
+    gap: var(--space-sm) 32px;
+    padding: var(--space-md) 0 32px;
+    border-top: 1px solid var(--color-border);
+}
+
+.contact-sheet > p + .contact-sheet__group,
+.contact-sheet > p + .contact-sheet__grid {
+    margin-top: 32px;
+}
+
+.contact-sheet__label {
+    font-family: var(--font-display);
+    font-size: var(--size-h3);
+    line-height: 1.2;
+    color: var(--color-text);
+}
+
+.contact-sheet__label span {
+    display: block;
+    margin-top: 6px;
+    font-family: var(--font-body);
+    font-size: var(--size-label);
+    line-height: 1.5;
+    color: var(--color-muted);
+}
+
+.prose .contact-sheet__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-md) var(--space-sm);
+}
+
+.prose .contact-sheet__grid li {
+    padding-left: 0;
+}
+
+.prose .contact-sheet__grid li::before {
+    content: none;
+}
+
+.contact-sheet__grid a {
+    display: block;
+}
+
+.contact-sheet__grid img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-sm);
+    background-color: var(--color-surface);
+    transition: border-color var(--duration-fast) var(--ease), box-shadow var(--duration-fast) var(--ease);
+}
+
+.contact-sheet__name {
+    display: block;
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: var(--weight-medium);
+    line-height: 1.3;
+    color: var(--color-text);
+    transition: color var(--duration-fast) var(--ease);
+}
+
+.contact-sheet__note {
+    display: block;
+    margin-top: 2px;
+    font-size: var(--size-label);
+    line-height: 1.4;
+    color: var(--color-muted);
+}
+
+.contact-sheet__grid a:hover img {
+    border-color: var(--color-accent);
+    box-shadow: var(--shadow-device);
+}
+
+.contact-sheet__grid a:hover .contact-sheet__name {
+    color: var(--color-accent);
+}
+
+/* One review: name, where it is, its homepage at both sizes, then the notes */
+.prose > section.examples {
+    max-width: 832px;
+}
+
+.examples > p,
+.example > p {
+    max-width: var(--prose-width);
+}
+
+.example {
+    padding-top: var(--space-xl);
+}
+
+.examples > p + .example {
+    padding-top: var(--space-lg);
+}
+
+.example h3 {
+    font-size: 30px;
+}
+
+.example__meta {
+    font-size: 15px;
+}
+
+/* Desktop (8:5) beside phone (390:844): these two widths give both pictures the same height. */
+.prose section .shots--pair {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 0.2888fr);
+    gap: var(--space-sm);
+    max-width: none;
+    margin: 0;
+    padding-top: var(--space-sm);
+}
+
+.prose .shots--pair img {
+    height: auto;
+    border-color: var(--color-border-strong);
+}
+
+@media (max-width: 960px) {
+    .contact-sheet__group {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .contact-sheet__label span {
+        display: inline;
+        margin: 0 0 0 10px;
+    }
+
+    .prose .contact-sheet__grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 540px) {
+    .prose .contact-sheet__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contact-sheet__name {
+        font-size: 15px;
+    }
+
+    .contact-sheet__note {
+        font-size: var(--size-meta);
+    }
+
+    .example h3 {
+        font-size: 26px;
+    }
+
+    .prose section .shots--pair {
+        gap: var(--space-xs);
+    }
+
+    .prose .shots--pair img {
+        border-radius: var(--radius-sm);
+    }
+}
+
 /* ---------- Guide components ---------- */
 
 /* A message template the reader can copy */
