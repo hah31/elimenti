@@ -60,6 +60,10 @@ NATIONAL = '2026-12-11'
 # own website checks (towns.py, December 14), the hub's town table, and stronger Hinsdale and Lombard pages.
 # See seo/summary-2026-12-14-suburbs.md.
 SUBURBS = '2026-12-14'
+# National contractors pass: the contractor examples guide rebuilt around 25 sites with screenshots, the construction,
+# custom and site care pages pointed at the whole US, car club pages separated, and in-person meetings for local clients.
+# See seo/summary-2026-12-15-contractors.md.
+CONTRACTORS = '2026-12-15'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -171,6 +175,10 @@ WEBSITE = {
 
 PROVIDER = {'@id': f'{SITE}/#business'}
 # No prices in schema: every project is scoped individually and priced in a written proposal.
+
+
+# Pages written for the whole country say so in their Service node (the default lists the suburbs first).
+US = [{'@type': 'Country', 'name': 'United States'}]
 
 
 def service(path, name, description, area=None, service_type='Web design', offers=None, audience=None):
@@ -320,19 +328,19 @@ INDUSTRY_PAGES = ['/car-club-websites/', '/classic-car-club-websites/', '/car-sh
                   '/coffee-shop-websites/', '/food-truck-websites/', '/fitness-websites/', '/daycare-websites/', '/art-gallery-websites/']
 
 PAGES = [
-    dict(path='/', file='index.html', lastmod=CONVERT,
+    dict(path='/', file='index.html', lastmod=CONTRACTORS,
          title='High-End Web Design in the Chicago Suburbs | Elimenti',
          description='Websites designed, written and built for independent businesses in Hinsdale and Chicago\'s western suburbs, on WordPress you can edit or custom-coded.',
          crumbs=None, cta=False,
          schema=[]),
 
     # Services
-    dict(path='/custom-websites/', file='custom-websites/index.html', lastmod=TRADES,
-         title='Custom Website Design for Chicago Businesses | Elimenti',
-         description='Custom-designed websites for independent businesses in Chicago and the suburbs, built on WordPress or custom-coded. Copywriting and basic SEO included.',
+    dict(path='/custom-websites/', file='custom-websites/index.html', lastmod=CONTRACTORS,
+         title='Custom Website Design for Independent Businesses | Elimenti',
+         description='Custom-designed websites for independent businesses across the US, built on WordPress or custom-coded. Copywriting and a basic SEO setup are included.',
          crumbs=[('Custom websites', '/custom-websites/')],
          schema=[service('/custom-websites/', 'Custom website design and build',
-                         'Websites designed for one business and built one of two ways: on WordPress, so the client can edit it, or custom-coded in HTML, CSS and JavaScript. Copywriting, a basic SEO setup and up to three rounds of revisions are included. The client owns the site after final payment.')]),
+                         'Websites designed for one business and built one of two ways: on WordPress, so the client can edit it, or custom-coded in HTML, CSS and JavaScript. Copywriting, a basic SEO setup and up to three rounds of revisions are included. The client owns the site after final payment.', area=US)]),
     dict(path='/wordpress-websites/', file='wordpress-websites/index.html', lastmod=CARE,
          title='WordPress Website Design for Chicago Businesses | Elimenti',
          description='Custom-designed WordPress websites for independent businesses in Chicago and the suburbs: your own login, a launch walkthrough, updates through Site Care.',
@@ -348,14 +356,14 @@ PAGES = [
                          audience='Independent businesses with an existing website')]),
     # Retitled 2026-11-25 for "WordPress maintenance" searches: ChatGPT left Elimenti out of a DuPage
     # County WordPress maintenance answer and Bing's results for that search were off-topic (seo/baseline-2026-11-25.md).
-    dict(path='/site-care/', file='site-care/index.html', lastmod=NICHE,
-         title='WordPress & Website Maintenance, DuPage County | Elimenti',
-         description='WordPress maintenance and website care for Hinsdale, DuPage County and the Chicago suburbs: monthly plan or hourly edits, five-business-day turnaround.',
+    dict(path='/site-care/', file='site-care/index.html', lastmod=CONTRACTORS,
+         title='WordPress & Website Maintenance Services | Elimenti',
+         description='WordPress maintenance and website care for businesses across the US: a monthly plan or hourly edits, updates and backups, five-business-day turnaround.',
          crumbs=[('Site Care', '/site-care/')],
          schema=[service('/site-care/', 'Site Care: WordPress maintenance and website care',
                          'WordPress maintenance and website care: updates and changes to a live website, turned around in five business days. Covers WordPress and custom-coded sites built by Elimenti and existing WordPress sites built by other firms, including page-builder sites made with Elementor. On WordPress sites, the monthly plan also covers WordPress core, theme and plugin updates and backups.',
-                         service_type='WordPress and website maintenance')]),
-    dict(path='/pricing/', file='pricing/index.html', lastmod=CHANGED, nav='pricing',
+                         area=US, service_type='WordPress and website maintenance')]),
+    dict(path='/pricing/', file='pricing/index.html', lastmod=CONTRACTORS, nav='pricing',
          title='How a Web Design Project Works | Elimenti',
          description='How an Elimenti website project works: what\'s included, what moves the price, the steps from first message to launch, timing, payment and ownership.',
          crumbs=[('Process', '/pricing/')],
@@ -368,7 +376,7 @@ PAGES = [
     # sites are spread over 8 towns), so they got sections here. Dec 14: towns.py gave Naperville, Downers Grove,
     # La Grange, Western Springs and Lombard their own checks, so those have pages; the hub lists them, carries the
     # town table and keeps sections for the towns without one (Burr Ridge and Clarendon Hills were too small to sample).
-    dict(path='/chicago-suburbs-web-design/', file='chicago-suburbs-web-design/index.html', lastmod=SUBURBS,
+    dict(path='/chicago-suburbs-web-design/', file='chicago-suburbs-web-design/index.html', lastmod=CONTRACTORS,
          title='Web Design for Chicago\'s Western Suburbs | Elimenti',
          description='Web design for independent businesses in Naperville, Downers Grove, Elmhurst, La Grange, Westmont, Western Springs, Burr Ridge and nearby towns.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/')],
@@ -377,14 +385,14 @@ PAGES = [
     # Dec 5, 2026: "Local Web Designer" for "web designer hinsdale" searches, where Google's AI Overview names
     # Elimenti but no Elimenti page was in the top 9.
     # Dec 14, 2026: the Chamber's event calendar, a photo of a Burdi show on Hinsdale Avenue, an events FAQ.
-    dict(path='/hinsdale-web-design/', file='hinsdale-web-design/index.html', lastmod=SUBURBS,
+    dict(path='/hinsdale-web-design/', file='hinsdale-web-design/index.html', lastmod=CONTRACTORS,
          title='Web Design in Hinsdale, IL | Local Web Designer | Elimenti',
          description='Websites for Hinsdale boutiques, clinics, builders and firms, on WordPress or custom-coded, from a web designer based in Hinsdale with real work in town.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Hinsdale', '/hinsdale-web-design/')],
          schema=[service('/hinsdale-web-design/', 'Web design in Hinsdale, IL',
                          'Websites for Hinsdale boutiques, clinics, builders and professional firms, built on WordPress or custom-coded.', area=[TOWN['Hinsdale']])]),
     # Dec 5, 2026: Oakbrook Terrace added (the study counts it with Oak Brook: 62 sites between them).
-    dict(path='/oak-brook-web-design/', file='oak-brook-web-design/index.html', lastmod=SUBURBS,
+    dict(path='/oak-brook-web-design/', file='oak-brook-web-design/index.html', lastmod=CONTRACTORS,
          title='Web Design in Oak Brook & Oakbrook Terrace, IL | Elimenti',
          description='Websites for firms, clinics and shops in Oak Brook and Oakbrook Terrace, on WordPress or custom-coded, from a studio next door in Hinsdale.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Oak Brook', '/oak-brook-web-design/')],
@@ -394,7 +402,7 @@ PAGES = [
     # Dec 10, 2026: Lombard got its own page because there's real work there (ABN Construction Group's office
     # is in Lombard), not a town-name swap. Its old hub section now points here.
     # Dec 14, 2026: its own website checks (towns.py).
-    dict(path='/lombard-web-design/', file='lombard-web-design/index.html', lastmod=SUBURBS,
+    dict(path='/lombard-web-design/', file='lombard-web-design/index.html', lastmod=CONTRACTORS,
          title='Web Design in Lombard, IL | Elimenti',
          description="Websites for Lombard shops, restaurants, contractors and firms, on WordPress or custom-coded, from a Hinsdale studio with a Lombard client.",
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Lombard', '/lombard-web-design/')],
@@ -405,28 +413,28 @@ PAGES = [
     # town-name swap (CLAUDE.md). Picked by Google results on December 14: out-of-town agencies' copy-paste pages rank
     # for every one, and the hub's sections ranked for none. Naperville is the one suburb with measurable volume
     # (320 a month for "web design naperville", seodata.dev).
-    dict(path='/naperville-web-design/', file='naperville-web-design/index.html', lastmod=SUBURBS,
+    dict(path='/naperville-web-design/', file='naperville-web-design/index.html', lastmod=CONTRACTORS,
          title='Web Design in Naperville, IL | Elimenti',
          description='Websites for Naperville shops, restaurants, practices and firms, from downtown and Route 59 to the I-88 offices, on WordPress or custom-coded.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Naperville', '/naperville-web-design/')],
          schema=[service('/naperville-web-design/', 'Web design in Naperville, IL',
                          'Websites for shops, restaurants, practices, professional firms and home services in Naperville, built on WordPress or custom-coded.',
                          area=[TOWN['Naperville']])]),
-    dict(path='/downers-grove-web-design/', file='downers-grove-web-design/index.html', lastmod=SUBURBS,
+    dict(path='/downers-grove-web-design/', file='downers-grove-web-design/index.html', lastmod=CONTRACTORS,
          title='Web Design in Downers Grove, IL | Elimenti',
          description='Websites for Downers Grove shops, restaurants, business services and builders, on WordPress or custom-coded, from a Hinsdale studio on the same Metra line.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Downers Grove', '/downers-grove-web-design/')],
          schema=[service('/downers-grove-web-design/', 'Web design in Downers Grove, IL',
                          'Websites for restaurants, shops, studios, business services, builders and designers in Downers Grove, built on WordPress or custom-coded.',
                          area=[TOWN['Downers Grove']])]),
-    dict(path='/la-grange-web-design/', file='la-grange-web-design/index.html', lastmod=SUBURBS,
+    dict(path='/la-grange-web-design/', file='la-grange-web-design/index.html', lastmod=CONTRACTORS,
          title='Web Design in La Grange, IL | Elimenti',
          description='Websites for La Grange restaurants, shops and home trades, built for a downtown that runs on events, on WordPress or custom-coded.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('La Grange', '/la-grange-web-design/')],
          schema=[service('/la-grange-web-design/', 'Web design in La Grange, IL',
                          'Websites for restaurants, shops, salons, contractors and designers in La Grange, built on WordPress or custom-coded.',
                          area=[TOWN['La Grange']])]),
-    dict(path='/western-springs-web-design/', file='western-springs-web-design/index.html', lastmod=SUBURBS,
+    dict(path='/western-springs-web-design/', file='western-springs-web-design/index.html', lastmod=CONTRACTORS,
          title='Web Design in Western Springs, IL | Elimenti',
          description='Websites for Western Springs shops, cafés, studios and home businesses, on WordPress or custom-coded, from a web designer next door in Hinsdale.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Western Springs', '/western-springs-web-design/')],
@@ -436,7 +444,7 @@ PAGES = [
     # National locations (December 11, 2026). Each page has its own website checks from towns.py and sourced
     # local facts, so none is a town-name swap (CLAUDE.md). Picked by weak Google results for "web design [town]"
     # (out-of-town pages already rank there): seo/summary-2026-12-11-national.md.
-    dict(path='/areas/', file='areas/index.html', lastmod=SUBURBS,
+    dict(path='/areas/', file='areas/index.html', lastmod=CONTRACTORS,
          title='Areas We Serve | Web Design Across the US | Elimenti',
          description='Where Elimenti designs websites: Chicago\'s western suburbs, Lake Geneva, Door County, Michigan\'s shore, Park City, Napa, Hilton Head and Greenwich.',
          crumbs=[('Areas', '/areas/')],
@@ -530,7 +538,7 @@ PAGES = [
          crumbs=[('Industries', IND), ('Boutique websites', '/boutique-websites/')],
          schema=[service('/boutique-websites/', 'Boutique website design',
                          'Websites for independent boutiques, showrooms and specialty shops, built on WordPress or custom-coded.', audience='Independent boutiques and showrooms')]),
-    dict(path='/car-club-websites/', file='car-club-websites/index.html', lastmod=BOOST,
+    dict(path='/car-club-websites/', file='car-club-websites/index.html', lastmod=CONTRACTORS,
          title='Car Club Website Design: Private & Modern Clubs | Elimenti',
          description='Websites for private car clubs and automotive groups, from the studio behind 1 of 1 Car Club\'s site. Based in Hinsdale, IL, working US-wide.',
          crumbs=[('Industries', IND), ('Car club websites', '/car-club-websites/')],
@@ -585,7 +593,7 @@ PAGES = [
 
     # Niche expansion, added 2026-12-03. Google's results for these searches were mostly templates and
     # galleries (checked that day in a signed-in browser); construction was the exception. See seo/summary-2026-12-03.md.
-    dict(path='/industries/', file='industries/index.html', lastmod=CONVERT, nav='industries',
+    dict(path='/industries/', file='industries/index.html', lastmod=CONTRACTORS, nav='industries',
          title='Website Design by Industry | Elimenti',
          description='What a website has to do in each trade we design for, from car clubs and classic car dealers to contractors, pizzerias, med spas and racquet clubs.',
          crumbs=[('Industries', '/industries/')],
@@ -620,13 +628,13 @@ PAGES = [
          schema=[service('/racquet-club-websites/', 'Pickleball, padel and tennis club website design',
                          'Websites for pickleball, padel and tennis clubs, built on WordPress or custom-coded: court booking through the tool the club already uses, membership tiers, programs, coaches, the facility and a first-visit page.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Pickleball, padel and tennis clubs')]),
-    dict(path='/construction-company-websites/', file='construction-company-websites/index.html', lastmod=BOOST,
-         title='Contractor & Construction Website Design, Chicago | Elimenti',
-         description='Websites for commercial contractors in Chicago and the suburbs: projects by sector, delivery methods, prequalification facts and a portfolio kept current.',
+    dict(path='/construction-company-websites/', file='construction-company-websites/index.html', lastmod=CONTRACTORS,
+         title='Construction & Contractor Website Design | Elimenti',
+         description='Website design for contractors across the US: general, design-build and trade. Projects by sector, prequalification facts and license number rules.',
          crumbs=[('Industries', IND), ('Construction company websites', '/construction-company-websites/')],
          schema=[service('/construction-company-websites/', 'Construction company website design and care',
-                         'Websites for commercial general contractors, construction managers and design-build firms, built on WordPress or custom-coded, or care for an existing site: a project portfolio by sector with a page per project, delivery methods, prequalification facts, subcontractor and careers pages.',
-                         audience='Commercial general contractors and construction companies')]),
+                         'Websites for general contractors, construction managers, design-build firms and trade contractors, built on WordPress or custom-coded, or care for an existing site: a project portfolio by sector with a page per project, delivery methods, prequalification facts, license numbers, subcontractor and careers pages.',
+                         area=US, audience='General contractors, construction companies and trade contractors')]),
     dict(path='/pizzeria-websites/', file='pizzeria-websites/index.html', lastmod=TRADES,
          title='Pizzeria & Pizza Shop Website Design | Elimenti',
          description='Websites for independent pizzerias in Chicago, the suburbs and US-wide: ordering first, the menu as real text, delivery areas and catering orders.',
@@ -718,7 +726,7 @@ PAGES = [
                          audience='Art galleries')]),
 
     # Guides
-    dict(path='/guides/', file='guides/index.html', lastmod=BOOST,
+    dict(path='/guides/', file='guides/index.html', lastmod=CONTRACTORS,
          title='Website Guides for Business Owners | Elimenti',
          description='Plain-English website guides for independent business owners, grouped by question: cost, timing, platforms, hiring, redesigns and local search.',
          crumbs=[('Guides', '/guides/')],
@@ -822,13 +830,13 @@ PAGES = [
                          'Local SEO for an independent boutique: your Google Business Profile, reviews, the pages worth having and the small website fixes that make the phone ring.',
                          TODAY)]),
 
-    dict(path='/guides/car-club-website-examples/', file='guides/car-club-website-examples/index.html', lastmod=BOOST, og_type='article',
+    dict(path='/guides/car-club-website-examples/', file='guides/car-club-website-examples/index.html', lastmod=CONTRACTORS, og_type='article',
          title='Car Club Website Examples: 10 Real Club Sites | Elimenti',
-         description='Ten real car club websites, from the Porsche Club of America to invitation-only clubs: what each does well and one thing it misses. Checked Dec 10, 2026.',
+         description='Ten real car club websites with screenshots, from the Porsche Club of America to invitation-only clubs: what each does well and what it misses.',
          crumbs=[('Guides', '/guides/'), ('Car club website examples', '/guides/car-club-website-examples/')],
          schema=[article('/guides/car-club-website-examples/', 'Car club website examples: what real club sites get right',
-                         'Ten real car club websites, from national marque clubs to local chapters and invitation-based clubs: what each does well, one thing it misses, and what a club site needs. Rechecked December 10, 2026.',
-                         UPDATED, BOOST),
+                         'Ten real car club websites, from national marque clubs to local chapters and invitation-based clubs: with screenshots, what each does well, what it misses, and what a club site needs. Rechecked December 15, 2026.',
+                         UPDATED, CONTRACTORS),
                  examples_list('/guides/car-club-website-examples/', 'Car club websites reviewed in this guide', [
                      ('Porsche Club of America', 'https://www.pca.org/'),
                      ('Cadillac & LaSalle Club', 'https://cadillaclasalleclub.org/'),
@@ -841,13 +849,13 @@ PAGES = [
                      ('Supercar Owners Circle', 'https://www.supercarownerscircle.com/'),
                  ])]),
 
-    dict(path='/guides/car-club-website-builders/', file='guides/car-club-website-builders/index.html', lastmod=BOOST, og_type='article',
-         title='Car Club Website Builders Compared: 2026 Prices | Elimenti',
-         description='Car club website builders and membership software compared: RumbleSeat, Middletwin, WildApricot and more, with prices rechecked Dec 10, 2026.',
+    dict(path='/guides/car-club-website-builders/', file='guides/car-club-website-builders/index.html', lastmod=CONTRACTORS, og_type='article',
+         title='Car Club Software & Website Builders: 2026 Prices | Elimenti',
+         description='Car club software and website builders compared: RumbleSeat, Middletwin, WildApricot and more, with published prices rechecked December 10, 2026.',
          crumbs=[('Guides', '/guides/'), ('Car club website builders', '/guides/car-club-website-builders/')],
          schema=[article('/guides/car-club-website-builders/', 'Car club website builders and membership software, compared',
                          'Eleven ways to put a car club online, from club platforms like RumbleSeat and Middletwin to WordPress with a membership plugin: published prices rechecked December 10, 2026, what each handles, and which kind of club each suits.',
-                         NEW, BOOST)]),
+                         NEW, CONTRACTORS)]),
     dict(path='/guides/car-show-website-examples/', file='guides/car-show-website-examples/index.html', lastmod=BOOST, og_type='article',
          title='Car Show Website Examples: 7 Real Event Sites | Elimenti',
          description='Seven real car show and concours websites, from Pebble Beach to a Hinsdale cars-and-coffee: what each does well and one thing it misses. Checked Nov 2026.',
@@ -855,14 +863,27 @@ PAGES = [
          schema=[article('/guides/car-show-website-examples/', 'Car show website examples: what real event sites get right',
                          'Seven real car show, concours and cars-and-coffee websites, grouped by size, with what each does well and one fair miss. Checked November 18, 2026.',
                          NEW)]),
-    dict(path='/guides/construction-company-website-examples/', file='guides/construction-company-website-examples/index.html', lastmod=BOOST, og_type='article',
-         title='Best Construction Company Websites: 14 Examples | Elimenti',
-         description='Fourteen real general contractor websites, from Pepper and Walsh to Mortenson: what each does well for owners, subs and recruits. Checked December 2026.',
-         crumbs=[('Guides', '/guides/'), ('Construction website examples', '/guides/construction-company-website-examples/')],
-         schema=[article('/guides/construction-company-website-examples/', 'Construction company website examples: what 14 contractor sites get right',
-                         'Fourteen real general contractor websites, from Pepper and Walsh to Mortenson: what each does well for owners, subcontractors and job seekers, and where we saw a gap.',
-                         VOLUME, BOOST),
-                 examples_list('/guides/construction-company-website-examples/', 'Construction company websites reviewed in this guide', [
+    dict(path='/guides/construction-company-website-examples/', file='guides/construction-company-website-examples/index.html', lastmod=CONTRACTORS, og_type='article',
+         title='Best Contractor & Construction Websites: 25 Examples',
+         description='25 real contractor websites from across the US, with screenshots: builders, roofers, electricians and remodelers. What to copy and what each one misses.',
+         crumbs=[('Guides', '/guides/'), ('Contractor website examples', '/guides/construction-company-website-examples/')],
+         schema=[article('/guides/construction-company-website-examples/', 'The best contractor and construction company websites: 25 real examples',
+                         'Twenty-five real contractor websites from across the United States, with screenshots: general contractors, design-builders, remodelers, and roofing, mechanical and electrical contractors. What each does well, and what it misses.',
+                         VOLUME, CONTRACTORS),
+                 # Page order. Client work (ABN) stays out of the list.
+                 examples_list('/guides/construction-company-website-examples/', 'Contractor and construction company websites reviewed in this guide', [
+                     ('Hoar Construction', 'https://hoar.com/'),
+                     ('RJM Construction', 'https://www.rjmconstruction.com/'),
+                     ('Dick Anderson Construction', 'https://daconstruction.com/'),
+                     ('Nibbi Brothers', 'https://www.nibbi.com/'),
+                     ('Mortenson', 'https://www.mortenson.com/'),
+                     ('Antis Roofing & Waterproofing', 'https://antisroofing.com/'),
+                     ('Murphy Company', 'https://murphynet.com/'),
+                     ('TDIndustries', 'https://www.tdindustries.com/'),
+                     ('Hunt Electric', 'https://www.huntelec.com/'),
+                     ('Neil Kelly', 'https://www.neilkelly.com/'),
+                     ('BOWA', 'https://www.bowa.com/'),
+                     ('Model Remodel', 'https://modelremodel.com/'),
                      ('Pepper Construction', 'https://www.pepperconstruction.com/'),
                      ('Power Construction', 'https://www.powerconstruction.net/'),
                      ('Walsh Group', 'https://www.walshgroup.com/'),
@@ -876,7 +897,6 @@ PAGES = [
                      ('Clayco', 'https://claycorp.com/'),
                      ('ARCO/Murray', 'https://www.arcomurray.com/'),
                      ('FCL Builders', 'https://fclbuilders.com/'),
-                     ('Mortenson', 'https://www.mortenson.com/'),
                  ])]),
 
     # Research
@@ -934,7 +954,7 @@ PAGES = [
     # Studio
     # Title deliberately avoids "Hinsdale web design": Google was ranking this page for that search
     # instead of /hinsdale-web-design/ (checked 2026-11-18).
-    dict(path='/about/', file='about/index.html', lastmod=CONVERT, nav='about',
+    dict(path='/about/', file='about/index.html', lastmod=CONTRACTORS, nav='about',
          title='About Elimenti | Who Runs the Studio',
          description='Elimenti is run by Hashim H., an Illinois engineering student from the Hinsdale area. How the studio works, and why it builds on WordPress or custom code.',
          crumbs=[('About', '/about/')],
@@ -946,11 +966,11 @@ PAGES = [
                   'affiliation': {'@type': 'CollegeOrUniversity', 'name': 'University of Illinois Urbana-Champaign',
                                   'sameAs': 'https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign'},
                   'knowsAbout': ['Web design', 'WordPress', 'Copywriting', 'Website performance']}]),
-    dict(path='/faq/', file='faq/index.html', lastmod=NATIONAL, nav='faq',
+    dict(path='/faq/', file='faq/index.html', lastmod=CONTRACTORS, nav='faq',
          title='Web Design FAQ: Cost, Timing, Ownership | Elimenti',
          description='What drives a website\'s cost, WordPress or custom-coded, who owns it and how updates work. Straight answers from Elimenti, a Hinsdale web design studio.',
          crumbs=[('FAQ', '/faq/')], schema=[]),
-    dict(path='/contact/', file='contact/index.html', lastmod=NATIONAL, cta=False,
+    dict(path='/contact/', file='contact/index.html', lastmod=CONTRACTORS, cta=False,
          title='Contact Elimenti | Get a Website Proposal',
          description='Tell Elimenti about your business in a few lines. Hashim replies within one business day, by email or a call, and the written proposal is free.',
          crumbs=[('Contact', '/contact/')],
@@ -1019,7 +1039,7 @@ FOOTER_GROUPS = [
     ('Services', [('/wordpress-websites/', 'WordPress websites'), ('/custom-websites/', 'Custom websites'), ('/website-redesign/', 'Redesigns'), ('/site-care/', 'Site Care'),
                   ('/pricing/', 'Process'), ('/work/', 'Work')]),
     ('Industries', [('/med-spa-websites/', 'Med spas'), ('/interior-designer-websites/', 'Interior designers'),
-                    ('/custom-home-builder-websites/', 'Home builders'), ('/landscape-design-websites/', 'Landscape firms'),
+                    ('/custom-home-builder-websites/', 'Home builders'), ('/construction-company-websites/', 'Contractors'), ('/landscape-design-websites/', 'Landscape firms'),
                     ('/boutique-websites/', 'Boutiques'), ('/car-club-websites/', 'Car clubs'),
                     ('/classic-car-club-websites/', 'Classic and marque clubs'),
                     ('/automotive-websites/', 'Automotive'), ('/menswear-store-websites/', 'Menswear stores'),

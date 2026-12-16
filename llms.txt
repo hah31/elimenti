@@ -15,10 +15,10 @@ Key facts:
 ## Services
 
 - [High-End Web Design in the Chicago Suburbs](https://elimenti.com/): Websites designed, written and built for independent businesses in Hinsdale and Chicago's western suburbs, on WordPress you can edit or custom-coded.
-- [Custom Website Design for Chicago Businesses](https://elimenti.com/custom-websites/): Custom-designed websites for independent businesses in Chicago and the suburbs, built on WordPress or custom-coded. Copywriting and basic SEO included.
+- [Custom Website Design for Independent Businesses](https://elimenti.com/custom-websites/): Custom-designed websites for independent businesses across the US, built on WordPress or custom-coded. Copywriting and a basic SEO setup are included.
 - [WordPress Website Design for Chicago Businesses](https://elimenti.com/wordpress-websites/): Custom-designed WordPress websites for independent businesses in Chicago and the suburbs: your own login, a launch walkthrough, updates through Site Care.
 - [Website Redesign for Independent Businesses](https://elimenti.com/website-redesign/): Website redesign for independent businesses, Chicago suburbs and US-wide: new design, rewritten copy, redirects, and a domain and email that keep working.
-- [WordPress & Website Maintenance, DuPage County](https://elimenti.com/site-care/): WordPress maintenance and website care for Hinsdale, DuPage County and the Chicago suburbs: monthly plan or hourly edits, five-business-day turnaround.
+- [WordPress & Website Maintenance Services](https://elimenti.com/site-care/): WordPress maintenance and website care for businesses across the US: a monthly plan or hourly edits, updates and backups, five-business-day turnaround.
 - [How a Web Design Project Works](https://elimenti.com/pricing/): How an Elimenti website project works: what's included, what moves the price, the steps from first message to launch, timing, payment and ownership.
 
 ## Industries
@@ -40,7 +40,7 @@ Key facts:
 - [Exotic Car Rental Website Design](https://elimenti.com/exotic-car-rental-websites/): Website design for exotic and luxury car rental companies: a page per car, renter requirements up front and booking through your rental software.
 - [Racing Team & Driver Website Design](https://elimenti.com/race-team-websites/): Websites for race teams, drivers and karting programs: partners page and media kit, calendar and results by series, race reports and a press page.
 - [Pickleball, Padel & Tennis Club Website Design](https://elimenti.com/racquet-club-websites/): Websites for pickleball, padel and tennis clubs: court booking through the tool you use, memberships, programs, coaches and a first-visit page.
-- [Contractor & Construction Website Design, Chicago](https://elimenti.com/construction-company-websites/): Websites for commercial contractors in Chicago and the suburbs: projects by sector, delivery methods, prequalification facts and a portfolio kept current.
+- [Construction & Contractor Website Design](https://elimenti.com/construction-company-websites/): Website design for contractors across the US: general, design-build and trade. Projects by sector, prequalification facts and license number rules.
 - [Pizzeria & Pizza Shop Website Design](https://elimenti.com/pizzeria-websites/): Websites for independent pizzerias in Chicago, the suburbs and US-wide: ordering first, the menu as real text, delivery areas and catering orders.
 - [Private Chef & Personal Chef Website Design](https://elimenti.com/private-chef-websites/): Websites for private and personal chefs: services, sample menus, booking steps and an inquiry form that asks about guests, the kitchen and allergies.
 - [Calligrapher Website Design](https://elimenti.com/calligrapher-websites/): Websites for calligraphers and lettering artists, from the studio behind Aamineez Art's portfolio: work by type, lead times and one-tap inquiries.
@@ -97,10 +97,10 @@ Key facts:
 - [How Long Does a Custom Website Take?](https://elimenti.com/guides/how-long-does-a-website-take/): How long a custom website takes, what each stage waits on, what adds weeks and a checklist to get ready. Most of our projects launch in 4 to 6 weeks.
 - [Med Spa Website Cost: Prices and an Example](https://elimenti.com/guides/med-spa-website-cost/): What a med spa website costs: market prices, what drives the price, a first-year budget line by line and the patient-privacy items to plan for.
 - [Local SEO for Boutiques in the Suburbs](https://elimenti.com/guides/local-seo-for-boutiques/): Local SEO for an independent boutique: your Google Business Profile, reviews, the pages worth having and the small website fixes that make the phone ring.
-- [Car Club Website Examples: 10 Real Club Sites](https://elimenti.com/guides/car-club-website-examples/): Ten real car club websites, from the Porsche Club of America to invitation-only clubs: what each does well and one thing it misses. Checked Dec 10, 2026.
-- [Car Club Website Builders Compared: 2026 Prices](https://elimenti.com/guides/car-club-website-builders/): Car club website builders and membership software compared: RumbleSeat, Middletwin, WildApricot and more, with prices rechecked Dec 10, 2026.
+- [Car Club Website Examples: 10 Real Club Sites](https://elimenti.com/guides/car-club-website-examples/): Ten real car club websites with screenshots, from the Porsche Club of America to invitation-only clubs: what each does well and what it misses.
+- [Car Club Software & Website Builders: 2026 Prices](https://elimenti.com/guides/car-club-website-builders/): Car club software and website builders compared: RumbleSeat, Middletwin, WildApricot and more, with published prices rechecked December 10, 2026.
 - [Car Show Website Examples: 7 Real Event Sites](https://elimenti.com/guides/car-show-website-examples/): Seven real car show and concours websites, from Pebble Beach to a Hinsdale cars-and-coffee: what each does well and one thing it misses. Checked Nov 2026.
-- [Best Construction Company Websites: 14 Examples](https://elimenti.com/guides/construction-company-website-examples/): Fourteen real general contractor websites, from Pepper and Walsh to Mortenson: what each does well for owners, subs and recruits. Checked December 2026.
+- [Best Contractor & Construction Websites: 25 Examples](https://elimenti.com/guides/construction-company-website-examples/): 25 real contractor websites from across the US, with screenshots: builders, roofers, electricians and remodelers. What to copy and what each one misses.
 
 ## Research
 
