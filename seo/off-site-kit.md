@@ -2,9 +2,9 @@
 
 Everything here is final copy. Your job is copy, paste, click.
 
-**Updated November 25, 2026** to match the November decisions: no Elimenti prices, Hinsdale is the only base, WordPress or custom-coded (page builders decided per project), and "high-end" describes the work, never the client. The order to do things in is now in `seo/todo-hashim.md`.
+**Updated November 25, 2026** to match the November decisions: no Elimenti prices, Hinsdale is the only base, WordPress or custom-coded (page builders decided per project), and "high-end" describes the work, never the client. The order to do things in is now in `seo/archive/todo-hashim.md`.
 
-**Updated December 11, 2026** for what changed since: calls are optional (projects run "remotely, by email or video call"), replies go out within one business day, Burdi has four event pages, 1 of 1 Car Club is paused (no review request, no site-credit ask), the service areas include the four towns added on December 5, the directory statuses match `seo/todo-hashim.md`, and the Elimenti site photo shows the December 10 homepage.
+**Updated December 11, 2026** for what changed since: calls are optional (projects run "remotely, by email or video call"), replies go out within one business day, Burdi has four event pages, 1 of 1 Car Club is paused (no review request, no site-credit ask), the service areas include the four towns added on December 5, the directory statuses match `seo/archive/todo-hashim.md`, and the Elimenti site photo shows the December 10 homepage.
 
 **Use these values everywhere, character for character** (consistency across listings is what makes Google and Bing trust the business):
 
@@ -107,7 +107,7 @@ Replace `https://share.google/your-share-link` with the link you copied, add you
 
 ## 2. Review requests
 
-**Clutch comes first.** Until the Business Profile is verified, review requests go to Clutch (`seo/todo-hashim.md` item 2a, drafts in Gmail). Use the messages below for Google once the profile exists.
+**Clutch comes first.** Until the Business Profile is verified, review requests go to Clutch (`seo/archive/todo-hashim.md` item 2a, drafts in Gmail). Use the messages below for Google once the profile exists.
 
 Google's rules: ask every client, not just the happy ones; offer nothing in return; never write or edit the review for them. In Business Profile, click **Ask for reviews** and copy the link. **Each message below ends with "Here's the link:". Paste that review link right after it.**
 
@@ -138,9 +138,9 @@ Ranked by value. "Fields" means paste these exactly; anything not listed comes f
 
 | # | Directory | Signup URL | Cost | Notes |
 |---|---|---|---|---|
-| 1 | **Bing Places** | https://www.bingplaces.com (redirects to bing.com/forbusiness) | Free | **Created November 25, waiting on the postcard PIN** (`seo/todo-hashim.md` item 2; still the latest status there). Feeds Bing, Copilot and DuckDuckGo maps. |
+| 1 | **Bing Places** | https://www.bingplaces.com (redirects to bing.com/forbusiness) | Free | **Created November 25, waiting on the postcard PIN** (`seo/archive/todo-hashim.md` item 2; still the latest status there). Feeds Bing, Copilot and DuckDuckGo maps. |
 | 2 | **Clutch** | https://clutch.co/get-listed | Free basic | **Published by November 27, no reviews yet** (clutch.co/profile/elimenti, mirrored at themanifest.com/company/elimenti; both are in the schema's `sameAs`). Minimum project size and hourly rate set to N/A, service lines Web Design 70%, Web Development 20%, Branding 10%, location Oak Brook, IL. Review link: https://review.clutch.co/review?provider_id=2779047. Logo and description added November 25. Portfolio items now come from Clutch's Projects, and adding one sends that client a review request, so add them when the review emails go out. |
-| 3 | **Yelp for Business** | https://biz.yelp.com/signup_business/new | Free (ads optional) | **Live November 25: https://www.yelp.com/biz/elimenti-oak-brook.** Category Web Design (services: web design, website development, website maintenance). No street address entered, so the page shows city and ZIP only. Specialties, history, owner bio, logo, three work photos, two Portfolio projects, five Business Highlights and a call to action filled. A 30-day Yelp Ads trial (restarted November 25) runs to 12/25/26: cancel before then (`seo/todo-hashim.md` item 2). Yelp forbids asking for reviews. |
+| 3 | **Yelp for Business** | https://biz.yelp.com/signup_business/new | Free (ads optional) | **Live November 25: https://www.yelp.com/biz/elimenti-oak-brook.** Category Web Design (services: web design, website development, website maintenance). No street address entered, so the page shows city and ZIP only. Specialties, history, owner bio, logo, three work photos, two Portfolio projects, five Business Highlights and a call to action filled. A 30-day Yelp Ads trial (restarted November 25) runs to 12/25/26: cancel before then (`seo/archive/todo-hashim.md` item 2). Yelp forbids asking for reviews. |
 | 4 | **LinkedIn Company Page** | https://www.linkedin.com/company/setup/new/ | Free | Name Elimenti; URL linkedin.com/company/elimenti (or closest available); Website; Industry: Design Services; Size 0–1; Type: Self-employed; Tagline: "Websites for independent businesses, on WordPress or custom-coded. Hinsdale, IL." Add the URL to `sameAs` afterward. |
 | 5 | **Instagram (business account)** | In the Instagram app: Settings → Account type → Switch to professional | Free | Handle @elimenti if free. Bio: "Websites for independent businesses · WordPress or custom-coded · Hinsdale, IL". Link: https://elimenti.com/. Your strongest channel; add the URL to `sameAs`. |
 | 6 | **BBB** | https://www.bbb.org/get-listed | Free listing (accreditation is paid; skip it) | Shows in "web design Hinsdale" results. Category Web Design. Hide address if the form allows; if it requires a public street address, stop. |

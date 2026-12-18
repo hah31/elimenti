@@ -46,27 +46,27 @@ TRADES = '2026-12-05'
 # Pages added or changed in the December 5 locations pass (hub sections for La Grange, Westmont and Downers Grove,
 # Oakbrook Terrace on the Oak Brook page, stronger Hinsdale and Oak Brook pages, town links).
 LOCATIONS = '2026-12-05'
-# Strengthening pass on the pages that already rank: car clubs, construction, menswear. See seo/summary-2026-12-10.md.
+# Strengthening pass on the pages that already rank: car clubs, construction, menswear. See seo/archive/summary-2026-12-10.md.
 BOOST = '2026-12-10'
 # Conversion pass: new homepage and contact flow, a closing call to action on every page, Industries in the nav.
-# See seo/summary-2026-12-10-conversion.md.
+# See seo/archive/summary-2026-12-10-conversion.md.
 CONVERT = '2026-12-10'
 # Catch-up pass on files untouched since November: the privacy policy now lists the form's required fields and says a call is optional.
 CATCHUP = '2026-12-11'
 # National locations pass: town pages outside Chicagoland, each with its own website checks
-# (seo/data/us-towns-2026-summary.json), and the /areas/ hub. See seo/summary-2026-12-11-national.md.
+# (seo/data/us-towns-2026-summary.json), and the /areas/ hub. See seo/archive/summary-2026-12-11-national.md.
 NATIONAL = '2026-12-11'
 # Western suburbs pass: town pages for Naperville, Downers Grove, La Grange and Western Springs, each with its
 # own website checks (towns.py, December 14), the hub's town table, and stronger Hinsdale and Lombard pages.
-# See seo/summary-2026-12-14-suburbs.md.
+# See seo/archive/summary-2026-12-14-suburbs.md.
 SUBURBS = '2026-12-14'
 # National contractors pass: the contractor examples guide rebuilt around 25 sites with screenshots, the construction,
 # custom and site care pages pointed at the whole US, car club pages separated, and in-person meetings for local clients.
-# See seo/summary-2026-12-15-contractors.md.
+# See seo/archive/summary-2026-12-15-contractors.md.
 CONTRACTORS = '2026-12-15'
 # Landscaping and catering pass: an examples guide for each trade with screenshots, their service pages pointed at the
 # whole US with state rules in tables, and the home builder page, cost guide and lost-designer guide strengthened.
-# See seo/summary-2026-12-16-landscaping-catering.md.
+# See seo/archive/summary-2026-12-16-landscaping-catering.md.
 LANDSCAPERS = '2026-12-16'
 
 PHONE_DISPLAY = '(630) 509-8822'
@@ -359,7 +359,7 @@ PAGES = [
                          'Redesign of an existing business website on the same domain: a review of the current site, new design, rewritten copy and a rebuild on WordPress or custom-coded, with permanent redirects from old page addresses. Copywriting and a basic SEO setup are included.',
                          audience='Independent businesses with an existing website')]),
     # Retitled 2026-11-25 for "WordPress maintenance" searches: ChatGPT left Elimenti out of a DuPage
-    # County WordPress maintenance answer and Bing's results for that search were off-topic (seo/baseline-2026-11-25.md).
+    # County WordPress maintenance answer and Bing's results for that search were off-topic (seo/archive/baseline-2026-11-25.md).
     dict(path='/site-care/', file='site-care/index.html', lastmod=CONTRACTORS,
          title='WordPress & Website Maintenance Services | Elimenti',
          description='WordPress maintenance and website care for businesses across the US: a monthly plan or hourly edits, updates and backups, five-business-day turnaround.',
@@ -447,7 +447,7 @@ PAGES = [
                          area=[TOWN['Western Springs']])]),
     # National locations (December 11, 2026). Each page has its own website checks from towns.py and sourced
     # local facts, so none is a town-name swap (CLAUDE.md). Picked by weak Google results for "web design [town]"
-    # (out-of-town pages already rank there): seo/summary-2026-12-11-national.md.
+    # (out-of-town pages already rank there): seo/archive/summary-2026-12-11-national.md.
     dict(path='/areas/', file='areas/index.html', lastmod=CONTRACTORS,
          title='Areas We Serve | Web Design Across the US | Elimenti',
          description='Where Elimenti designs websites: Chicago\'s western suburbs, Lake Geneva, Door County, Michigan\'s shore, Park City, Napa, Hilton Head and Greenwich.',
@@ -560,7 +560,7 @@ PAGES = [
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Classic and marque car clubs')]),
 
     # Niche cluster, added 2026-11-18. Google's results for these searches were templates and
-    # galleries with no studios (checked that day); see seo/summary-2026-11-18.md.
+    # galleries with no studios (checked that day); see seo/archive/summary-2026-11-18.md.
     dict(path='/automotive-websites/', file='automotive-websites/index.html', lastmod=VOLUME,
          title='Automotive Website Design for Clubs and Shops | Elimenti',
          description='Websites for car clubs, shows, storage, restoration shops, classic car dealers, exotic rentals, detailers and race teams. Hinsdale, IL, working US-wide.',
@@ -598,7 +598,7 @@ PAGES = [
                          audience='Independent menswear stores and tailors')]),
 
     # Niche expansion, added 2026-12-03. Google's results for these searches were mostly templates and
-    # galleries (checked that day in a signed-in browser); construction was the exception. See seo/summary-2026-12-03.md.
+    # galleries (checked that day in a signed-in browser); construction was the exception. See seo/archive/summary-2026-12-03.md.
     dict(path='/industries/', file='industries/index.html', lastmod=CONTRACTORS, nav='industries',
          title='Website Design by Industry | Elimenti',
          description='What a website has to do in each trade we design for, from car clubs and classic car dealers to contractors, pizzerias, med spas and racquet clubs.',
@@ -664,7 +664,7 @@ PAGES = [
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Calligraphers and lettering artists')]),
 
     # Volume-led batch, added 2026-12-04: trades with measurable hiring-intent searches (seodata.dev, US),
-    # pre-screened against the results page. See seo/summary-2026-12-04.md.
+    # pre-screened against the results page. See seo/archive/summary-2026-12-04.md.
     dict(path='/car-detailing-websites/', file='car-detailing-websites/index.html', lastmod=VOLUME,
          title='Car Detailing & Ceramic Coating Website Design | Elimenti',
          description='Website design for detailing studios, ceramic coating and PPF installers and mobile detailers: services by result, prices by vehicle size and booking.',
@@ -694,7 +694,7 @@ PAGES = [
                          'Websites for boarding barns, lesson programs, trainers and show stables, built on WordPress or custom-coded: what each kind of board includes, the facility with its measurements, lessons by level, waivers and agreements, horses for sale and a calendar of shows and clinics.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Boarding barns, riding schools and horse trainers')]),
     # December 5 batch: trades with measurable hiring-intent searches and open Google results
-    # (seodata.dev, US; results pages checked December 5). See seo/summary-2026-12-05.md.
+    # (seodata.dev, US; results pages checked December 5). See seo/archive/summary-2026-12-05.md.
     dict(path='/fitness-websites/', file='fitness-websites/index.html', lastmod=TRADES,
          title='Gym, Fitness & Personal Trainer Website Design | Elimenti',
          description='Websites for gyms, fitness studios and personal trainers: the first visit sold up front, the schedule from your booking software, membership terms in view.',
@@ -791,7 +791,7 @@ PAGES = [
                          'Web designer disappeared? Find who holds your domain, hosting and logins, get each one back, and keep the handoff list that stops it happening again.',
                          TODAY, LANDSCAPERS)]),
     # Added 2026-11-25: ChatGPT named four other providers for "who can take over my WordPress site"
-    # in DuPage County; this answers that question from the ABN takeover. See seo/baseline-2026-11-25.md.
+    # in DuPage County; this answers that question from the ABN takeover. See seo/archive/baseline-2026-11-25.md.
     dict(path='/guides/taking-over-a-wordpress-site/', file='guides/taking-over-a-wordpress-site/index.html', lastmod=CARE, og_type='article',
          title='Taking Over a WordPress Site Someone Else Built | Elimenti',
          description='How a WordPress takeover works: what to hand a new developer, what they check before changing anything, the red flags, and when a rebuild costs less.',

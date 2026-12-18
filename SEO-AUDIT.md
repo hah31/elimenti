@@ -7,7 +7,7 @@
 > - **Hinsdale is the only base.** Town pages exist only where they have distinct content: Hinsdale, Oak Brook and Lombard, plus the `/chicago-suburbs-web-design/` hub for the rest.
 > - **`/portfolio.html` and its iframes are gone.** Work lives at `/work/` with static screenshots and four case studies.
 > - **`sameAs`** lists the live Yelp, Clutch and The Manifest profiles (`SAME_AS` in `seo/tools/build.py`).
-> - The latest state of search and AI visibility is in the newest `seo/summary-*.md`, and what's left for Hashim is in `seo/todo-hashim.md`.
+> - The latest state of search and AI visibility is in `seo/STATUS.md`. Older passes are in `seo/archive/`.
 
 **Date:** 2026-08-02
 **Repo state audited:** commit `7139d48`, branch `claude/elimenti-seo-audit-r40jff`

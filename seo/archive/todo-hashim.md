@@ -1,4 +1,6 @@
-# To do: things only Hashim can do
+# To do: things only Hashim can do (archived)
+
+> **Archived December 18, 2026. Don't treat anything below as open.** Several items were already out of date when it was archived (the Clutch review drafts, Search Console access). Hashim's SEO tasks now live in Claude's memory, and Claude's side lives in `seo/STATUS.md`. Check the live source before acting on anything here.
 
 Updated December 16, 2026 (item 12 is new). Before that, December 15 (the paragraph below). Before that, December 14 (item 11 is new; item 7's redirects are done; items 1 to 6 are as of December 5). Ordered by how much each one moves Google and AI answers, going by what was measured on November 25 (`seo/baseline-2026-11-25.md`), November 27 (`seo/summary-2026-11-27.md`) and December 3 (`seo/summary-2026-12-03.md`). Items 1, 2 and 5 need accounts only you can create or sign in to.
 
