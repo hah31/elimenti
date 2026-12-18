@@ -107,6 +107,13 @@ def main():
                     help="list every page, not only those Brave needs")
     args = ap.parse_args()
 
+    if git("rev-parse", "--is-shallow-repository").strip() == "true":
+        oldest = git("log", "--reverse", "--format=%cs").split("\n")[0]
+        if oldest > "2026-12-01":
+            raise SystemExit(
+                f"This clone is shallow (history starts {oldest}), so every page would look "
+                "changed. Run: git fetch --depth=400 origin main")
+
     urls = re.findall(r"<loc>(.*?)</loc>", (ROOT / "sitemap.xml").read_text())
     ledger = {}
     first = None
