@@ -2,7 +2,7 @@
 
 Paste-ready. Use alongside `off-site-kit.md` (v1: Business Profile setup, directories, review asks), which still applies.
 
-**Status, December 11, 2026:** the five pitches in section 1 are already drafted in Gmail (`seo/todo-hashim.md` item 2b). The draft below now says "In November" instead of "This month", since the study was collected on November 4. Everything here promotes the research report: `https://elimenti.com/research/western-suburbs-website-report-2026/`.
+**Status, December 11, 2026:** the five pitches in section 1 are already drafted in Gmail (`seo/archive/todo-hashim.md` item 2b, archived December 18). The draft below now says "In November" instead of "This month", since the study was collected on November 4. Everything here promotes the research report: `https://elimenti.com/research/western-suburbs-website-report-2026/`.
 
 **Numbers to quote** (all from `seo/data/western-suburbs-2026-summary.json`, collected 2026-11-04): 150 independent businesses from the Hinsdale and Oak Brook chamber directories; median mobile performance score 46 out of 100; 53% scored under 50; 19% of sites showing a phone number didn't make it tappable; 38% had local business structured data; WordPress ran 49% of the sites that loaded. Never name a business, in any channel.
 
