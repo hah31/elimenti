@@ -68,6 +68,10 @@ CONTRACTORS = '2026-12-15'
 # whole US with state rules in tables, and the home builder page, cost guide and lost-designer guide strengthened.
 # See seo/archive/summary-2026-12-16-landscaping-catering.md.
 LANDSCAPERS = '2026-12-16'
+# WordPress and food truck pass: the WordPress page rebuilt for Chicago WordPress searches and existing-site takeovers,
+# a page on moving to WordPress from Wix, Squarespace or Joomla, and a food truck examples guide with screenshots.
+# The reasoning is in the pull request; the bets are in seo/STATUS.md.
+WORDPRESS = '2026-12-19'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -345,19 +349,29 @@ PAGES = [
          crumbs=[('Custom websites', '/custom-websites/')],
          schema=[service('/custom-websites/', 'Custom website design and build',
                          'Websites designed for one business and built one of two ways: on WordPress, so the client can edit it, or custom-coded in HTML, CSS and JavaScript. Copywriting, a basic SEO setup and up to three rounds of revisions are included. The client owns the site after final payment.', area=US)]),
-    dict(path='/wordpress-websites/', file='wordpress-websites/index.html', lastmod=CARE,
-         title='WordPress Website Design for Chicago Businesses | Elimenti',
-         description='Custom-designed WordPress websites for independent businesses in Chicago and the suburbs: your own login, a launch walkthrough, updates through Site Care.',
+    # Rebuilt 2026-12-19 for Chicago WordPress searches (Google page 1 for "wordpress web designer chicago" was mostly
+    # freelancers and small studios) and for takeovers, where ChatGPT already names Elimenti for Hinsdale.
+    dict(path='/wordpress-websites/', file='wordpress-websites/index.html', lastmod=WORDPRESS,
+         title='Chicago WordPress Web Designer & Developer | Elimenti',
+         description='WordPress web design and development in Chicago and US-wide: new sites you can edit, takeovers of sites others built, and moves off Wix or Squarespace.',
          crumbs=[('WordPress websites', '/wordpress-websites/')],
-         schema=[service('/wordpress-websites/', 'WordPress website design and build',
-                         'Custom-designed WordPress websites with copywriting, a basic SEO setup, up to three rounds of revisions, the client\'s own login and a walkthrough of how to edit the site at launch. The client owns the WordPress install, theme, content and plugins after final payment.')]),
-    dict(path='/website-redesign/', file='website-redesign/index.html', lastmod=NEW,
+         schema=[service('/wordpress-websites/', 'WordPress web design and development',
+                         'Custom-designed WordPress websites with copywriting, a basic SEO setup, up to three rounds of revisions, the client\'s own login and a walkthrough of how to edit the site at launch; takeovers of existing WordPress sites built by other firms, including Elementor builds; and moves to WordPress from Wix, Squarespace or Joomla. The client owns the WordPress install, theme, content and plugins after final payment.')]),
+    dict(path='/website-redesign/', file='website-redesign/index.html', lastmod=WORDPRESS,
          title='Website Redesign for Independent Businesses | Elimenti',
          description='Website redesign for independent businesses, Chicago suburbs and US-wide: new design, rewritten copy, redirects, and a domain and email that keep working.',
          crumbs=[('Website redesign', '/website-redesign/')],
          schema=[service('/website-redesign/', 'Website redesign',
                          'Redesign of an existing business website on the same domain: a review of the current site, new design, rewritten copy and a rebuild on WordPress or custom-coded, with permanent redirects from old page addresses. Copywriting and a basic SEO setup are included.',
                          audience='Independent businesses with an existing website')]),
+    dict(path='/move-to-wordpress/', file='move-to-wordpress/index.html', lastmod=WORDPRESS,
+         title='Wix, Squarespace & Joomla to WordPress Migration | Elimenti',
+         description='Moving to WordPress from Wix, Squarespace or Joomla: what each platform exports, what gets rebuilt, redirects, and a domain and email that keep working.',
+         crumbs=[('WordPress websites', '/wordpress-websites/'), ('Moving to WordPress', '/move-to-wordpress/')],
+         schema=[service('/move-to-wordpress/', 'Website migration to WordPress',
+                         'Moving an existing business website to WordPress from Wix, Squarespace or Joomla: an inventory of the current site, export where the platform allows it, a new design built on WordPress, content carried over, permanent redirects from old page addresses, and a domain and email that keep working. The client gets their own WordPress login and a walkthrough of how to edit the site.',
+                         area=US, service_type='Website migration',
+                         audience='Businesses moving a website off Wix, Squarespace or Joomla')]),
     # Retitled 2026-11-25 for "WordPress maintenance" searches: ChatGPT left Elimenti out of a DuPage
     # County WordPress maintenance answer and Bing's results for that search were off-topic (seo/archive/baseline-2026-11-25.md).
     dict(path='/site-care/', file='site-care/index.html', lastmod=CONTRACTORS,
@@ -599,7 +613,7 @@ PAGES = [
 
     # Niche expansion, added 2026-12-03. Google's results for these searches were mostly templates and
     # galleries (checked that day in a signed-in browser); construction was the exception. See seo/archive/summary-2026-12-03.md.
-    dict(path='/industries/', file='industries/index.html', lastmod=CONTRACTORS, nav='industries',
+    dict(path='/industries/', file='industries/index.html', lastmod=WORDPRESS, nav='industries',
          title='Website Design by Industry | Elimenti',
          description='What a website has to do in each trade we design for, from car clubs and classic car dealers to contractors, pizzerias, med spas and racquet clubs.',
          crumbs=[('Industries', '/industries/')],
@@ -716,7 +730,7 @@ PAGES = [
          schema=[service('/daycare-websites/', 'Daycare and preschool website design',
                          'Websites for independent daycares, preschools and early learning centers, built on WordPress or custom-coded: ages, programs, hours and tuition, licensing with a link to the state lookup, child-to-staff ratios by room, tour booking and waitlists linked to the child care software the program already uses, and a photo policy based on parental consent.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Daycares, preschools and early learning centers')]),
-    dict(path='/food-truck-websites/', file='food-truck-websites/index.html', lastmod=TRADES,
+    dict(path='/food-truck-websites/', file='food-truck-websites/index.html', lastmod=WORDPRESS,
          title='Food Truck Website Design, Chicago & US-Wide | Elimenti',
          description='Websites for food trucks in Chicago, the suburbs and US-wide: this week\'s stops as text, an event booking form ready to quote, the menu typed out.',
          crumbs=[('Industries', IND), ('Food truck websites', '/food-truck-websites/')],
@@ -732,7 +746,7 @@ PAGES = [
                          audience='Art galleries')]),
 
     # Guides
-    dict(path='/guides/', file='guides/index.html', lastmod=LANDSCAPERS,
+    dict(path='/guides/', file='guides/index.html', lastmod=WORDPRESS,
          title='Website Guides for Business Owners | Elimenti',
          description='Plain-English website guides for independent business owners, grouped by question: cost, timing, platforms, hiring, redesigns and local search.',
          crumbs=[('Guides', '/guides/')],
@@ -745,7 +759,7 @@ PAGES = [
                       '/guides/taking-over-a-wordpress-site/', '/guides/website-redesign-vs-refresh/', '/guides/what-makes-a-website-look-high-end/',
                       '/guides/local-seo-for-boutiques/', '/guides/car-club-website-examples/',
                       '/guides/car-club-website-builders/', '/guides/car-show-website-examples/', '/guides/construction-company-website-examples/',
-                      '/guides/landscaping-website-examples/', '/guides/catering-website-examples/',
+                      '/guides/landscaping-website-examples/', '/guides/catering-website-examples/', '/guides/food-truck-website-examples/',
                       '/research/western-suburbs-website-report-2026/')]}]),
     dict(path='/guides/website-cost-western-suburbs/', file='guides/website-cost-western-suburbs/index.html', lastmod=LANDSCAPERS, og_type='article',
          title='Web Design Cost in Chicago: 2026 Website Prices | Elimenti',
@@ -754,7 +768,7 @@ PAGES = [
          schema=[article('/guides/website-cost-western-suburbs/', 'What web design costs in Chicago in 2026',
                          'What web design costs in Chicago and the western suburbs: builder plans, agency quotes and upkeep, each price with its source, what drives the total and what to ask before you hire.',
                          '2026-10-25', LANDSCAPERS)]),
-    dict(path='/guides/squarespace-vs-custom-website/', file='guides/squarespace-vs-custom-website/index.html', lastmod=AEO, og_type='article',
+    dict(path='/guides/squarespace-vs-custom-website/', file='guides/squarespace-vs-custom-website/index.html', lastmod=WORDPRESS, og_type='article',
          title='Squarespace vs Custom Website: Which Fits? | Elimenti',
          description='An honest comparison for independent businesses: what Squarespace does well, where a custom site pulls ahead, three-year costs and how to choose.',
          crumbs=[('Guides', '/guides/'), ('Squarespace vs custom', '/guides/squarespace-vs-custom-website/')],
@@ -769,7 +783,7 @@ PAGES = [
                          'The details that make a business website look high-end or cheap: type, photography, restraint, copy, speed and the small things customers notice first.',
                          TODAY, CHANGED)]),
 
-    dict(path='/guides/wix-squarespace-wordpress-or-custom/', file='guides/wix-squarespace-wordpress-or-custom/index.html', lastmod=NEW, og_type='article',
+    dict(path='/guides/wix-squarespace-wordpress-or-custom/', file='guides/wix-squarespace-wordpress-or-custom/index.html', lastmod=WORDPRESS, og_type='article',
          title='Wix vs Squarespace vs WordPress vs Custom | Elimenti',
          description='Wix, Squarespace, WordPress or custom code for an independent business: cost, speed, editing and ownership compared, with data from 150 local sites.',
          crumbs=[('Guides', '/guides/'), ('Wix, Squarespace, WordPress or custom', '/guides/wix-squarespace-wordpress-or-custom/')],
@@ -970,6 +984,36 @@ PAGES = [
                      ("Martin's Bar-B-Que Joint", 'https://www.martinsbbqjoint.com/catering/'),
                  ])]),
 
+    dict(path='/guides/food-truck-website-examples/', file='guides/food-truck-website-examples/index.html', lastmod=WORDPRESS, og_type='article',
+         title='Best Food Truck Websites: 20 Real Examples | Elimenti',
+         description='20 real food truck websites from across the US, with screenshots: schedules, booking pages and menus. What to copy from each, and what it misses.',
+         crumbs=[('Guides', '/guides/'), ('Food truck website examples', '/guides/food-truck-website-examples/')],
+         schema=[article('/guides/food-truck-website-examples/', 'The best food truck websites: 20 real examples',
+                         'Twenty real food truck websites from across the United States, with screenshots: trucks that post where they are each day, trucks built for private events, and first screens and menus worth copying. What each does well, and what it misses.',
+                         WORDPRESS),
+                 examples_list('/guides/food-truck-website-examples/', 'Food truck websites reviewed in this guide', [
+                     ('Roli Roti', 'https://www.roliroti.com/'),
+                     ("Leo's Tacos Truck", 'https://www.leostacostruck.com/'),
+                     ('Pitruco Pizza', 'https://www.pitrucopizza.com/'),
+                     ('World Famous Eggroll Truck', 'https://eatwf.com/'),
+                     ('Wong Way Veg', 'https://www.wongwayveg.com/'),
+                     ("Potter's Pasties & Pies", 'https://potterspasties.com/'),
+                     ('Abu Omar Halal', 'https://abuomarhalal.com/'),
+                     ("Uncle Gussy's", 'https://unclegussys.com/'),
+                     ('Peruvian Brothers', 'https://www.peruvianbrothers.com/'),
+                     ("Mix'd Up Burgers", 'https://mixdupfoods.com/'),
+                     ('Local Hive Pizza Co', 'https://www.localhivepizzaco.com/'),
+                     ("Garbo's Lobster", 'https://www.garboslobsteratx.com/'),
+                     ('NeauxLA RolLA', 'https://www.neauxlarolla.com/'),
+                     ('El Camión', 'https://www.elcamionseattle.com/'),
+                     ('Blues Fired Pizza', 'https://www.bluesfiredpizza.com/'),
+                     ('Bark City BBQ', 'https://barkcitybbq.com/'),
+                     ('The Magic Food Bus', 'https://www.mfbusco.com/'),
+                     ('Happy Lobster', 'https://happylobsterchicago.com/'),
+                     ('Beavers Coffee + Donuts', 'https://www.beaversdonuts.com/'),
+                     ('Toasty Cheese', 'https://toastycheese.com/'),
+                 ])]),
+
     # Research
     # Ends with its own offer to chamber members ("Own one of these businesses?"), so no closing band.
     dict(path='/research/western-suburbs-website-report-2026/', file='research/western-suburbs-website-report-2026/index.html', lastmod=LOCATIONS, og_type='article', cta=False,
@@ -1090,9 +1134,10 @@ CTA_NOUN = {
     '/equestrian-websites/': 'your barn', '/med-spa-websites/': 'your med spa', '/calligrapher-websites/': 'your work',
     '/coffee-shop-websites/': 'your coffee shop', '/food-truck-websites/': 'your truck', '/fitness-websites/': 'your studio',
     '/daycare-websites/': 'your school', '/art-gallery-websites/': 'your gallery', '/website-redesign/': 'your current site',
+    '/move-to-wordpress/': 'your current site',
     '/guides/car-club-website-examples/': 'your club', '/guides/car-club-website-builders/': 'your club',
     '/guides/car-show-website-examples/': 'your show', '/guides/construction-company-website-examples/': 'your company',
-    '/guides/landscaping-website-examples/': 'your company', '/guides/catering-website-examples/': 'your catering business',
+    '/guides/landscaping-website-examples/': 'your company', '/guides/catering-website-examples/': 'your catering business', '/guides/food-truck-website-examples/': 'your truck',
     '/guides/local-seo-for-boutiques/': 'your boutique', '/guides/med-spa-website-cost/': 'your med spa',
 }
 CTA_TEXT = 'A few lines is enough. Hashim replies within one business day, and the proposal is free.'
