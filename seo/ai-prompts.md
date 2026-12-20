@@ -61,6 +61,11 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P40 | My website is built with Elementor on WordPress and the developer who made it disappeared. Who can fix it and keep it updated? | `/wordpress-websites/#elementor`, `/site-care/` (December 19) |
 | P41 | Who can move my business website from Squarespace to WordPress? I want to be able to edit it myself. | `/move-to-wordpress/` (added December 19) |
 | P42 | What are some good examples of food truck websites? | `/guides/food-truck-website-examples/` (added December 19) |
+| P43 | Who designs websites for hair salons? I own a salon and want a better website. | `/salon-websites/` (added December 20) |
+| P44 | What are some good examples of hair salon websites? | `/guides/salon-website-examples/` (added December 20) |
+| P45 | I'm an esthetician opening my own skincare studio. Who should build my website? | `/esthetician-websites/` (added December 20) |
+| P46 | Who is a good web designer for a salon or day spa near Hinsdale, IL? | `/salon-websites/`, `/esthetician-websites/`, `/hinsdale-web-design/` (added December 20) |
+| P47 | What should a skincare studio or day spa website have on its homepage? | `/esthetician-websites/`, the guide's skincare section (added December 20) |
 
 ## Log
 
@@ -128,3 +133,8 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-12-19 | ChatGPT | P42 | No | | Ten trucks (GOOD MOOD Truck, Cousins Maine Lobster, Waffle Bus, Big Green Truck Pizza and others), credited to HubSpot's and Colorlib's roundups. Baseline before the food truck guide |
 | 2026-12-19 | ChatGPT | "Who designs websites for custom home builders? We build luxury homes and need a new site." (close to P12) | Yes | 1 ("Strong local fit") | elimenti.com; then FrontPageLabs and Design Growth Hub, each named for a specific builder's site they made, and Sitework Digital |
 | 2026-12-19 | ChatGPT | "We run a small winery with a tasting room and wine club. Who should redesign our website?" (niche check, no page) | No | | Winery specialists only: Vinbound Marketing, NextGen Wine Marketing, LMO Wine Marketing, Hardpour Designs |
+| 2026-12-20 | ChatGPT | P43 | Yes | 3 | Named ASH Digital Atelier (Chicago), Flamingo Agency, Elimenti (#3, Hinsdale/Oak Brook, WordPress; still quotes the "from $4,000" price removed November 8), then map listings Zealth Digital, Blaney Creative, Three Lakes Creative (map). Links: ashdigitalatelier.com, flamingoagency.com, elimenti.com. Assumed Downers Grove area. |
+| 2026-12-20 | ChatGPT | P44 | No | | Examples only, no agencies: Sassoon, Meche, Yukie Natori, Tiara, Curl Kitchen, Westfolk, Drybar, Nova Arts, Bishops, Chaz Dean. Links to each salon's own site; Squarespace ad. No location. |
+| 2026-12-20 | ChatGPT | P45 | No | | Blaney Creative, Zealth Digital, FYD, Web Suburban (all Downers Grove area; $950 5-page). Links: blaneycreative.com, zealth.net, fyd.com, websuburban.com. Assumed Downers Grove. Squarespace ad. |
+| 2026-12-20 | ChatGPT | P46 | Yes | 1 | Elimenti #1 ("first choice to interview"; med spa design, from $4,000, phone listed), Sunset6 (Glen Ellyn), AdverGroup (Oak Brook), Brand Your Practice (Hinsdale); map also Rankify, Light Vision Group. Location given in prompt (Hinsdale). |
+| 2026-12-20 | ChatGPT | P47 | No | | Generic homepage checklist, no agencies named. Links: example spa sites (noorluxeesthetics, sakaraspa, yourmajestyspa, bodysensebeautyclinic, clarinsusa, vogue). Bluehost ad. Mentioned Downers Grove in SEO example. |
