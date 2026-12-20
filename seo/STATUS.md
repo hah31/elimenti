@@ -61,9 +61,9 @@ The 90-day plan Hashim approved on December 15, 2026 (Claude Doc "Elimenti natio
 
 **Hashim's calls on December 19** (his decisions; memory is the source if this file disagrees):
 
-- This round: about 60% of the build on WordPress pages, 40% on the food truck guide.
+- This round: about 60% of the build on WordPress pages, 40% on the food truck guide. In hindsight he'd have put 70–80% on WordPress: it's the bigger, better-paying market, so weight future WordPress work heavily.
 - **Next round: skincare, salons and similar beauty businesses.** He wants industries that pay more than food trucks.
-- **The round after: towns again**, focused on Hinsdale, Oak Brook and the other affluent western suburbs, so local search around home is excellent.
+- **The round after: a deep round on Hinsdale and Oak Brook, plus building up Western Springs** (decided December 19), so local search around home is excellent. Oakbrook Terrace is out (resident income below the state median). Lombard and Downers Grove already have pages.
 
 Town pages outside those suburbs stay paused until the January 8 check. A round may change course. When it does, it names the data that justifies the change and writes the new direction here. A new prompt by itself isn't a reason to change course.
 
@@ -101,11 +101,11 @@ Until the December 29 look, add links only to the contractor guide, `/constructi
 
 Not tracked here. His SEO tasks and decisions live in Claude's memory (`/areas/elimenti-seo.md`), which updates from any chat. Before calling anything of his "open", check the live source: Gmail (hashim@elimenti.com), Clutch, the Business Profile, LinkedIn, Bing Webmaster Tools.
 
-He sometimes submits pages to Brave and Google himself. Before submitting, ask whether he already has, and log his submissions in `seo/ledger.csv` with a note saying so.
+He sometimes submits pages to Brave and Google himself (he's doing the four December 19 pages himself, after merging PR #70). Before submitting, ask whether he already has, and log his submissions in `seo/ledger.csv` with a note saying so.
 
 Questions Claude has put to him (check memory for an answer before asking again):
 
-- Resubmit the sitemap in Bing Webmaster Tools, or let Claude do it? Asked December 19.
+- Bing sitemap: Hashim is resubmitting it himself (December 19). Confirm in Bing Webmaster Tools that it reads Success before asking again.
 - Should the example guides offer a free "three written fixes" review? Asked December 15.
 - Cover the North Shore ("web design evanston", 260 a month)? Asked December 14.
 
@@ -118,7 +118,7 @@ Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `pyt
 Ideas, not orders. Each round adds its own, cuts stale ones and re-ranks by data.
 
 1. **Skincare, salons and estheticians (next round, Hashim's call).** "best salon websites" is 1,300 a month (shared by the hair and beauty salon variants, looked up December 19). `/med-spa-websites/` and the med spa cost guide already exist ("medical spa website design" 260 a month at $51.91 a click). Skincare, esthetician and facial studio phrases aren't looked up yet. Check what ChatGPT names for each before building, and keep the service page and guide split.
-2. **Affluent western suburbs (the round after, Hashim's call).** Hinsdale and Oak Brook pages sit at 58–59. Median household income, from aggregators citing the Census ACS (recheck at census.gov before any number goes on a page): Hinsdale $250,000+ (the Census top code), Downers Grove about $115,000, Lombard about $97,000 to $100,000, Oakbrook Terrace $71,000 to $77,000, below the Illinois median of about $82,000. Older figures put Western Springs near $184,000, Burr Ridge near $152,000 and Oak Brook at $141,000 to $176,000. Lombard and Downers Grove already have pages (Dec 10 and Dec 14); Burr Ridge and Clarendon Hills stay hub sections because only about ten businesses each were mapped with a website (Dec 14). A&B Consulting (Burr Ridge, 48 Google reviews) names Hinsdale, Oak Brook and Oakbrook Terrace in its schema. CLAUDE.md's town rules still apply: no page that only swaps a town name.
+2. **Hinsdale and Oak Brook deep round, plus Western Springs (the round after, Hashim's call).** Hinsdale and Oak Brook pages sit at 58–59. Median household income, from aggregators citing the Census ACS (recheck at census.gov before any number goes on a page): Hinsdale $250,000+ (the Census top code), Downers Grove about $115,000, Lombard about $97,000 to $100,000, Oakbrook Terrace $71,000 to $77,000, below the Illinois median of about $82,000. Older figures put Western Springs near $184,000, Burr Ridge near $152,000 and Oak Brook at $141,000 to $176,000. Lombard and Downers Grove already have pages (Dec 10 and Dec 14); Burr Ridge and Clarendon Hills stay hub sections because only about ten businesses each were mapped with a website (Dec 14). A&B Consulting (Burr Ridge, 48 Google reviews) names Hinsdale, Oak Brook and Oakbrook Terrace in its schema. CLAUDE.md's town rules still apply: no page that only swaps a town name.
 3. **WordPress directory listings (Hashim's side).** Bing's top 10 for "wordpress developer chicago" is mostly directories, and ChatGPT's picks cite Clutch ratings. Listing WordPress as a service on Clutch and The Manifest, and on DesignRush and GoodFirms, needs his accounts and real reviews.
 4. **A dedicated Elementor page.** ChatGPT puts A&B Consulting first for an Elementor takeover because its page names Elementor and the western suburbs; Flamingo and Andriy Haydash each have an Elementor page. ABN's site (Elementor and Neuron) is a truthful basis. "elementor developer" is 70 a month at $85 a click, and its national results are marketplaces, so aim it at takeovers and fixes.
 5. **"Elimenti at a glance" on `/about/`.** Copilot cites `/about/` more than any other page. A dated fact block (founder, base, services, clients in order, contact, reply time; no prices) gives AI answers something current to quote instead of an old cached price.
