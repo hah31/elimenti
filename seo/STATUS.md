@@ -2,7 +2,7 @@
 
 The one live file for SEO work. Every SEO round and the weekly scorecard **rewrite** it; nobody appends to it. History lives in git and `seo/archive/`. Every number carries the date it was read: recheck anything older than 7 days before acting on it.
 
-**Last rewritten:** December 19, 2026, at the end of the WordPress and food truck round.
+**Last rewritten:** December 20, 2026, at the end of the salon and skincare round (PR #72). The scoreboard below is still the December 19 read; the Sunday scorecard refreshes it.
 
 ## Scoreboard
 
@@ -50,6 +50,12 @@ Search Console for `sc-domain:elimenti.com`, read December 19, 2026 (its data ru
 - **ChatGPT** (logged out, localized near Downers Grove; rows in `seo/ai-prompts.md`): Elimenti is the first pick for a WordPress takeover in Hinsdale and for a luxury custom home builder site, and fourth for an Elementor takeover. It's absent for "WordPress web designer in Chicago" (answered from map listings with star ratings), Squarespace to WordPress (firms whose pages name that exact service) and food trucks. ChatGPT still quotes the Site Care price removed on November 8. For food truck examples it credits HubSpot's and Colorlib's roundups.
 - **Google's page 1 for "wordpress web designer chicago"** has three solo freelancers (John Schuster, Terry Fadz, Andriy Haydash) beside agencies and directories. Competitor notes from this round: 10 of 13 ranking or recommended pages show reviews or testimonials; most name a person.
 
+## Salons and skincare (first look, December 20)
+
+- **Google** (built-in browser): "best hair salon websites", "salon website design", "esthetician website design" and "spa website design" all show AI Overviews, and page 1 is mostly galleries and roundups (Dribbble, Websitevice, Webflow, Colorlib, SiteBuilderReport, Mangomint's blog) plus Wix and Squarespace. elimenti.com appeared on none. Only the esthetician search has agency pages on page 1 (two esthetician specialists), so it's the least crowded.
+- **ChatGPT** (P43–P47, rows in `seo/ai-prompts.md`): Elimenti 3rd for P43 (salon owner) and 1st for P46 (salon or day spa near Hinsdale); absent for P44 (examples), P45 (esthetician) and P47 (homepage checklist). It still quotes the "$4,000" price removed November 8.
+- **Volumes** (in `data/keywords.csv`): "best hair salon websites" 1,300 (shared), "spa websites" 590, "salon website design" 260 (shared with "web design for salons"), "esthetician website" 260, "spa website design" 170, "hair salon website design" 110 at $16 a click, "nail salon website design" 70 at $64.80 a click. "salon booking website" (4,400) is booking-software intent.
+
 ## Strategy in force
 
 The 90-day plan Hashim approved on December 15, 2026 (Claude Doc "Elimenti national SEO plan", https://claude.ai/artifact/NCqqRRQsdYEi3CXRvgkX28):
@@ -62,8 +68,8 @@ The 90-day plan Hashim approved on December 15, 2026 (Claude Doc "Elimenti natio
 **Hashim's calls on December 19** (his decisions; memory is the source if this file disagrees):
 
 - This round: about 60% of the build on WordPress pages, 40% on the food truck guide. In hindsight he'd have put 70–80% on WordPress: it's the bigger, better-paying market, so weight future WordPress work heavily.
-- **Next round: skincare, salons and similar beauty businesses.** He wants industries that pay more than food trucks.
-- **The round after: a deep round on Hinsdale and Oak Brook, plus building up Western Springs** (decided December 19), so local search around home is excellent. Oakbrook Terrace is out (resident income below the state median). Lombard and Downers Grove already have pages.
+- **Skincare, salons and similar beauty businesses** (he wants industries that pay more than food trucks): done December 20 (PR #72).
+- **Next round: a deep round on Hinsdale and Oak Brook, plus building up Western Springs** (decided December 19), so local search around home is excellent. Oakbrook Terrace is out (resident income below the state median). Lombard and Downers Grove already have pages.
 
 Town pages outside those suburbs stay paused until the January 8 check. A round may change course. When it does, it names the data that justifies the change and writes the new direction here. A new prompt by itself isn't a reason to change course.
 
@@ -80,20 +86,22 @@ Each bet is judged on its date, not before.
 | Eight town pages outside Chicagoland | Dec 11 | Jan 8 | 3 or more in the top 20 for their own town search, which restarts town pages | Hilton Head 50.9; the rest barely show |
 | Naperville, Downers Grove, La Grange and Western Springs pages | Dec 14 | Jan 8 | Top 20 for their town searches | Downers Grove 35.1; the others have little data |
 | WordPress page rebuilt for Chicago WordPress searches and takeovers, plus `/move-to-wordpress/` | Dec 19 | Jan 16–23 | `/wordpress-websites/` in the top 20 for "wordpress web designer chicago" or "wordpress developer chicago"; ChatGPT names Elimenti for P39 or P41 and puts it first for P40 | Page 41.5 overall; 11.1 for "custom wordpress websites chicago"; P39 and P41 not named, P40 fourth |
-| Food truck examples guide (20 trucks) | Dec 19 | Jan 2 (indexed), then Jan 16–23 (positions) | Top 20 for "food truck website examples" or "best food truck websites"; ChatGPT cites it for P42 | Not live yet |
+| Food truck examples guide (20 trucks) | Dec 19 | Jan 2 (indexed), then Jan 16–23 (positions) | Top 20 for "food truck website examples" or "best food truck websites"; ChatGPT cites it for P42 | Live; sent to Brave and Google by Hashim |
+| `/salon-websites/`, `/esthetician-websites/` and the salon and spa examples guide (16 sites) | Dec 20 | Jan 3 (indexed), then Jan 17–24 (positions) | `/esthetician-websites/` top 20 for "esthetician website design"; the guide top 20 for "best hair salon websites" or "spa website examples"; ChatGPT names Elimenti for P45 and cites the guide for P44 | Baseline: absent from all four Google searches; P43 3rd, P46 1st, P44 and P45 not named |
 
 ## Frozen until their check
 
-Until the December 29 look, add links only to the contractor guide, `/construction-company-websites/` and the three car club pages, and change nothing else on them. Until their January 16–23 check, the same goes for `/wordpress-websites/`, `/move-to-wordpress/`, `/guides/food-truck-website-examples/` and `/food-truck-websites/`. That way each check shows what its round did.
+Until the December 29 look, add links only to the contractor guide, `/construction-company-websites/` and the three car club pages, and change nothing else on them. Until their January 16–23 check, the same goes for `/wordpress-websites/`, `/move-to-wordpress/`, `/guides/food-truck-website-examples/` and `/food-truck-websites/`, and until January 17–24 for `/salon-websites/`, `/esthetician-websites/` and `/guides/salon-website-examples/`. That way each check shows what its round did.
 
 ## Measurement calendar
 
 - **Sundays:** the weekly scorecard (a scheduled task, 3:33pm Chicago time). First run December 20.
 - **Dec 29–30:** contractor and car club first look; whether the landscaping and catering guides are indexed.
-- **Jan 2:** whether the food truck guide and `/move-to-wordpress/` are indexed.
+- **Jan 2–3:** whether the food truck guide, `/move-to-wordpress/` and the three salon pages are indexed.
 - **Jan 8:** town pages, and the suburb searches listed in `seo/archive/summary-2026-12-14-suburbs.md`.
 - **Jan 13–20:** landscaping, catering, cost guide and home builder positions. Baselines are in `seo/archive/summary-2026-12-16-landscaping-catering.md`.
 - **Jan 16–23:** WordPress pages and the food truck guide, with ChatGPT P39 to P42.
+- **Jan 17–24:** salon pages and guide, with ChatGPT P43 to P47.
 - **Feb 8:** results review. **Mar 15:** 90-day review against the plan's targets.
 - **Monthly:** the AI answer check in `seo/ai-prompts.md`. On December 19 only eight ChatGPT prompts ran; the full check (P1 to P42 on ChatGPT, Gemini, Perplexity and Google AI Mode) is still due.
 
@@ -101,7 +109,7 @@ Until the December 29 look, add links only to the contractor guide, `/constructi
 
 Not tracked here. His SEO tasks and decisions live in Claude's memory (`/areas/elimenti-seo.md`), which updates from any chat. Before calling anything of his "open", check the live source: Gmail (hashim@elimenti.com), Clutch, the Business Profile, LinkedIn, Bing Webmaster Tools.
 
-He sometimes submits pages to Brave and Google himself (he's doing the four December 19 pages himself, after merging PR #70). Before submitting, ask whether he already has, and log his submissions in `seo/ledger.csv` with a note saying so.
+He sometimes submits pages to Brave and Google himself (he sent the four December 19 pages after merging PR #70; they're in the ledger). Before submitting, ask whether he already has, and log his submissions in `seo/ledger.csv` with a note saying so.
 
 Questions Claude has put to him (check memory for an answer before asking again):
 
@@ -111,32 +119,31 @@ Questions Claude has put to him (check memory for an answer before asking again)
 
 ## Submissions
 
-Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `python3 seo/tools/changed_urls.py` to see what changed since its last submission, submit, then add one row per URL to `seo/ledger.csv`. The 17 pages changed December 15–16 were sent to both by Hashim and logged on December 19. This round's new and changed pages go out once its pull request is merged.
+Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `python3 seo/tools/changed_urls.py` to see what changed since its last submission, submit, then add one row per URL to `seo/ledger.csv`. The 17 pages changed December 15–16 and the four December 19 pages were sent by Hashim and are logged. The December 20 pages are logged with this round. The footer gained a Salons link on every page that day; `changed_urls.py` ignores footer changes, so that isn't a reason to resubmit anything.
 
 ## Idea backlog
 
 Ideas, not orders. Each round adds its own, cuts stale ones and re-ranks by data.
 
-1. **Skincare, salons and estheticians (next round, Hashim's call).** "best salon websites" is 1,300 a month (shared by the hair and beauty salon variants, looked up December 19). `/med-spa-websites/` and the med spa cost guide already exist ("medical spa website design" 260 a month at $51.91 a click). Skincare, esthetician and facial studio phrases aren't looked up yet. Check what ChatGPT names for each before building, and keep the service page and guide split.
-2. **Hinsdale and Oak Brook deep round, plus Western Springs (the round after, Hashim's call).** Hinsdale and Oak Brook pages sit at 58–59. Median household income, from aggregators citing the Census ACS (recheck at census.gov before any number goes on a page): Hinsdale $250,000+ (the Census top code), Downers Grove about $115,000, Lombard about $97,000 to $100,000, Oakbrook Terrace $71,000 to $77,000, below the Illinois median of about $82,000. Older figures put Western Springs near $184,000, Burr Ridge near $152,000 and Oak Brook at $141,000 to $176,000. Lombard and Downers Grove already have pages (Dec 10 and Dec 14); Burr Ridge and Clarendon Hills stay hub sections because only about ten businesses each were mapped with a website (Dec 14). A&B Consulting (Burr Ridge, 48 Google reviews) names Hinsdale, Oak Brook and Oakbrook Terrace in its schema. CLAUDE.md's town rules still apply: no page that only swaps a town name.
+1. **Hinsdale and Oak Brook deep round, plus Western Springs (next round, Hashim's call).** Hinsdale and Oak Brook pages sit at 58–59. Median household income, from aggregators citing the Census ACS (recheck at census.gov before any number goes on a page): Hinsdale $250,000+ (the Census top code), Downers Grove about $115,000, Lombard about $97,000 to $100,000, Oakbrook Terrace $71,000 to $77,000, below the Illinois median of about $82,000. Older figures put Western Springs near $184,000, Burr Ridge near $152,000 and Oak Brook at $141,000 to $176,000. Lombard and Downers Grove already have pages; Burr Ridge and Clarendon Hills stay hub sections. A&B Consulting (Burr Ridge, 48 Google reviews) names Hinsdale, Oak Brook and Oakbrook Terrace in its schema. ChatGPT already puts Elimenti first for a salon or day spa near Hinsdale (P46), so local beauty businesses are a natural thread for that round. CLAUDE.md's town rules still apply.
+2. **"Elimenti at a glance" on `/about/`.** Copilot cites `/about/` more than any other page, and ChatGPT was still quoting the old "$4,000" price on December 20 (P43, P46). A dated fact block (founder, base, services, clients in order, contact, reply time; no prices) gives AI answers something current to quote. Small, cheap, and it touches every AI prompt.
 3. **WordPress directory listings (Hashim's side).** Bing's top 10 for "wordpress developer chicago" is mostly directories, and ChatGPT's picks cite Clutch ratings. Listing WordPress as a service on Clutch and The Manifest, and on DesignRush and GoodFirms, needs his accounts and real reviews.
-4. **A dedicated Elementor page.** ChatGPT puts A&B Consulting first for an Elementor takeover because its page names Elementor and the western suburbs; Flamingo and Andriy Haydash each have an Elementor page. ABN's site (Elementor and Neuron) is a truthful basis. "elementor developer" is 70 a month at $85 a click, and its national results are marketplaces, so aim it at takeovers and fixes.
-5. **"Elimenti at a glance" on `/about/`.** Copilot cites `/about/` more than any other page. A dated fact block (founder, base, services, clients in order, contact, reply time; no prices) gives AI answers something current to quote instead of an old cached price.
-6. **Contractor website study.** About 150 homepages, totals only. It's the plan's way to earn links, set for Dec 31–Jan 10.
-7. **Local pitches.** Town papers and chambers, each pitched with its own town's numbers from the studies (13 towns).
-8. **"You're featured" notes** to firms in the five example guides, with no link request.
-9. **Next higher-paying examples guide:** luxury custom home builders (ChatGPT already names Elimenti first; "websites for home builders" 480 a month) or interior designers ("best interior designer websites" 480, mixed intent).
-10. **Why does Google try the site for Barrington, LaSalle, Brookfield and Elgin?** Find which page Google is testing before deciding anything, and remember CLAUDE.md's rule for town pages.
-11. **Never measured yet:** Google Images for the guides' screenshots.
+4. **A dedicated Elementor page.** ChatGPT puts A&B Consulting first for an Elementor takeover because its page names Elementor and the western suburbs. ABN's site (Elementor and Neuron) is a truthful basis. "elementor developer" is 70 a month at $85 a click; aim it at takeovers and fixes.
+5. **Contractor website study.** About 150 homepages, totals only. It's the plan's way to earn links, set for Dec 31–Jan 10.
+6. **Local pitches and "you're featured" notes.** Town papers and chambers, each with its own town's numbers (13 towns); and notes, with no link request, to the firms in the six example guides.
+7. **Beauty follow-ups, only if the January 17–24 check shows the salon pages moving.** A nail salon section or page ("nail salon website design" 70 a month at $64.80 a click), a page for stylists who rent salon suites ("website for hair stylist" 480 at $19.25, though its similar list is mostly booking searches), and a skincare studio cost guide alongside the med spa one.
+8. **Next higher-paying examples guide:** luxury custom home builders (ChatGPT already names Elimenti first; "websites for home builders" 480 a month) or interior designers ("best interior designer websites" 480, mixed intent).
+9. **Why does Google try the site for Barrington, LaSalle, Brookfield and Elgin?** Find which page Google is testing before deciding anything, and remember CLAUDE.md's rule for town pages.
+10. **Never measured yet:** Google Images for the guides' screenshots. Every salon search on December 20 showed image-heavy results (Dribbble, Pinterest), so the salon guide is a good first test.
 
-Checked and set aside on December 19: restaurants ("best restaurant websites" 1,000 a month, but page 1 is HubSpot, Toast, Webflow and DoorDash) and wineries (ChatGPT names only winery specialists, and wineries need wine-club ecommerce, which Elimenti doesn't build).
+Checked and set aside: restaurants and wineries (December 19); "salon booking website" (booking software, December 20); consumer-intent "nail salon website" and "barbershop websites" (December 20).
 
 ## Last rounds
 
 Newest first, one line each. Keep five.
 
+- **Dec 20 (PR #72):** `/salon-websites/`, `/esthetician-websites/` and a salon and spa examples guide (16 sites with screenshots); links from industries, guides, homepage, footer and the med spa pages; ChatGPT P43–P47 and four Google salon searches as baselines.
 - **Dec 19:** WordPress page rebuilt for Chicago WordPress searches and takeovers; new `/move-to-wordpress/`; food truck examples guide (20 trucks) linked from `/food-truck-websites/`, the guides hub and the industries page; first Bing Webmaster and ChatGPT read.
 - **Dec 18:** set up this system: this file, `ledger.csv`, `data/keywords.csv`, `tools/changed_urls.py`, old notes moved to `seo/archive/`. No site changes.
 - **Dec 16 (PR #67):** landscaping and catering example guides; stronger landscaping, catering, home builder, cost and "designer disappeared" pages.
 - **Dec 15 (PR #66):** contractor guide grown from 14 to 25 firms with screenshots; construction, custom website and Site Care pages made national; car club guides rechecked; in-person meeting wording.
-- **Dec 14 (PR #65):** Naperville, Downers Grove, La Grange and Western Springs pages.
