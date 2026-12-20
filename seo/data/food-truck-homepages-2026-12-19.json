@@ -1,6 +1,6 @@
 {
  "checked": "2026-12-19",
- "what": "Totals for the table in /guides/food-truck-website-examples/: 20 food trucks' sites, read at 1440x900 and 390x844 from the homepage and the pages it links to directly. Per-site rows are not committed.",
+ "what": "Totals for the table in /guides/food-truck-website-examples/: 20 food trucks' sites, read at 1440x900 and 390x844 from the homepage and the pages it links to directly. The phone, heading, title and stops-on-homepage rows count the homepage only. Per-site rows are not committed.",
  "totals": {
   "sites": 20,
   "booking_link": 19,
@@ -32,9 +32,9 @@
   "menu_text": "a menu written as text on the site",
   "online_ordering": "a link to order food online",
   "prices_shown": "the menu shows prices",
-  "call_link": "at least one tel: link on the phone-size page",
-  "phone_text_only": "a phone number in the text and no tel: link",
-  "no_phone": "no phone number found",
+  "call_link": "at least one tel: link on the homepage at phone size",
+  "phone_text_only": "a phone number in the homepage text and no tel: link",
+  "no_phone": "no phone number on the homepage",
   "schedule_on_home": "the homepage itself shows where the truck is today or this week",
   "h1_names_place": "the main heading, in view, names a city or region",
   "menu_image_or_pdf_only": "the only menu is a photo or a PDF",
