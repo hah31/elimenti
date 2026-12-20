@@ -34,5 +34,8 @@ for p in PAGES:
         kicker = 'Web design for the Chicago suburbs'
     if p['path'] == '/custom-websites/':
         kicker = 'Custom websites'
+    # Service pages whose slug would otherwise read as an industry page (December 19, 2026).
+    if p['path'] in ('/wordpress-websites/', '/move-to-wordpress/'):
+        kicker = 'WordPress websites'
     out.append({'slug': slug_for(p['path']), 'h1': h1, 'kicker': kicker})
 print(json.dumps(out))

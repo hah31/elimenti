@@ -57,6 +57,10 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P36 | Web designer for a car detailing shop near Westmont, IL | `/chicago-suburbs-web-design/#westmont`, `/car-detailing-websites/` (December 5) |
 | P37 | Who are the best web designers in Oak Brook or Oakbrook Terrace? | `/oak-brook-web-design/` with its new Oakbrook Terrace section and FAQ (December 5) |
 | P38 | Website designer near Downers Grove for a small business | `/chicago-suburbs-web-design/#downers-grove` (December 5) |
+| P39 | Who's a good WordPress web designer in Chicago for a small business? | `/wordpress-websites/` (rebuilt December 19) |
+| P40 | My website is built with Elementor on WordPress and the developer who made it disappeared. Who can fix it and keep it updated? | `/wordpress-websites/#elementor`, `/site-care/` (December 19) |
+| P41 | Who can move my business website from Squarespace to WordPress? I want to be able to edit it myself. | `/move-to-wordpress/` (added December 19) |
+| P42 | What are some good examples of food truck websites? | `/guides/food-truck-website-examples/` (added December 19) |
 
 ## Log
 
@@ -116,3 +120,11 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | | Perplexity | P1 | | | |
 | | Gemini | P1 | | | |
 | | Google AI Mode | P1 | | | |
+| 2026-12-19 | ChatGPT (logged out; localized near Downers Grove) | P39 | No | | Named CyberOptik, Windy City Web Solutions, Flamingo Agency, Affordable Web Design Chicago and Millennial Web Development, each from a map listing with a star rating; no pages cited |
+| 2026-12-19 | ChatGPT | "I need someone to take over and maintain my WordPress site. The person who built it stopped answering. I'm in Hinsdale, IL." (close to P9) | Yes | 1 ("My first call") | elimenti.com `/site-care/`. Quoted a "$175/month" care plan, a price removed from the site on November 8. Then A&B Consulting Group, Chicago Web Support, CyberOptik, WP Sensi. Was "Cited" but not named for P9 on December 4 |
+| 2026-12-19 | ChatGPT | P40 | Yes | 4 | elimenti.com; after A&B Consulting Group (page says it maintains WordPress and Elementor sites and serves the western suburbs), Chicago Web Support (publishes plan prices) and Dantech. "$175/month" again |
+| 2026-12-19 | ChatGPT | P41 | No | | Zealth Digital, Flamingo Agency (has a Squarespace-to-WordPress page), Due Web Studio, CyberOptik; awwwards.com and behance.net among the sources. Baseline before `/move-to-wordpress/` |
+| 2026-12-19 | ChatGPT | "I own a food truck. Who should build my website?" (close to P32) | No | | Localized to Downers Grove: FYD, Blaney Creative, Blueprint Logo Design (map listings), DuPage Web Design, Web Suburban. Told the owner to budget about $1,000 to $1,500 |
+| 2026-12-19 | ChatGPT | P42 | No | | Ten trucks (GOOD MOOD Truck, Cousins Maine Lobster, Waffle Bus, Big Green Truck Pizza and others), credited to HubSpot's and Colorlib's roundups. Baseline before the food truck guide |
+| 2026-12-19 | ChatGPT | "Who designs websites for custom home builders? We build luxury homes and need a new site." (close to P12) | Yes | 1 ("Strong local fit") | elimenti.com; then FrontPageLabs and Design Growth Hub, each named for a specific builder's site they made, and Sitework Digital |
+| 2026-12-19 | ChatGPT | "We run a small winery with a tasting room and wine club. Who should redesign our website?" (niche check, no page) | No | | Winery specialists only: Vinbound Marketing, NextGen Wine Marketing, LMO Wine Marketing, Hardpour Designs |

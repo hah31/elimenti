@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wix, Squarespace &amp; Joomla to WordPress Migration | Elimenti</title>
+    <meta name="description" content="Moving to WordPress from Wix, Squarespace or Joomla: what each platform exports, what gets rebuilt, redirects, and a domain and email that keep working.">
+    <meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <link rel="canonical" href="https://elimenti.com/move-to-wordpress/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Elimenti">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:url" content="https://elimenti.com/move-to-wordpress/">
+    <meta property="og:title" content="Wix, Squarespace &amp; Joomla to WordPress Migration | Elimenti">
+    <meta property="og:description" content="Moving to WordPress from Wix, Squarespace or Joomla: what each platform exports, what gets rebuilt, redirects, and a domain and email that keep working.">
+    <meta property="og:image" content="https://elimenti.com/assets/img/og/move-to-wordpress.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Wix, Squarespace &amp; Joomla to WordPress Migration. Elimenti, WordPress and custom-coded websites.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wix, Squarespace &amp; Joomla to WordPress Migration | Elimenti">
+    <meta name="twitter:description" content="Moving to WordPress from Wix, Squarespace or Joomla: what each platform exports, what gets rebuilt, redirects, and a domain and email that keep working.">
+    <meta name="twitter:image" content="https://elimenti.com/assets/img/og/move-to-wordpress.png">
+    <meta name="twitter:image:alt" content="Wix, Squarespace &amp; Joomla to WordPress Migration. Elimenti, WordPress and custom-coded websites.">
+
+    <meta name="theme-color" content="#FAF8F5">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png?v=3">
+    <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png?v=3">
+
+    <link rel="preload" href="/assets/fonts/cormorant-garamond-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="/assets/js/main.js" defer></script>
+    <script src="/assets/js/attribution.js" defer></script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://elimenti.com/#business",
+          "name": "Elimenti",
+          "alternateName": [
+            "Elimenti Web Design",
+            "Step One Sites"
+          ],
+          "url": "https://elimenti.com/",
+          "logo": "https://elimenti.com/assets/img/logo.png",
+          "image": "https://elimenti.com/assets/img/og/home.png",
+          "telephone": "+1-630-509-8822",
+          "email": "hello@elimenti.com",
+          "description": "Website design for independent businesses, built on WordPress or custom-coded. Based in Hinsdale, Illinois, serving Chicago's western suburbs and clients anywhere in the US.",
+          "founder": {
+            "@type": "Person",
+            "@id": "https://elimenti.com/about/#founder",
+            "name": "Hashim H.",
+            "jobTitle": "Founder",
+            "url": "https://elimenti.com/about/"
+          },
+          "currenciesAccepted": "USD",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Hinsdale",
+            "addressRegion": "IL",
+            "addressCountry": "US"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Hinsdale, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/Hinsdale,_Illinois"
+            },
+            {
+              "@type": "City",
+              "name": "Oak Brook, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/Oak_Brook,_Illinois"
+            },
+            {
+              "@type": "City",
+              "name": "Burr Ridge, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/Burr_Ridge,_Illinois"
+            },
+            {
+              "@type": "City",
+              "name": "Western Springs, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/Western_Springs,_Illinois"
+            },
+            {
+              "@type": "City",
+              "name": "Clarendon Hills, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/Clarendon_Hills,_Illinois"
+            },
+            {
+              "@type": "City",
+              "name": "Elmhurst, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/Elmhurst,_Illinois"
+            },
+            {
+              "@type": "City",
+              "name": "Glen Ellyn, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/Glen_Ellyn,_Illinois"
+            },
+            {
+              "@type": "City",
+              "name": "Lombard, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/Lombard,_Illinois"
+            },
+            {
+              "@type": "City",
+              "name": "Naperville, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/Naperville,_Illinois"
+            },
+            {
+              "@type": "City",
+              "name": "Oakbrook Terrace, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/Oakbrook_Terrace,_Illinois"
+            },
+            {
+              "@type": "City",
+              "name": "Westmont, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/Westmont,_Illinois"
+            },
+            {
+              "@type": "City",
+              "name": "La Grange, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/La_Grange,_Illinois"
+            },
+            {
+              "@type": "City",
+              "name": "Downers Grove, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/Downers_Grove,_Illinois"
+            },
+            {
+              "@type": "City",
+              "name": "Chicago, IL",
+              "sameAs": "https://en.wikipedia.org/wiki/Chicago"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "DuPage County, Illinois",
+              "sameAs": "https://en.wikipedia.org/wiki/DuPage_County,_Illinois"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Cook County, Illinois",
+              "sameAs": "https://en.wikipedia.org/wiki/Cook_County,_Illinois"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Chicago metropolitan area",
+              "sameAs": "https://en.wikipedia.org/wiki/Chicago_metropolitan_area"
+            },
+            {
+              "@type": "Country",
+              "name": "United States"
+            }
+          ],
+          "knowsAbout": [
+            "Web design",
+            "Website development",
+            "WordPress",
+            "Elementor",
+            "Copywriting",
+            "Search engine optimization",
+            "WordPress maintenance"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            "telephone": "+1-630-509-8822",
+            "email": "hello@elimenti.com",
+            "areaServed": "US",
+            "availableLanguage": "en"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Elimenti services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://elimenti.com/wordpress-websites/#service"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://elimenti.com/custom-websites/#service"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://elimenti.com/website-redesign/#service"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@id": "https://elimenti.com/site-care/#service"
+                }
+              }
+            ]
+          },
+          "sameAs": [
+            "https://www.yelp.com/biz/elimenti-oak-brook",
+            "https://clutch.co/profile/elimenti",
+            "https://themanifest.com/company/elimenti"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://elimenti.com/#website",
+          "url": "https://elimenti.com/",
+          "name": "Elimenti",
+          "alternateName": [
+            "Elimenti Web Design",
+            "elimenti.com"
+          ],
+          "publisher": {
+            "@id": "https://elimenti.com/#business"
+          },
+          "inLanguage": "en-US"
+        }
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://elimenti.com/move-to-wordpress/#webpage",
+          "url": "https://elimenti.com/move-to-wordpress/",
+          "name": "Wix, Squarespace & Joomla to WordPress Migration | Elimenti",
+          "description": "Moving to WordPress from Wix, Squarespace or Joomla: what each platform exports, what gets rebuilt, redirects, and a domain and email that keep working.",
+          "isPartOf": {
+            "@id": "https://elimenti.com/#website"
+          },
+          "inLanguage": "en-US",
+          "dateModified": "2026-12-19",
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://elimenti.com/assets/img/og/move-to-wordpress.png",
+            "width": 1200,
+            "height": 630
+          },
+          "breadcrumb": {
+            "@id": "https://elimenti.com/move-to-wordpress/#breadcrumb"
+          },
+          "mainEntity": {
+            "@id": "https://elimenti.com/move-to-wordpress/#service"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://elimenti.com/move-to-wordpress/#service",
+          "name": "Website migration to WordPress",
+          "serviceType": "Website migration",
+          "url": "https://elimenti.com/move-to-wordpress/",
+          "description": "Moving an existing business website to WordPress from Wix, Squarespace or Joomla: an inventory of the current site, export where the platform allows it, a new design built on WordPress, content carried over, permanent redirects from old page addresses, and a domain and email that keep working. The client gets their own WordPress login and a walkthrough of how to edit the site.",
+          "provider": {
+            "@id": "https://elimenti.com/#business"
+          },
+          "areaServed": [
+            {
+              "@type": "Country",
+              "name": "United States"
+            }
+          ],
+          "audience": {
+            "@type": "BusinessAudience",
+            "name": "Businesses moving a website off Wix, Squarespace or Joomla"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://elimenti.com/move-to-wordpress/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Can my site keep the look it has now?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Mostly, if you want it to. Your logo, colors, photos and page structure carry over. The template itself doesn't: Squarespace's style settings don't export, and a Wix design only runs on Wix, so the look is rebuilt on WordPress. Most owners use the move to fix what they never liked."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What happens to my blog posts?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "From Squarespace, one blog and its posts come out in the export file. From Wix, posts are copied across by hand, because Wix says they can't be exported to other platforms. From Joomla, the free FG Joomla to WordPress plugin imports posts with their categories and images. A large archive is scoped in the proposal."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Will I lose my Google rankings?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "A planned move protects them as far as anyone can. Google says permanent redirects don't lose PageRank and tells owners to expect some temporary movement while it recrawls. We redirect every changed address and keep the pages that bring visits. No designer can promise a ranking, and we don't."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "When should I cancel Wix or Squarespace?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Last. Keep the old plan running until the new site is live, the domain points at it and every image has been moved to WordPress. Squarespace only exports from a published, public site, so a cancelled site may have nothing left to export."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "I bought my domain through Squarespace or Wix. Do I have to transfer it?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. It can stay registered where it is. Both platforms let you edit the domain's DNS records, and that's all pointing it at WordPress takes. You can transfer it later if you want everything in one place."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is WordPress harder to look after than Wix or Squarespace?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It asks more of you: hosting in your name and regular updates to WordPress, its theme and its plugins. In return you can edit freely, add almost anything with a plugin and change developers without rebuilding. If the updates aren't for you, Site Care handles them. Still deciding? Compare Wix, Squarespace, WordPress and custom."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can you move my online store?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Elimenti doesn't build online stores. If you sell online, the new WordPress site links to the store platform you use."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://elimenti.com/move-to-wordpress/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://elimenti.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "WordPress websites",
+              "item": "https://elimenti.com/wordpress-websites/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Moving to WordPress",
+              "item": "https://elimenti.com/move-to-wordpress/"
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header>
+        <nav class="nav" aria-label="Main">
+            <a href="/" class="nav__wordmark">Elimenti</a>
+            <a href="/contact/" class="nav__cta nav__cta--bar">Get a proposal</a>
+            <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+                <span class="visually-hidden">Menu</span>
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+            </button>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__links">
+                <li><a href="/work/" class="nav__link">Work</a></li>
+                <li><a href="/industries/" class="nav__link">Industries</a></li>
+                <li><a href="/pricing/" class="nav__link">Process</a></li>
+                <li><a href="/about/" class="nav__link">About</a></li>
+                <li><a href="/faq/" class="nav__link">FAQ</a></li>
+                </ul>
+                <a href="/contact/" class="nav__cta">Get a proposal</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <h1>Moving your website to WordPress from Wix, Squarespace or Joomla</h1>
+            <p class="lede">Elimenti moves business websites to WordPress from Wix, Squarespace and Joomla, so you can edit your own site and take it to any developer later. We rebuild the design on WordPress, carry over the content worth keeping, redirect every old page address and leave your domain and email working. Then we show you how to edit it. We&#x27;re in Hinsdale, IL, and work with businesses in Chicago and across the US by email or video call. Clients near Hinsdale can also meet in person, by appointment.</p>
+            <div class="actions">
+                <a href="/contact/" class="btn btn--primary">Get a proposal</a>
+                <a href="/wordpress-websites/" class="btn btn--ghost">About WordPress websites</a>
+            </div>
+        </section>
+
+        <div class="prose">
+            <section>
+                <h2>What each platform lets you take with you</h2>
+                <p>No platform hands over a finished WordPress site. What it can export decides how much moves by file and how much by hand, so it&#x27;s the first thing we check. Here&#x27;s what each platform&#x27;s own documentation says:</p>
+                <div class="table-wrap">
+                    <table class="table">
+                        <thead>
+                            <tr><th scope="col">Leaving</th><th scope="col">What comes out as a file</th><th scope="col">What has to be rebuilt</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Squarespace</th><td>Layout pages, one blog with its posts, text and image blocks, and gallery pages, in a file WordPress can import</td><td>Store, portfolio, calendar, album, cover, index and info pages; a second blog; content in page-specific headers, footers and sidebars; dropdowns; audio, product and video blocks; drafts, style settings and custom CSS</td></tr>
+                            <tr><th scope="row">Wix</th><td>No site export. Wix says its sites have to run on its own servers, and that blog posts can&#x27;t be exported to other platforms</td><td>Everything. Pages and posts are recreated on WordPress, with text and images carried over by hand</td></tr>
+                            <tr><th scope="row">Joomla</th><td>With the free FG Joomla to WordPress plugin: sections, categories, posts, images, media and tags</td><td>Menus, which only the plugin&#x27;s premium version moves, and whatever your extensions do, such as forms, member logins or calendars</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="table-note">Read December 19, 2026: Squarespace&#x27;s help article on <a class="text-link" href="https://support.squarespace.com/hc/en-us/articles/206566687-Exporting-your-site">exporting your site</a> (updated December 10, 2026), Wix&#x27;s help articles on <a class="text-link" href="https://support.wix.com/en/article/exporting-your-wix-site-elsewhere">moving a Wix site elsewhere</a> and <a class="text-link" href="https://support.wix.com/en/article/wix-blog-request-exporting-blog-posts-to-other-platforms">exporting blog posts</a>, and the <a class="text-link" href="https://wordpress.org/plugins/fg-joomla-to-wordpress/">FG Joomla to WordPress</a> listing on WordPress.org.</p>
+                <p>One Squarespace detail matters for timing. Its help article warns that on a self-hosted WordPress site, imported images can stay linked to Squarespace and stop working once the Squarespace site is cancelled. So we download every image and upload it to WordPress before anything is cancelled.</p>
+            </section>
+
+            <section>
+                <h2>What we rebuild instead of importing</h2>
+                <ul>
+                    <li><strong>The design.</strong> A Squarespace or Wix template doesn&#x27;t run on WordPress, and style settings don&#x27;t export. We design the new site around your business and keep your logo, colors, photos and the parts of the page structure that work.</li>
+                    <li><strong>Forms.</strong> Every contact, booking and signup form is rebuilt, then tested with a real message to the inbox it should reach.</li>
+                    <li><strong>Selling online.</strong> Elimenti doesn&#x27;t build online stores. If you sell through a store platform, the new site links to it.</li>
+                    <li><strong>Members, events and listings.</strong> Anything that ran on a platform feature or a Joomla extension gets a WordPress equivalent, named and scoped in the proposal before work starts.</li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Editing it yourself afterward</h2>
+                <p>Being able to edit it yourself is usually why owners move. You get your own WordPress login and, at launch, a walkthrough on your own site of how to change text, photos, events and posts. Whether the site uses WordPress&#x27;s built-in block editor or a page builder like Elementor is decided per project, and the proposal says which. More on how we build: <a class="text-link" href="/wordpress-websites/">WordPress websites</a>.</p>
+                <p>WordPress asks two things that Wix and Squarespace handle for you. It needs hosting, on an account in your name that we recommend and set up. And WordPress, its theme and its plugins all release updates. You can run them yourself, or hand them to <a class="text-link" href="/site-care/">Site Care</a> along with any edits you&#x27;d rather not make.</p>
+            </section>
+
+            <section>
+                <h2>Your domain and email stay put</h2>
+                <p>A domain bought through Squarespace or Wix can stay registered where it is. Both let you edit its DNS records, and Wix&#x27;s help center says a domain bought from Wix can connect to <a class="text-link" href="https://support.wix.com/en/article/connecting-a-wix-domain-to-an-external-site">a site hosted on another platform</a>. At launch we change only the records that send visitors to the website.</p>
+                <p>Email is delivered by the domain&#x27;s MX records, and a new website doesn&#x27;t need to touch them. If your mailboxes are tied to the platform you&#x27;re leaving, we flag it early and plan that move with you before anything is cancelled.</p>
+            </section>
+
+            <section>
+                <h2>Keeping the search traffic you&#x27;ve earned</h2>
+                <p>Every old page address goes on one list next to the page that replaces it, and each one that changes gets a permanent redirect. Google&#x27;s guide to <a class="text-link" href="https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes">moving a site</a> says 301s and other permanent redirects don&#x27;t cause a loss in PageRank. It also tells owners to expect rankings to move around for a while during a move, and to keep redirects for at least a year. We keep them.</p>
+                <p>Nobody outside Google controls rankings, so we don&#x27;t promise positions. We promise the steps. The full approach is on our <a class="text-link" href="/website-redesign/">website redesign</a> page.</p>
+            </section>
+
+            <section>
+                <h2>How a move works: cancel the old plan last</h2>
+                <p>Order matters. Cancelling first is how photos and posts get lost.</p>
+                <dl class="glance">
+                    <dt>1. Inventory</dt>
+                    <dd>Every page, post, image, file and form on the current site goes on one list, marked keep, merge or retire. You approve it.</dd>
+                    <dt>2. Export</dt>
+                    <dd>Whatever the platform can export comes out first. Squarespace only exports from a published site set to public, and not from a trial.</dd>
+                    <dt>3. Design and build</dt>
+                    <dd>The WordPress site is designed and built at a private address while the old site stays live.</dd>
+                    <dt>4. Move the content</dt>
+                    <dd>Imported where the platform allows it and copied by hand where it doesn&#x27;t, with every image downloaded and uploaded to WordPress.</dd>
+                    <dt>5. Redirects</dt>
+                    <dd>Each old address paired with its new page, ready to switch on at launch.</dd>
+                    <dt>6. Testing</dt>
+                    <dd>Forms, redirects, the tap-to-call number and every page on a real phone.</dd>
+                    <dt>7. Launch</dt>
+                    <dd>The domain is pointed at WordPress, the redirects go live and the new sitemap goes to Google and Bing.</dd>
+                    <dt>8. Walkthrough</dt>
+                    <dd>How to edit your site, shown on your site.</dd>
+                    <dt>9. Cancel</dt>
+                    <dd>The old plan is cancelled only once the new site is answering for everyone and every image lives on WordPress.</dd>
+                </dl>
+                <p>Most new sites launch four to six weeks after kickoff, and a move runs on the same schedule. A long archive of posts to copy by hand adds time, and the proposal says how much. <a class="text-link" href="/guides/how-long-does-a-website-take/">What adds weeks →</a></p>
+            </section>
+
+            <section>
+                <h2>Our WordPress work, stated plainly</h2>
+                <p>None of our published projects is a platform move yet. Our WordPress client work so far is on sites other people built: ongoing care of <a class="text-link" href="/work/abn-construction-group/">ABN Construction Group</a>&#x27;s WordPress site, which runs two page builders, Elementor and Neuron, and targeted edits to <a class="text-link" href="/work/burdi-clothing/">Burdi Clothing</a>&#x27;s WordPress site, including the event pages for its car shows.</p>
+                <p>A careful move starts with reading the site someone else made, before changing anything. It&#x27;s the same first step as <a class="text-link" href="/guides/taking-over-a-wordpress-site/">taking over a WordPress site</a>.</p>
+            </section>
+
+            <section>
+                <h2>Questions about moving to WordPress</h2>
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <h3>Can my site keep the look it has now?</h3>
+                        <p>Mostly, if you want it to. Your logo, colors, photos and page structure carry over. The template itself doesn&#x27;t: Squarespace&#x27;s style settings don&#x27;t export, and a Wix design only runs on Wix, so the look is rebuilt on WordPress. Most owners use the move to fix what they never liked.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>What happens to my blog posts?</h3>
+                        <p>From Squarespace, one blog and its posts come out in the export file. From Wix, posts are copied across by hand, because Wix says they can&#x27;t be exported to other platforms. From Joomla, the free FG Joomla to WordPress plugin imports posts with their categories and images. A large archive is scoped in the proposal.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Will I lose my Google rankings?</h3>
+                        <p>A planned move protects them as far as anyone can. Google says permanent redirects don&#x27;t lose PageRank and tells owners to expect some temporary movement while it recrawls. We redirect every changed address and keep the pages that bring visits. No designer can promise a ranking, and we don&#x27;t.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>When should I cancel Wix or Squarespace?</h3>
+                        <p>Last. Keep the old plan running until the new site is live, the domain points at it and every image has been moved to WordPress. Squarespace only exports from a published, public site, so a cancelled site may have nothing left to export.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>I bought my domain through Squarespace or Wix. Do I have to transfer it?</h3>
+                        <p>No. It can stay registered where it is. Both platforms let you edit the domain&#x27;s DNS records, and that&#x27;s all pointing it at WordPress takes. You can transfer it later if you want everything in one place.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Is WordPress harder to look after than Wix or Squarespace?</h3>
+                        <p>It asks more of you: hosting in your name and regular updates to WordPress, its theme and its plugins. In return you can edit freely, add almost anything with a plugin and change developers without rebuilding. If the updates aren&#x27;t for you, Site Care handles them. Still deciding? Compare <a class="text-link" href="/guides/wix-squarespace-wordpress-or-custom/">Wix, Squarespace, WordPress and custom</a>.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h3>Can you move my online store?</h3>
+                        <p>No. Elimenti doesn&#x27;t build online stores. If you sell online, the new WordPress site links to the store platform you use.</p>
+                    </div>
+                </div>
+                <p><a class="text-link" href="/faq/">More answers in the FAQ →</a></p>
+            </section>
+
+            <section>
+                <h2>How pricing works</h2>
+                <p>A move is scoped and priced the way a new site is. After a first conversation, by email or on a call, you get a written proposal with the exact price and timeline, and nothing starts until you&#x27;ve agreed to it. Design, copywriting, redirects and a basic SEO setup are included. A large archive of old pages, posts or files is scoped in the same proposal.</p>
+                <p><a class="text-link" href="/pricing/">How a project works</a> · <a class="text-link" href="/website-redesign/">Website redesign</a> · <a class="text-link" href="/wordpress-websites/">WordPress websites</a></p>
+            </section>
+        </div>
+    </main>
+
+    <aside class="cta-band" aria-labelledby="cta-band-title">
+        <div class="cta-band__inner">
+            <h2 id="cta-band-title" class="cta-band__title">Tell us about your current site.</h2>
+            <div class="cta-band__body">
+                <p>A few lines is enough. Hashim replies within one business day, and the proposal is free.</p>
+                <div class="actions">
+                    <a href="/contact/" class="btn btn--primary">Get a proposal</a>
+                    <span class="actions__alt">Call or text <a href="tel:+16305098822">(630) 509-8822</a></span>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+            <li><a href="/">Home</a></li>
+            <li><a href="/wordpress-websites/">WordPress websites</a></li>
+            <li><span aria-current="page">Moving to WordPress</span></li>
+        </ol>
+    </nav>
+
+    <footer class="footer">
+        <div class="footer__inner">
+            <p class="footer__nap">Elimenti · WordPress and custom-coded websites · Hinsdale, IL · <a href="tel:+16305098822">(630) 509-8822</a> · <a href="mailto:hello@elimenti.com">hello@elimenti.com</a></p>
+            <p class="footer__serving">Serving Chicago&#x27;s western suburbs, and businesses anywhere in the US.</p>
+            <nav class="footer__nav" aria-label="Footer">
+                <div class="footer__group">
+                    <p class="footer__label">Services</p>
+                    <ul class="footer__links">
+                        <li><a href="/wordpress-websites/">WordPress websites</a></li>
+                        <li><a href="/custom-websites/">Custom websites</a></li>
+                        <li><a href="/website-redesign/">Redesigns</a></li>
+                        <li><a href="/site-care/">Site Care</a></li>
+                        <li><a href="/pricing/">Process</a></li>
+                        <li><a href="/work/">Work</a></li>
+                    </ul>
+                </div>
+                <div class="footer__group">
+                    <p class="footer__label">Industries</p>
+                    <ul class="footer__links">
+                        <li><a href="/med-spa-websites/">Med spas</a></li>
+                        <li><a href="/interior-designer-websites/">Interior designers</a></li>
+                        <li><a href="/custom-home-builder-websites/">Home builders</a></li>
+                        <li><a href="/construction-company-websites/">Contractors</a></li>
+                        <li><a href="/landscape-design-websites/">Landscape firms</a></li>
+                        <li><a href="/boutique-websites/">Boutiques</a></li>
+                        <li><a href="/car-club-websites/">Car clubs</a></li>
+                        <li><a href="/classic-car-club-websites/">Classic and marque clubs</a></li>
+                        <li><a href="/automotive-websites/">Automotive</a></li>
+                        <li><a href="/menswear-store-websites/">Menswear stores</a></li>
+                        <li><a href="/industries/">All industries</a></li>
+                    </ul>
+                </div>
+                <div class="footer__group">
+                    <p class="footer__label">Areas</p>
+                    <ul class="footer__links">
+                        <li><a href="/chicago-suburbs-web-design/">Chicago suburbs</a></li>
+                        <li><a href="/hinsdale-web-design/">Hinsdale</a></li>
+                        <li><a href="/oak-brook-web-design/">Oak Brook</a></li>
+                        <li><a href="/naperville-web-design/">Naperville</a></li>
+                        <li><a href="/downers-grove-web-design/">Downers Grove</a></li>
+                        <li><a href="/lombard-web-design/">Lombard</a></li>
+                        <li><a href="/la-grange-web-design/">La Grange</a></li>
+                        <li><a href="/western-springs-web-design/">Western Springs</a></li>
+                        <li><a href="/areas/">All areas</a></li>
+                    </ul>
+                </div>
+                <div class="footer__group">
+                    <p class="footer__label">Studio</p>
+                    <ul class="footer__links">
+                        <li><a href="/about/">About</a></li>
+                        <li><a href="/faq/">FAQ</a></li>
+                        <li><a href="/guides/">Guides</a></li>
+                        <li><a href="/research/western-suburbs-website-report-2026/">Website report 2026</a></li>
+                        <li><a href="/contact/">Contact</a></li>
+                    </ul>
+                </div>
+            </nav>
+            <ul class="footer__legal">
+                <li><a href="/privacy/">Privacy Policy</a></li>
+                <li><a href="/terms/">Terms of Service</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>

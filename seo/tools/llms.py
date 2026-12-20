@@ -26,8 +26,10 @@ RESEARCH = build.RESEARCH_PATH
 
 # Section order, and which pages go in each. A page lands in the first section that claims it.
 FOOTER = {label: [href for href, _ in links] for label, links in build.FOOTER_GROUPS}
+# Service pages that aren't in the footer's Services group (December 19, 2026: the move-to-WordPress page).
+SERVICE_EXTRA = ('/move-to-wordpress/',)
 SECTIONS = [
-    ('Services', lambda p: p == '/' or (p in FOOTER['Services'] and not p.startswith('/work/'))),
+    ('Services', lambda p: p == '/' or p in SERVICE_EXTRA or (p in FOOTER['Services'] and not p.startswith('/work/'))),
     # Industry pages that sit under a hub (e.g. /automotive-websites/) aren't in the footer, so match by slug too.
     ('Industries', lambda p: p in FOOTER['Industries'] or p.endswith('-websites/')),
     # Town pages outside the footer (December 11, 2026) sit under /areas/, so match the hub and the slug too.

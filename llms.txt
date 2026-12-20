@@ -16,8 +16,9 @@ Key facts:
 
 - [High-End Web Design in the Chicago Suburbs](https://elimenti.com/): Websites designed, written and built for independent businesses in Hinsdale and Chicago's western suburbs, on WordPress you can edit or custom-coded.
 - [Custom Website Design for Independent Businesses](https://elimenti.com/custom-websites/): Custom-designed websites for independent businesses across the US, built on WordPress or custom-coded. Copywriting and a basic SEO setup are included.
-- [WordPress Website Design for Chicago Businesses](https://elimenti.com/wordpress-websites/): Custom-designed WordPress websites for independent businesses in Chicago and the suburbs: your own login, a launch walkthrough, updates through Site Care.
+- [Chicago WordPress Web Designer & Developer](https://elimenti.com/wordpress-websites/): WordPress web design and development in Chicago and US-wide: new sites you can edit, takeovers of sites others built, and moves off Wix or Squarespace.
 - [Website Redesign for Independent Businesses](https://elimenti.com/website-redesign/): Website redesign for independent businesses, Chicago suburbs and US-wide: new design, rewritten copy, redirects, and a domain and email that keep working.
+- [Wix, Squarespace & Joomla to WordPress Migration](https://elimenti.com/move-to-wordpress/): Moving to WordPress from Wix, Squarespace or Joomla: what each platform exports, what gets rebuilt, redirects, and a domain and email that keep working.
 - [WordPress & Website Maintenance Services](https://elimenti.com/site-care/): WordPress maintenance and website care for businesses across the US: a monthly plan or hourly edits, updates and backups, five-business-day turnaround.
 - [How a Web Design Project Works](https://elimenti.com/pricing/): How an Elimenti website project works: what's included, what moves the price, the steps from first message to launch, timing, payment and ownership.
 
@@ -103,6 +104,7 @@ Key facts:
 - [Best Contractor & Construction Websites: 25 Examples](https://elimenti.com/guides/construction-company-website-examples/): 25 real contractor websites from across the US, with screenshots: builders, roofers, electricians and remodelers. What to copy and what each one misses.
 - [Best Landscaping & Lawn Care Websites: 25 Examples](https://elimenti.com/guides/landscaping-website-examples/): 25 real landscaping websites from across the US, with screenshots: design-build, commercial, lawn care and design studios. What to copy from each one.
 - [Best Catering Websites: 20 Real Examples](https://elimenti.com/guides/catering-website-examples/): 20 real catering websites from across the US, with screenshots: weddings, corporate, drop-off and barbecue. What to copy from each, and what it misses.
+- [Best Food Truck Websites: 20 Real Examples](https://elimenti.com/guides/food-truck-website-examples/): 20 real food truck websites from across the US, with screenshots: schedules, booking pages and menus. What to copy from each, and what it misses.
 
 ## Research
 
