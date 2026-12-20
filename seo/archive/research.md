@@ -127,9 +127,9 @@ Who shows up for the strongest queries ("web design Hinsdale", "web designer Oak
 | **Solid Digital** | high end / Chicago | ~1,000 words, B2B focus, FAQ | `FAQPage`, `BreadcrumbList` | Chicago only | Testimonials |
 
 **Gaps Elimenti can actually win:**
-1. **Nobody local owns "high-end" in the western suburbs.** The suburb results are generalist WordPress shops (CyberOptik, RivalMind), IT firms (Dantech, Plego) and scaled town-page networks. The "luxury/high-end" results are downtown or national agencies at $20k–$100k+. A studio that is local, design-led and **publishes a $3,000 starting price** sits in an empty space.
+1. **Nobody local owns "high-end" in the western suburbs.** The suburb results are generalist WordPress shops (CyberOptik, RivalMind), IT firms (Dantech, Plego) and scaled town-page networks. The "luxury/high-end" results are downtown or national agencies at $20k–$100k+. A studio that is local, design-led and **publishes a [old price] starting price** sits in an empty space.
 2. **Town pages in this market are thin templates** (RivalMind's 11, Creative Marketing AI's 26 incl. Hinsdale NY). One honest, specific page per town that has real work or real local knowledge beats them on usefulness, and Google's doorway policy works against them, not us.
-3. **Price transparency.** Of the agencies above, only Blacksmith publishes ranges, and those start at $20k. "Projects start at $3,000" is a quotable fact for both buyers and AI assistants.
+3. **Price transparency.** Of the agencies above, only Blacksmith publishes ranges, and those start at $20k. "Projects start at [old price]" is a quotable fact for both buyers and AI assistants.
 4. **Industry pages with real substance.** Competitor industry pages are generic. Ours already explain what a med spa or builder site needs; adding "where templates fall short" makes them the most specific pages on the SERP.
 5. **Reviews are the gap we can't close on-site.** Every competitor shows reviews. Elimenti has one testimonial and no GBP reviews yet. That is the single biggest off-site lever (see `off-site-kit.md`).
 

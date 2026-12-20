@@ -72,7 +72,7 @@ python3 seo/tools/research/towns_pages.py --check     # town findings match seo/
 
 - `.github/workflows/indexnow.yml` tells Bing (and through it ChatGPT search) about every changed page on each push to `main`. `python3 seo/tools/indexnow.py` with no arguments resubmits every sitemap URL.
 - Brave isn't part of IndexNow, and Claude's web search runs on Brave's index (on November 25, 2026 Brave held one stale elimenti.com page). Submit new or changed URLs one at a time at https://search.brave.com/submit-url.
-- AI answers can repeat old copy for weeks: on November 25, ChatGPT still quoted a "$4,000" starting price removed on November 8. Recrawls fix it; don't add copy that argues with an old cached claim.
+- AI answers can repeat old copy for weeks: on November 25, ChatGPT still quoted an old starting price removed on November 8. Recrawls fix it; don't add copy that argues with an old cached claim.
 
 `/llms.txt` lists every indexable page with its registry title and description. Google Search ignores it; it's for other tools. www/http and retired-URL redirects live in Cloudflare, not this repo: see `seo/cloudflare-redirects.md`.
 

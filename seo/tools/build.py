@@ -75,6 +75,10 @@ WORDPRESS = '2026-12-19'
 # Salon and skincare pass: service pages for salons and for estheticians and skincare studios, and a salon and
 # skincare studio examples guide with screenshots. The reasoning is in the pull request; the bets are in seo/STATUS.md.
 SALONS = '2026-12-20'
+# Hinsdale and Oak Brook pass: a financial advisor page (Oak Brook's professional firms), a dated "at a glance"
+# block on /about/, "Elimenti Web Studio" as the site name, and links from the town pages. The reasoning is in
+# the pull request; the bets are in seo/STATUS.md.
+LOCAL = '2026-12-20'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -144,7 +148,7 @@ BUSINESS = {
     # Google corrects the search "elimenti" to another spelling (checked 2026-11-18 and 2026-11-25).
     # Step One Sites is the studio's name before April 27, 2026; steponesites.com redirects here
     # since 2026-11-25 (hah31/steponesites PR #7).
-    'alternateName': ['Elimenti Web Design', 'Step One Sites'],
+    'alternateName': ['Elimenti Web Studio', 'Elimenti Web Design', 'Step One Sites'],
     'url': f'{SITE}/',
     'logo': f'{SITE}/assets/img/logo.png',
     'image': f'{SITE}/assets/img/og/home.png',
@@ -177,9 +181,11 @@ WEBSITE = {
     '@type': 'WebSite',
     '@id': f'{SITE}/#website',
     'url': f'{SITE}/',
-    'name': 'Elimenti',
+    # Hashim's choice (December 20, 2026): search results should show "Elimenti Web Studio" as the site name,
+    # while the logo and copy keep "Elimenti". It also tells Google this isn't "Elementi" (see BUSINESS).
+    'name': 'Elimenti Web Studio',
     # Backup site names for Google's site-name system (Search Central, "Provide a site name to Google Search").
-    'alternateName': ['Elimenti Web Design', 'elimenti.com'],
+    'alternateName': ['Elimenti', 'Elimenti Web Design', 'elimenti.com'],
     'publisher': {'@id': f'{SITE}/#business'},
     'inLanguage': 'en-US',
 }
@@ -335,12 +341,12 @@ INDUSTRY_PAGES = ['/car-club-websites/', '/classic-car-club-websites/', '/car-sh
                   '/classic-car-restoration-websites/', '/classic-car-dealer-websites/', '/exotic-car-rental-websites/', '/race-team-websites/', '/car-detailing-websites/',
                   '/construction-company-websites/', '/custom-home-builder-websites/', '/interior-designer-websites/', '/landscape-design-websites/',
                   '/boutique-websites/', '/menswear-store-websites/', '/pizzeria-websites/', '/private-chef-websites/', '/catering-websites/',
-                  '/wedding-venue-websites/', '/racquet-club-websites/', '/equestrian-websites/', '/med-spa-websites/', '/salon-websites/', '/esthetician-websites/', '/calligrapher-websites/',
+                  '/wedding-venue-websites/', '/racquet-club-websites/', '/equestrian-websites/', '/med-spa-websites/', '/salon-websites/', '/esthetician-websites/', '/financial-advisor-websites/', '/calligrapher-websites/',
                   '/coffee-shop-websites/', '/food-truck-websites/', '/fitness-websites/', '/daycare-websites/', '/art-gallery-websites/']
 
 PAGES = [
-    dict(path='/', file='index.html', lastmod=CONTRACTORS,
-         title='High-End Web Design in the Chicago Suburbs | Elimenti',
+    dict(path='/', file='index.html', lastmod=LOCAL,
+         title='Elimenti Web Studio | High-End Web Design, Chicago Suburbs',
          description='Websites designed, written and built for independent businesses in Hinsdale and Chicago\'s western suburbs, on WordPress you can edit or custom-coded.',
          crumbs=None, cta=False,
          schema=[]),
@@ -406,14 +412,14 @@ PAGES = [
     # Dec 5, 2026: "Local Web Designer" for "web designer hinsdale" searches, where Google's AI Overview names
     # Elimenti but no Elimenti page was in the top 9.
     # Dec 14, 2026: the Chamber's event calendar, a photo of a Burdi show on Hinsdale Avenue, an events FAQ.
-    dict(path='/hinsdale-web-design/', file='hinsdale-web-design/index.html', lastmod=CONTRACTORS,
+    dict(path='/hinsdale-web-design/', file='hinsdale-web-design/index.html', lastmod=LOCAL,
          title='Web Design in Hinsdale, IL | Local Web Designer | Elimenti',
          description='Websites for Hinsdale boutiques, clinics, builders and firms, on WordPress or custom-coded, from a web designer based in Hinsdale with real work in town.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Hinsdale', '/hinsdale-web-design/')],
          schema=[service('/hinsdale-web-design/', 'Web design in Hinsdale, IL',
                          'Websites for Hinsdale boutiques, clinics, builders and professional firms, built on WordPress or custom-coded.', area=[TOWN['Hinsdale']])]),
     # Dec 5, 2026: Oakbrook Terrace added (the study counts it with Oak Brook: 62 sites between them).
-    dict(path='/oak-brook-web-design/', file='oak-brook-web-design/index.html', lastmod=CONTRACTORS,
+    dict(path='/oak-brook-web-design/', file='oak-brook-web-design/index.html', lastmod=LOCAL,
          title='Web Design in Oak Brook & Oakbrook Terrace, IL | Elimenti',
          description='Websites for firms, clinics and shops in Oak Brook and Oakbrook Terrace, on WordPress or custom-coded, from a studio next door in Hinsdale.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Oak Brook', '/oak-brook-web-design/')],
@@ -549,6 +555,13 @@ PAGES = [
          schema=[service('/esthetician-websites/', 'Esthetician and skincare studio website design',
                          'Websites for estheticians, skincare studios, facial bars and day spas, built on WordPress or custom-coded: a treatment menu with length and price, a bio per esthetician, policies and intake explained before booking, gift cards and memberships, and booking through the system the studio already uses.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Estheticians, skincare studios and day spas')]),
+    dict(path='/financial-advisor-websites/', file='financial-advisor-websites/index.html', lastmod=LOCAL,
+         title='Financial Advisor Website Design for RIAs | Elimenti',
+         description='Websites for financial advisors, RIAs and wealth managers in Oak Brook and US-wide: advisor bios, Form CRS in reach and drafts ready for compliance review.',
+         crumbs=[('Industries', IND), ('Financial advisor websites', '/financial-advisor-websites/')],
+         schema=[service('/financial-advisor-websites/', 'Financial advisor website design',
+                         'Websites for independent financial advisors, RIAs and wealth management firms, built on WordPress or custom-coded: who the firm serves and how it is paid, a bio per advisor, Form CRS and BrokerCheck links where the rules expect them, testimonial and performance disclosures designed into the layout, and every draft ready for compliance review.',
+                         area=[{'@type': 'Country', 'name': 'United States'}], audience='Financial advisors, RIAs and wealth management firms')]),
     dict(path='/interior-designer-websites/', file='interior-designer-websites/index.html', lastmod=TRADES,
          title='Website Design for Interior Designers | Elimenti',
          description='Website design for interior designers in Hinsdale, Western Springs and US-wide: project pages, a clear process and an inquiry form that qualifies.',
@@ -630,7 +643,7 @@ PAGES = [
 
     # Niche expansion, added 2026-12-03. Google's results for these searches were mostly templates and
     # galleries (checked that day in a signed-in browser); construction was the exception. See seo/archive/summary-2026-12-03.md.
-    dict(path='/industries/', file='industries/index.html', lastmod=SALONS, nav='industries',
+    dict(path='/industries/', file='industries/index.html', lastmod=LOCAL, nav='industries',
          title='Website Design by Industry | Elimenti',
          description='What a website has to do in each trade we design for, from car clubs and classic car dealers to contractors, pizzerias, med spas and racquet clubs.',
          crumbs=[('Industries', '/industries/')],
@@ -1112,7 +1125,7 @@ PAGES = [
     # Studio
     # Title deliberately avoids "Hinsdale web design": Google was ranking this page for that search
     # instead of /hinsdale-web-design/ (checked 2026-11-18).
-    dict(path='/about/', file='about/index.html', lastmod=CONTRACTORS, nav='about',
+    dict(path='/about/', file='about/index.html', lastmod=LOCAL, nav='about',
          title='About Elimenti | Who Runs the Studio',
          description='Elimenti is run by Hashim H., an Illinois engineering student from the Hinsdale area. How the studio works, and why it builds on WordPress or custom code.',
          crumbs=[('About', '/about/')],
@@ -1174,7 +1187,7 @@ CTA_NOUN = {
     '/custom-home-builder-websites/': 'your firm', '/interior-designer-websites/': 'your studio',
     '/landscape-design-websites/': 'your company', '/boutique-websites/': 'your boutique', '/menswear-store-websites/': 'your store',
     '/pizzeria-websites/': 'your pizzeria', '/catering-websites/': 'your catering business', '/wedding-venue-websites/': 'your venue',
-    '/equestrian-websites/': 'your barn', '/med-spa-websites/': 'your med spa', '/salon-websites/': 'your salon', '/esthetician-websites/': 'your studio', '/guides/salon-website-examples/': 'your salon', '/calligrapher-websites/': 'your work',
+    '/equestrian-websites/': 'your barn', '/med-spa-websites/': 'your med spa', '/salon-websites/': 'your salon', '/esthetician-websites/': 'your studio', '/financial-advisor-websites/': 'your firm', '/guides/salon-website-examples/': 'your salon', '/calligrapher-websites/': 'your work',
     '/coffee-shop-websites/': 'your coffee shop', '/food-truck-websites/': 'your truck', '/fitness-websites/': 'your studio',
     '/daycare-websites/': 'your school', '/art-gallery-websites/': 'your gallery', '/website-redesign/': 'your current site',
     '/move-to-wordpress/': 'your current site',
@@ -1374,7 +1387,8 @@ def head_html(p, main_html):
     url = f"{SITE}{p['path']}"
     title, desc = p['title'], p['description']
     og_img = f"{SITE}/assets/img/og/{p.get('og_image') or slug_for(p['path'])}.png"
-    og_alt = f"{title.split(' | ')[0]}. Elimenti, WordPress and custom-coded websites."
+    parts = title.split(' | ')
+    og_alt = f"{parts[1] if parts[0] == 'Elimenti Web Studio' else parts[0]}. Elimenti, WordPress and custom-coded websites."
     lines = [
         '<!DOCTYPE html>',
         '<html lang="en">',
@@ -1395,7 +1409,7 @@ def head_html(p, main_html):
     lines += [
         '',
         f'    <meta property="og:type" content="{p.get("og_type", "website")}">',
-        '    <meta property="og:site_name" content="Elimenti">',
+        '    <meta property="og:site_name" content="Elimenti Web Studio">',
         '    <meta property="og:locale" content="en_US">',
     ]
     if p.get('canonical', True):

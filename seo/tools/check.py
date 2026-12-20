@@ -26,11 +26,22 @@ from bs4 import BeautifulSoup
 BASE = sys.argv[1].rstrip('/')
 SITE = 'https://elimenti.com'
 BANNED = [r'\bTODO\b', r'\bTBD\b', r'(?i)lorem', r'(?i)placeholder', r'\[', r'\bXX\b', r'\bAI\b', r'(?i)hand-coded']
-# Non-concept pages only: the med spa concept legitimately shows a $175 treatment.
+# Non-concept pages only: the concepts show made-up prices for made-up businesses.
 # Elimenti prices live in the written proposal; "high-end" describes the work, never the client;
 # Elimenti is based in Hinsdale, and Oak Brook is a town it serves.
-BANNED_SITE = [r'\$4,000', r'\$175', r'\$85\b', r'(?i)pro bono', r'(?i)high-end (independent )?business',
+# Old Elimenti prices are checked by hash (price_hits below), so this public repo never spells them out.
+OLD_PRICE_HASHES = {'13327d80e56495a4', '8b732c4418905888', 'bcfde33bfd25d331'}
+BANNED_SITE = [r'(?i)pro bono', r'(?i)high-end (independent )?business',
                r'(?i)owners of high-end', r'Hinsdale and Oak Brook, IL', r'(?i)(based in|works? out of) Hinsdale and Oak Brook']
+
+
+def price_hits(text):
+    """Dollar amounts in text that match an old Elimenti price."""
+    import hashlib
+    for m in re.finditer(r'\$\s?(\d[\d,]*)(?![\d,]*\.\d)', text):
+        amount = m.group(1).replace(',', '').rstrip(',')
+        if hashlib.sha256(('elimenti-price:' + amount).encode()).hexdigest()[:16] in OLD_PRICE_HASHES:
+            yield m
 
 failures, notes = [], []
 pages, status, seen = {}, {}, set()
@@ -120,6 +131,8 @@ else:
     for pat in BANNED_SITE:
         for m in re.finditer(pat, llms):
             failures.append(f'/llms.txt: banned term {pat!r}: ...{llms[max(0, m.start() - 40):m.end() + 40]}...')
+    for m in price_hits(llms):
+        failures.append(f'/llms.txt: old Elimenti price: ...{llms[max(0, m.start() - 40):m.end() + 40]}...')
 
 code, _, _ = fetch('/no-such-page-check/')
 if code != 404:
@@ -200,6 +213,8 @@ for path, html in pages.items():
     for pat in BANNED_SITE:
         for m in re.finditer(pat, hay):
             failures.append(f'{path}: banned term {pat!r}: ...{hay[max(0, m.start() - 40):m.end() + 40]}...')
+    for m in price_hits(hay):
+        failures.append(f'{path}: old Elimenti price: ...{hay[max(0, m.start() - 40):m.end() + 40]}...')
     for pat in BANNED:
         for m in re.finditer(pat, visible):
             failures.append(f'{path}: banned term {pat!r}: ...{visible[max(0, m.start() - 40):m.end() + 40]}...')
