@@ -72,6 +72,9 @@ LANDSCAPERS = '2026-12-16'
 # a page on moving to WordPress from Wix, Squarespace or Joomla, and a food truck examples guide with screenshots.
 # The reasoning is in the pull request; the bets are in seo/STATUS.md.
 WORDPRESS = '2026-12-19'
+# Salon and skincare pass: service pages for salons and for estheticians and skincare studios, and a salon and
+# skincare studio examples guide with screenshots. The reasoning is in the pull request; the bets are in seo/STATUS.md.
+SALONS = '2026-12-20'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -332,7 +335,7 @@ INDUSTRY_PAGES = ['/car-club-websites/', '/classic-car-club-websites/', '/car-sh
                   '/classic-car-restoration-websites/', '/classic-car-dealer-websites/', '/exotic-car-rental-websites/', '/race-team-websites/', '/car-detailing-websites/',
                   '/construction-company-websites/', '/custom-home-builder-websites/', '/interior-designer-websites/', '/landscape-design-websites/',
                   '/boutique-websites/', '/menswear-store-websites/', '/pizzeria-websites/', '/private-chef-websites/', '/catering-websites/',
-                  '/wedding-venue-websites/', '/racquet-club-websites/', '/equestrian-websites/', '/med-spa-websites/', '/calligrapher-websites/',
+                  '/wedding-venue-websites/', '/racquet-club-websites/', '/equestrian-websites/', '/med-spa-websites/', '/salon-websites/', '/esthetician-websites/', '/calligrapher-websites/',
                   '/coffee-shop-websites/', '/food-truck-websites/', '/fitness-websites/', '/daycare-websites/', '/art-gallery-websites/']
 
 PAGES = [
@@ -526,12 +529,26 @@ PAGES = [
                          'Websites for wineries, tasting rooms, inns, restaurants, shops and home trades in Napa, Yountville, St. Helena and Calistoga, built on WordPress or custom-coded.',
                          area=US_TOWN['Napa Valley'])]),
     # Industries
-    dict(path='/med-spa-websites/', file='med-spa-websites/index.html', lastmod=VOLUME,
+    dict(path='/med-spa-websites/', file='med-spa-websites/index.html', lastmod=SALONS,
          title='Med Spa & Medical Spa Website Design, Hinsdale | Elimenti',
          description='Med spa and medical spa websites for Hinsdale, Oak Brook and clinics US-wide: a page per treatment, booking on every page and consent-based galleries.',
          crumbs=[('Industries', IND), ('Med spa websites', '/med-spa-websites/')],
          schema=[service('/med-spa-websites/', 'Med spa website design',
                          'Websites for med spas, built on WordPress or custom-coded: a page per treatment, booking links on every page, provider credentials and consent-based galleries.', audience='Med spas')]),
+    dict(path='/salon-websites/', file='salon-websites/index.html', lastmod=SALONS,
+         title='Salon Website Design: Hair, Nail & Barber | Elimenti',
+         description='Salon websites for hair salons, barbershops and nail and lash studios, in Hinsdale and US-wide: a priced menu, a page per stylist, booking in one tap.',
+         crumbs=[('Industries', IND), ('Salon websites', '/salon-websites/')],
+         schema=[service('/salon-websites/', 'Salon website design',
+                         'Websites for hair salons, barbershops and nail and lash studios, built on WordPress or custom-coded: a service menu with prices, a page per stylist, photos of the salon\'s own work, policies before booking, and one Book button tied to the booking system the salon already uses.',
+                         area=[{'@type': 'Country', 'name': 'United States'}], audience='Hair salons, barbershops and nail and lash studios')]),
+    dict(path='/esthetician-websites/', file='esthetician-websites/index.html', lastmod=SALONS,
+         title='Esthetician & Skincare Studio Website Design | Elimenti',
+         description='Websites for estheticians, skincare studios and day spas in Hinsdale and US-wide: treatments with length and price, booking on every page, gift cards.',
+         crumbs=[('Industries', IND), ('Esthetician websites', '/esthetician-websites/')],
+         schema=[service('/esthetician-websites/', 'Esthetician and skincare studio website design',
+                         'Websites for estheticians, skincare studios, facial bars and day spas, built on WordPress or custom-coded: a treatment menu with length and price, a bio per esthetician, policies and intake explained before booking, gift cards and memberships, and booking through the system the studio already uses.',
+                         area=[{'@type': 'Country', 'name': 'United States'}], audience='Estheticians, skincare studios and day spas')]),
     dict(path='/interior-designer-websites/', file='interior-designer-websites/index.html', lastmod=TRADES,
          title='Website Design for Interior Designers | Elimenti',
          description='Website design for interior designers in Hinsdale, Western Springs and US-wide: project pages, a clear process and an inquiry form that qualifies.',
@@ -613,7 +630,7 @@ PAGES = [
 
     # Niche expansion, added 2026-12-03. Google's results for these searches were mostly templates and
     # galleries (checked that day in a signed-in browser); construction was the exception. See seo/archive/summary-2026-12-03.md.
-    dict(path='/industries/', file='industries/index.html', lastmod=WORDPRESS, nav='industries',
+    dict(path='/industries/', file='industries/index.html', lastmod=SALONS, nav='industries',
          title='Website Design by Industry | Elimenti',
          description='What a website has to do in each trade we design for, from car clubs and classic car dealers to contractors, pizzerias, med spas and racquet clubs.',
          crumbs=[('Industries', '/industries/')],
@@ -746,7 +763,7 @@ PAGES = [
                          audience='Art galleries')]),
 
     # Guides
-    dict(path='/guides/', file='guides/index.html', lastmod=WORDPRESS,
+    dict(path='/guides/', file='guides/index.html', lastmod=SALONS,
          title='Website Guides for Business Owners | Elimenti',
          description='Plain-English website guides for independent business owners, grouped by question: cost, timing, platforms, hiring, redesigns and local search.',
          crumbs=[('Guides', '/guides/')],
@@ -759,7 +776,7 @@ PAGES = [
                       '/guides/taking-over-a-wordpress-site/', '/guides/website-redesign-vs-refresh/', '/guides/what-makes-a-website-look-high-end/',
                       '/guides/local-seo-for-boutiques/', '/guides/car-club-website-examples/',
                       '/guides/car-club-website-builders/', '/guides/car-show-website-examples/', '/guides/construction-company-website-examples/',
-                      '/guides/landscaping-website-examples/', '/guides/catering-website-examples/', '/guides/food-truck-website-examples/',
+                      '/guides/landscaping-website-examples/', '/guides/catering-website-examples/', '/guides/food-truck-website-examples/', '/guides/salon-website-examples/',
                       '/research/western-suburbs-website-report-2026/')]}]),
     dict(path='/guides/website-cost-western-suburbs/', file='guides/website-cost-western-suburbs/index.html', lastmod=LANDSCAPERS, og_type='article',
          title='Web Design Cost in Chicago: 2026 Website Prices | Elimenti',
@@ -1014,6 +1031,32 @@ PAGES = [
                      ('Toasty Cheese', 'https://toastycheese.com/'),
                  ])]),
 
+    dict(path='/guides/salon-website-examples/', file='guides/salon-website-examples/index.html', lastmod=SALONS, og_type='article',
+         title='Best Hair Salon & Spa Websites: 16 Examples | Elimenti',
+         description='16 real hair salon, barbershop, nail and skincare studio websites from across the US, with screenshots: what to copy from each, and what it misses.',
+         crumbs=[('Guides', '/guides/'), ('Salon website examples', '/guides/salon-website-examples/')],
+         schema=[article('/guides/salon-website-examples/', 'The best hair salon and spa websites: 16 real examples',
+                         'Sixteen real hair salon, barbershop, nail studio, skincare studio and day spa websites from across the United States, with screenshots: prices, stylist pages, booking on a phone and gift cards. What each does well, and what it misses.',
+                         SALONS),
+                 examples_list('/guides/salon-website-examples/', 'Salon and spa websites reviewed in this guide', [
+                     ('Deseo Salon & BlowDry', 'https://www.deseosalondenver.com/'),
+                     ('Studio 27 Salon', 'https://www.studio27hairsalon.com/'),
+                     ('Shine', 'https://www.shineintheheights.com/'),
+                     ('The Clip Joint Salon + Spa', 'https://www.theclipjointsalon.com/'),
+                     ('The Lane', 'https://www.thelanesalon.com/'),
+                     ('Wise Men Barbers', 'https://wisemenbarbersnyc.com/'),
+                     ('Ginger & Maude', 'https://www.gingerandmaude.com/'),
+                     ('Salon Mystique', 'https://www.salon-mystique.com/'),
+                     ('AKIKO Nails', 'https://www.akikonailsnyc.com/'),
+                     ('Rose + Honey Skincare', 'https://roseandhoney.com/'),
+                     ('Urban Nirvana Spa & Salon', 'https://urbannirvana.com/'),
+                     ('Face Space', 'https://www.thefacespaceco.com/'),
+                     ('SKINBYGABBY', 'https://www.skinbygabby.com/'),
+                     ('Jodi Mello Esthetician', 'https://www.jodimello.com/'),
+                     ('Curl Kitchen Salon', 'https://www.curlkitchensalon.com/'),
+                     ('Levant Barber Shop', 'https://levantbarbershop.com/'),
+                 ])]),
+
     # Research
     # Ends with its own offer to chamber members ("Own one of these businesses?"), so no closing band.
     dict(path='/research/western-suburbs-website-report-2026/', file='research/western-suburbs-website-report-2026/index.html', lastmod=LOCATIONS, og_type='article', cta=False,
@@ -1131,7 +1174,7 @@ CTA_NOUN = {
     '/custom-home-builder-websites/': 'your firm', '/interior-designer-websites/': 'your studio',
     '/landscape-design-websites/': 'your company', '/boutique-websites/': 'your boutique', '/menswear-store-websites/': 'your store',
     '/pizzeria-websites/': 'your pizzeria', '/catering-websites/': 'your catering business', '/wedding-venue-websites/': 'your venue',
-    '/equestrian-websites/': 'your barn', '/med-spa-websites/': 'your med spa', '/calligrapher-websites/': 'your work',
+    '/equestrian-websites/': 'your barn', '/med-spa-websites/': 'your med spa', '/salon-websites/': 'your salon', '/esthetician-websites/': 'your studio', '/guides/salon-website-examples/': 'your salon', '/calligrapher-websites/': 'your work',
     '/coffee-shop-websites/': 'your coffee shop', '/food-truck-websites/': 'your truck', '/fitness-websites/': 'your studio',
     '/daycare-websites/': 'your school', '/art-gallery-websites/': 'your gallery', '/website-redesign/': 'your current site',
     '/move-to-wordpress/': 'your current site',
@@ -1155,7 +1198,7 @@ CTA_OVERRIDES = {
 FOOTER_GROUPS = [
     ('Services', [('/wordpress-websites/', 'WordPress websites'), ('/custom-websites/', 'Custom websites'), ('/website-redesign/', 'Redesigns'), ('/site-care/', 'Site Care'),
                   ('/pricing/', 'Process'), ('/work/', 'Work')]),
-    ('Industries', [('/med-spa-websites/', 'Med spas'), ('/interior-designer-websites/', 'Interior designers'),
+    ('Industries', [('/med-spa-websites/', 'Med spas'), ('/salon-websites/', 'Salons'), ('/interior-designer-websites/', 'Interior designers'),
                     ('/custom-home-builder-websites/', 'Home builders'), ('/construction-company-websites/', 'Contractors'), ('/landscape-design-websites/', 'Landscape firms'),
                     ('/boutique-websites/', 'Boutiques'), ('/car-club-websites/', 'Car clubs'),
                     ('/classic-car-club-websites/', 'Classic and marque clubs'),
