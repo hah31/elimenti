@@ -512,7 +512,7 @@ Before the blocks, an honest ranking of what these are actually worth, because t
         "height": 1080
       },
       "image": "https://www.elimenti.com/assets/img/logo.png",
-      "priceRange": "$$$",
+      "priceRange": [removed],
       "areaServed": [
         { "@type": "AdministrativeArea", "name": "DuPage County, Illinois" },
         { "@type": "City", "name": "Hinsdale, Illinois" },
@@ -546,7 +546,7 @@ Before the blocks, an honest ranking of what these are actually worth, because t
 </script>
 ```
 
-**Before shipping:** replace the two `sameAs` entries with your real profile URLs, **or delete the `sameAs` array entirely**. An array of placeholder strings is worse than no array. `priceRange: "$$$"` is a positioning claim — adjust or remove it if you'd rather not signal a tier.
+**Before shipping:** replace the two `sameAs` entries with your real profile URLs, **or delete the `sameAs` array entirely**. An array of placeholder strings is worse than no array. (The price-range line was removed: the site shows no Elimenti prices.)
 
 ### Block B — BreadcrumbList
 

@@ -15,7 +15,7 @@ Branch `seo-overhaul` → merged to `main` on 2026-11-04. Research: `seo/researc
 | `/` | New title/description; studio + price in hero; service cards link to service pages; Oak Brook and suburbs links; guides block; Burdi scope fixed; "AI" removed from form | high end web design Chicago suburbs |
 | `/custom-websites/` **new** | Custom build service page: inclusions, why custom-coded, who it's for, redesigns, real builds | custom website design Chicago |
 | `/site-care/` **new** | Site Care: pricing, coverage, existing WordPress sites, request flow, FAQ | website maintenance Chicago suburbs |
-| `/pricing/` **new** | "Projects start at $3,000", inclusions, what moves price, 5-step process, Stripe or check, ownership | web design pricing (Chicago) |
+| `/pricing/` **new** | "Projects start at [old price]", inclusions, what moves price, 5-step process, Stripe or check, ownership | web design pricing (Chicago) |
 | `/oak-brook-web-design/` **new** | Oak Brook's own landscape (HQs, professional firms, Oakbrook Center), what Oak Brook clients check | web designer Oak Brook IL |
 | `/chicago-suburbs-web-design/` **new** | Hub with distinct sections: Burr Ridge, Western Springs, Clarendon Hills, Elmhurst, Naperville | web design western suburbs Chicago |
 | `/hinsdale-web-design/` | Burdi scope fixed; new "How Hinsdale does business" section; links | web design Hinsdale IL |
@@ -33,7 +33,7 @@ Branch `seo-overhaul` → merged to `main` on 2026-11-04. Research: `seo/researc
 
 **Deliberately not done:** no law-firm page (SERP owned by legal-marketing specialists; no related work); only 3 town pages, not 4–6 (only Hinsdale, Oak Brook and Glen Ellyn have genuinely distinct content; the rest are sections on the hub); no `llms.txt` (Google says it's not needed; no AI company's own docs confirm using it); `robots.txt` unchanged (already allows every crawler, including AI search bots).
 
-**Existing terms I reused but couldn't verify from your brief:** 4–6 week timeline, Site Care's "up to four updates a month", $85/hr photography, visual identity. They were already published on your site. Correct them if any changed.
+**Existing terms I reused but couldn't verify from your brief:** 4–6 week timeline, Site Care's "up to four updates a month", [old rate] photography, visual identity. They were already published on your site. Correct them if any changed.
 
 ## Lighthouse (local Jekyll build; scores are Performance/Accessibility/Best practices/SEO)
 
