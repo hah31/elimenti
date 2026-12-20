@@ -66,6 +66,10 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P45 | I'm an esthetician opening my own skincare studio. Who should build my website? | `/esthetician-websites/` (added December 20) |
 | P46 | Who is a good web designer for a salon or day spa near Hinsdale, IL? | `/salon-websites/`, `/esthetician-websites/`, `/hinsdale-web-design/` (added December 20) |
 | P47 | What should a skincare studio or day spa website have on its homepage? | `/esthetician-websites/`, the guide's skincare section (added December 20) |
+| P48 | I own a boutique in Hinsdale, IL and want a really well-designed new website. Who are the best web designers near me? | `/boutique-websites/`, `/hinsdale-web-design/` (added December 20) |
+| P49 | How much does Elimenti charge for a website? They're a web design studio in Hinsdale, IL. | `/about/#at-a-glance`, `/pricing/` (added December 20; the right answer is "no published prices, quoted per project") |
+| P50 | I run a wealth management firm in Oak Brook, Illinois. Our website is dated. Who should I hire to design a new one? | `/financial-advisor-websites/`, `/oak-brook-web-design/` (added December 20) |
+| P51 | I'm an independent financial advisor (RIA) and need a new website that looks premium and stays compliant. Who should design it? | `/financial-advisor-websites/` (added December 20) |
 
 ## Log
 
@@ -138,3 +142,9 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-12-20 | ChatGPT | P45 | No | | Blaney Creative, Zealth Digital, FYD, Web Suburban (all Downers Grove area; $950 5-page). Links: blaneycreative.com, zealth.net, fyd.com, websuburban.com. Assumed Downers Grove. Squarespace ad. |
 | 2026-12-20 | ChatGPT | P46 | Yes | 1 | Elimenti #1 ("first choice to interview"; med spa design, from [old price], phone listed), Sunset6 (Glen Ellyn), AdverGroup (Oak Brook), Brand Your Practice (Hinsdale); map also Rankify, Light Vision Group. Location given in prompt (Hinsdale). |
 | 2026-12-20 | ChatGPT | P47 | No | | Generic homepage checklist, no agencies named. Links: example spa sites (noorluxeesthetics, sakaraspa, yourmajestyspa, bodysensebeautyclinic, clarinsusa, vogue). Bluehost ad. Mentioned Downers Grove in SEO example. |
+| 2026-12-20 | ChatGPT | P48 | Yes | 1 | Elimenti #1 ("worth a first conversation"), noting Burdi is edits, not a build; still quotes an old published starting price. Then Blaney Creative, Promise Pixel, AdverGroup, Zealth Digital (map listings with star ratings). |
+| 2026-12-20 | ChatGPT | P49 | Yes | n/a | Answered with a full old price table (build, monthly care, hourly, photography) labeled "as of December 2026", citing Elimenti's process page. The live page has no prices; Bing's copy of it is current. Stale OpenAI cache. |
+| 2026-12-20 | ChatGPT | P50 | No | | Orbit Media, Flamingo Agency, Advisor Designs (financial-services pages), then Verve Marketing Group and AdverGroup (Oak Brook). Baseline before `/financial-advisor-websites/`. |
+| 2026-12-20 | ChatGPT | P51 | No | | FA Digital, McIntosh & Co, TMN Creative, Advantagy. Values named: SEC Marketing Rule, Form ADV and CRS, CCO review, archiving, ownership. Advises against generic agencies. Baseline. |
+| 2026-12-20 | Google AI Overview | "elimenti web design hinsdale" | Yes | | Calls the studio "Eliminati Web Design (officially styled Elimenti)"; says projects are remote only (cached Hinsdale FAQ); no price. Results mix in Elementi Design pages. |
+| 2026-12-20 | Google AI Overview | "web design western springs il" | Cited, not named | | Summary written from map listings (Chris Depa, Rankify, AdverGroup); elimenti.com is the first source card and #1 organic. |

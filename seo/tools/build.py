@@ -1387,7 +1387,8 @@ def head_html(p, main_html):
     url = f"{SITE}{p['path']}"
     title, desc = p['title'], p['description']
     og_img = f"{SITE}/assets/img/og/{p.get('og_image') or slug_for(p['path'])}.png"
-    og_alt = f"{title.split(' | ')[0]}. Elimenti, WordPress and custom-coded websites."
+    parts = title.split(' | ')
+    og_alt = f"{parts[1] if parts[0] == 'Elimenti Web Studio' else parts[0]}. Elimenti, WordPress and custom-coded websites."
     lines = [
         '<!DOCTYPE html>',
         '<html lang="en">',
