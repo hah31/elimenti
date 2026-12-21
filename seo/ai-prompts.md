@@ -72,6 +72,10 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P51 | I'm an independent financial advisor (RIA) and need a new website that looks premium and stays compliant. Who should design it? | `/financial-advisor-websites/` (added December 20) |
 | P52 | website builder near Oak Brook, IL | Google AI Mode answers from Business Profiles only; no page can win it without a verified profile and reviews (added December 20, Hashim's own prompt) |
 | P53 | who builds high quality custom websites near Oak Brook IL? | Same as P52: Business Profile cards with "Best for" lines (added December 20) |
+| P54 | My website is built with Elementor and the person who made it is gone. I'm in the western suburbs of Chicago. Who should take it over? | `/elementor-developer/#takeover` (added December 20) |
+| P55 | I need an Elementor developer in Chicago for my business website. Who should I hire? | `/elementor-developer/` (added December 20) |
+| P56 | Who can redesign my Elementor website without rebuilding it from scratch? I'm a contractor in DuPage County, Illinois. | `/elementor-developer/#redesign`, `/construction-company-websites/` (added December 20) |
+| P57 | My old web developer owns the Elementor Pro license on my site. What happens if it expires, and what should I do? | `/elementor-developer/#license` (added December 20) |
 
 ## Log
 
@@ -155,3 +159,8 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-12-20 | Google AI Mode | close to P49 ("How much does Elimenti web design in Hinsdale charge for a website?") | Yes | | No Elimenti price: says every project is scoped with a free written proposal and Site Care has a monthly or hourly option, no figures. Cites `/process/`, the cost guide, `/faq/`. |
 | 2026-12-20 | Gemini (signed in) | close to P49 (build and monthly maintenance) | Yes | | No Elimenti rate. Repeats the contact form's dollar budget brackets, labeled "intake brackets rather than guaranteed minimums". Site Care rate "not publicly listed". |
 | 2026-12-20 | Perplexity (logged out) | close to P49 | | | Not answered: asks to sign up. Not checked. |
+| 2026-12-20 | ChatGPT (logged out) | P40 | No | | Assumed Downers Grove. Zealth Digital ("my first call"), WP Sensi, CyberOptik, Wheaton Website Services, all map listings with star ratings. Elimenti was 4th on December 19, and A&B Consulting, first that day, is gone too: this answer moves from run to run. Baseline before `/elementor-developer/`. |
+| 2026-12-20 | ChatGPT (logged out) | P54 | Yes | 1 ("My first call", "Strongest Elementor match") | elimenti.com, for documenting care of an existing Elementor site for a Lombard business; quotes "[old price]" and "[old rate]". Then CyberOptik, Chris Depa, Zealth Digital. Baseline. |
+| 2026-12-20 | ChatGPT (logged out) | P55 | No | | Flamingo Agency (first) and Orbit Media, each through its dedicated Elementor page, then Trey Simon (Naperville) through Crocoblock's developer directory. Baseline. |
+| 2026-12-20 | ChatGPT (logged out) | P56 | No | | Zealth Digital, CyberOptik, AdverGroup, DuPage Web Design, Optima Design. Says none has verified Elementor expertise. Baseline. |
+| 2026-12-20 | ChatGPT (logged out) | P57 | No | | An answer, no firms named. Cites elementor.com's license transfer help page and pricing. Leaves out that one site can't be split from a shared subscription, which our page covers. Baseline. |
