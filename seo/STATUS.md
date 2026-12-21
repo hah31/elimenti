@@ -91,7 +91,7 @@ The 90-day plan Hashim approved on December 15, 2026 (Claude Doc "Elimenti natio
 
 - Weight WordPress work heavily (70–80% in hindsight on December 19), and aim builds at niches that pay more than food trucks.
 - Beat the competitors ranking ahead of Elimenti in Hinsdale and Oak Brook, organic and in AI Mode (December 20). The December 20 competitor round found the gap is off-site; see the section above.
-- The dollar budget brackets on the contact and homepage forms stay (December 20).
+- The dollar budget brackets on the contact and homepage forms stay (December 20). Since PRs #78 and #79 the amounts load when a visitor uses the field, so they're no longer in the page's HTML.
 - He handles Cloudflare and the Business Profile himself (December 20).
 - No Elimenti price anywhere, ever (December 20).
 - Search results should show the site as "Elimenti Web Studio"; the logo and copy stay "Elimenti" (December 20).
