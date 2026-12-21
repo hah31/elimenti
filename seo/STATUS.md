@@ -140,7 +140,7 @@ Each bet is judged on its date, not before.
 | `/financial-advisor-websites/` (Marketing Rule, Form CRS, FINRA 2210, all linked) | Dec 20 | Jan 3 (indexed), then Jan 17–24 (positions) | Top 30 for "financial advisor website design" (170 a month) or "websites for financial advisors" (480); ChatGPT names Elimenti for P50 or P51 | Baseline: P50 and P51 absent |
 | `/elementor-developer/` (takeovers, updates, Pro license, version 4, ABN's page as the example) | Dec 20 | Jan 3 (indexed), then Jan 17–24 (positions) | Top 10 for "elementor developer chicago" and top 30 for "elementor website designer"; ChatGPT names Elimenti for P55 or P56 and keeps it first for P54 | Baseline: absent from page 1 of all five Google searches; P54 1st, P40, P55 and P56 absent |
 | At-a-glance block at the top of `/about/` | Dec 20 | Jan 17–24 | ChatGPT stops quoting old prices for P48 and P49; Copilot keeps citing `/about/` | P48 and P49 quote old prices |
-| Facts round: results and project facts on the homepage, results on `/work/`, Joomla on the homepage, `/faq/` and `/website-redesign/` | Dec 21 (date the PR merges) | Jan 18–25 | ChatGPT keeps Elimenti first for P58 and P61, names it for P59, and repeats a client result for P62 | P58 1st, P61 recommended first, P59 and P60 absent, P62 repeats no result |
+| Facts round: results and project facts on the homepage, results on `/work/`, Joomla on the homepage, `/faq/` and `/website-redesign/` | Dec 21 | Jan 18–25 | ChatGPT keeps Elimenti first for P58 and P61, names it for P59, and repeats a client result for P62 | P58 1st, P61 recommended first, P59 and P60 absent, P62 repeats no result |
 | "Elimenti Web Studio" site name (WebSite schema, homepage title, og:site_name) | Dec 20 | Jan 10 | Google shows "Elimenti Web Studio" above elimenti.com results, and the brand search stops mixing in Elementi | Shows "Elimenti" |
 | Hinsdale and Oak Brook pages | Ongoing | Feb 8 | Top 10 on average for "web design hinsdale" and "web design oak brook" | 28.8 and 38.0 (7 days); #7 for both in a live check |
 
@@ -175,7 +175,7 @@ Questions Claude has put to him (check memory for an answer before asking again)
 
 ## Submissions
 
-Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `python3 seo/tools/changed_urls.py` to see what changed since its last submission, submit, then add one row per URL to `seo/ledger.csv`. After the facts round merges, submit `/`, `/work/`, `/faq/`, `/work/abn-construction-group/` and `/work/burdi-clothing/`. Still to do: request Google indexing for `/elementor-developer/` (Google's daily limit was used up on December 20). The December 20 build changed `og:site_name` on every page; `changed_urls.py` counts words, so that isn't a reason to resubmit anything.
+Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `python3 seo/tools/changed_urls.py` to see what changed since its last submission, submit, then add one row per URL to `seo/ledger.csv`. The facts round's seven changed pages went to Brave and Google on December 21. `/elementor-developer/` was already on Google on December 21 (URL Inspection), so it needed no request, and it went to Brave on December 20. The December 20 build changed `og:site_name` on every page; `changed_urls.py` counts words, so that isn't a reason to resubmit anything.
 
 ## Idea backlog
 
