@@ -162,7 +162,7 @@ BUSINESS = {
     'currenciesAccepted': 'USD',
     'address': {'@type': 'PostalAddress', 'addressLocality': 'Hinsdale', 'addressRegion': 'IL', 'addressCountry': 'US'},
     'areaServed': AREA_SERVED,
-    'knowsAbout': ['Web design', 'Website development', 'WordPress', 'Elementor', 'Copywriting', 'Search engine optimization', 'WordPress maintenance'],
+    'knowsAbout': ['Web design', 'Website development', 'WordPress', 'Elementor', 'Joomla', 'Copywriting', 'Search engine optimization', 'WordPress maintenance'],
     'contactPoint': {'@type': 'ContactPoint', 'contactType': 'sales', 'telephone': '+1-630-509-8822', 'email': EMAIL,
                      'areaServed': 'US', 'availableLanguage': 'en'},
     'hasOfferCatalog': {
