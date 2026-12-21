@@ -2,7 +2,7 @@
 
 The one live file for SEO work. Every SEO round and the weekly scorecard **rewrite** it; nobody appends to it. History lives in git and `seo/archive/`. Every number carries the date it was read: recheck anything older than 7 days before acting on it.
 
-**Last rewritten:** December 20, 2026, at the end of the Hinsdale and Oak Brook round (PR #75).
+**Last rewritten:** December 20, 2026, at the end of the competitor round (the PR that adds `off-site-kit-v3.md`).
 
 ## Scoreboard
 
@@ -18,6 +18,8 @@ Search Console for `sc-domain:elimenti.com`, read December 20, 2026 (its data ru
 - **Clutch reviews:** 0 ("not yet reviewed" on the live profile, December 20).
 - **Bing sitemap:** **Success**, 85 URLs, submitted and crawled December 20 (it had shown Error since November 9). Copilot citations: still 14 over 3 months.
 - **Inquiries from search:** counted in the CRM's Source column, never here, because this repo is public.
+- **Manual actions and security issues:** "No issues detected" for both in Search Console, December 20.
+- **Bing's count of sites linking in:** 2 (steponesites.com, aamineez.art), December 20. elimenti.com has no entry in Common Crawl's September to November 2026 domain graph; every competitor below has one.
 
 **Pages that matter** (last 28 days, December 20):
 
@@ -38,22 +40,26 @@ Search Console for `sc-domain:elimenti.com`, read December 20, 2026 (its data ru
 
 **Searches closest to page 1** (last 7 days): "best contractor websites" 42 impressions at 21.2, "car club website design" 17 at 25.6, "web design hinsdale" 35 at 28.8, "website for contractors" 31 at 32.7, "construction websites" 51 at 35.0.
 
-## Hinsdale, Oak Brook and Western Springs (December 20)
+## Competitors above Elimenti (December 20)
 
-- **The town pages' averages are dragged down by other towns.** Over 3 months, the Oak Brook page's biggest searches are "web design barrington" (108 at 68.7), "web design oak brook" (89 at 39.0), "web design hinsdale" (42), then Brookfield, Elgin, Northbrook and Oak Lawn. The Hinsdale page's are "website design lasalle il" (85 at 67.8), "web design barrington" (79 at 83.7) and "web design hinsdale" (57 at 35.1). On their own towns they do far better: "web design hinsdale il" 18.1, "oak brook web design" 18.0, "web design oak brook il" 22.0. This answers the old backlog question about Barrington and LaSalle: Google is testing these two pages, and there's nothing to fix.
-- **Live Google** (built-in browser, December 20): elimenti.com is **#7** for "web design hinsdale il", **#7** for "web design oak brook il" and **#1** for "web design western springs il". The rest of page 1 is town-page networks (Weblinx, Visual Website, Tip the Scales, WebConsultant247, Vision Friendly), Yelp, an exact-match domain (hinsdalewebdesign.com), AdverGroup and a Facebook group. The map pack is Rankify, Light Vision Group and Chris Depa (Hinsdale), and AdverGroup, SEOLEVELUP and Cook County Web Design Experts (Oak Brook). AI Overviews for these searches are written from the map pack: elimenti.com is cited as a source but not named as a business.
-- **Brand search:** "elimenti web design hinsdale" shows no Business Profile panel, and Google still mixes in Elementi Design results. Its AI Overview called the studio "Eliminati Web Design (officially styled Elimenti)". Hence the site name change below.
-- **Volumes:** every Hinsdale, Oak Brook and Western Springs phrasing is below seodata's threshold, and the Western Springs page had 1 impression in 3 months. Western Springs already ranks #1, so this round didn't build it up further. That's a change from Hashim's December 19 plan, and the ranking plus the missing searches are the data behind it.
-- **What would move these towns now is off the page:** the Business Profile (the map pack and the AI Overview read from it), local links and reviews. Those are Hashim's.
+Full table, sources and the paste-ready off-site work: `seo/off-site-kit-v3.md`.
 
-## Price sweep (December 20)
+- **Live Google** (built-in browser): #7 for "web design hinsdale il" behind hinsdalewebdesign.com, Yelp, Weblinx, Visual Website, the hinsdalewebdesign Facebook page and Tip the Scales. #7 for "web design oak brook il" behind Yelp, AdverGroup's homepage, Vision Friendly, Weblinx, Tip the Scales and a Facebook group thread. Map packs: Rankify, Light Vision Group and Chris Depa (Hinsdale); AdverGroup, SEOLEVELUP and Cook County Web Design Experts (Oak Brook). Yelp's Oak Brook snippet lists Elimenti.
+- **Content isn't the gap.** Elimenti's town pages are about 1,460 to 1,490 words; the competing town pages run 750 to 1,680, several are one template with the town swapped (Olive Street has 65 of them), AdverGroup ranks with its homepage, and Chris Depa's 406-word homepage doubles as its only service page.
+- **Links are.** Referring domains in Bing: Elimenti 2, hinsdalewebdesign.com 6, Visual Website 44, AdverGroup 63, Chris Depa 68, WebConsultant247 95, Vision Friendly 200, Weblinx 224, Tip the Scales 284, Olive Street 360. Almost all are footer credits on the firms' own client sites.
+- **Domain age isn't.** Tip the Scales (registered 2024) and hinsdalewebdesign.com (2023) outrank elimenti.com (2026).
+- **Google AI Mode** for "website builder near Oak Brook, IL" (P52) and "who builds high quality custom websites near Oak Brook IL?" (P53) answers only with Business Profile cards: AdverGroup (146 reviews), SEOLEVELUP (151), Olive Street (162), CyberOptik (222), Chris Depa (69) and others, each with a "Best for" line drawn from the profile and its reviews. Elimenti shows only as a sponsored Yelp result. Chris Depa's line ("boutique, hands-on designer", "senior creative lead") is the slot Elimenti fits.
+- **This round changed no page.** The data shows no on-page gap, and rewriting the Hinsdale and Oak Brook pages would muddy their February 8 check. The work that moves these rankings is Hashim's: the Business Profile, reviews and credit links (ranked in the round's report).
+- **Western Springs:** #1 live on December 20 with almost no searches; not built up further.
 
-- **Live site, llms.txt, schema, OG cards:** no Elimenti price. `check.py` passes, and it now checks for the old prices by hash so this public repo doesn't spell them out. The hash only hides them from a casual read; anyone can reverse it.
-- **This repo:** every old Elimenti price and "pro bono" was removed from `PLAN.md`, `SEO-AUDIT.md`, `seo/archive/`, `ai-prompts.md` and `CLAUDE.md`. Git history still holds them.
-- **Listings:** Clutch shows "Undisclosed" for project size and hourly rate; Yelp shows no price. Not checked this round: Bing Places, DesignRush, The Manifest, LinkedIn.
-- **Brave and Bing:** no Elimenti price in results; Bing's copy of `/pricing/` is the current one.
-- **ChatGPT:** still quotes the old build price and the monthly and hourly rates (P48, P49), labeled "as of December 2026" and citing the process page. The live page and Bing's copy have no prices, so this is OpenAI's own stale copy. The new at-a-glance block says "no published prices or minimums", and every page changed this round, so IndexNow sends the whole site to Bing again. Recheck P49 at the January 17–24 check.
-- **The contact and homepage forms** list visitor budget brackets in dollars. They aren't Elimenti's prices, but Hashim should decide whether they stay (asked December 20).
+## Price sweep (finished December 20)
+
+- **Site, llms.txt, schema, OG cards, repo:** no Elimenti price; `check.py` checks for the old prices by hash. Git history still holds them.
+- **Listings:** Clutch and The Manifest show "Undisclosed"; Yelp shows no price; no Bing Places listing on Bing Maps; no DesignRush profile found.
+- **Google AI Mode** (close to P49): no Elimenti price; says every project is quoted in a free written proposal.
+- **Gemini:** no Elimenti rate, but it repeats the contact form's dollar budget brackets, calling them intake brackets rather than minimums. Hashim decided on December 20 that the brackets stay.
+- **Perplexity:** asks logged-out visitors to sign up; not checked.
+- **ChatGPT:** still quoted old prices for P48 and P49 on December 20 (OpenAI's stale copy). Recheck at the January 17 to 24 check.
 
 ## Bing and AI answers
 
@@ -73,7 +79,9 @@ The 90-day plan Hashim approved on December 15, 2026 (Claude Doc "Elimenti natio
 **Hashim's calls** (memory is the source if this file disagrees):
 
 - Weight WordPress work heavily (70–80% in hindsight on December 19), and aim builds at niches that pay more than food trucks.
-- **Next round: beat the competitors ranking ahead of Elimenti** (decided December 20). He named Olive Street Design and Chris Depa Web Design + Branding, which Google AI Mode put ahead of Elimenti for quality website builds, plus others beating him on Google. Chris Depa is also in the Hinsdale and Western Springs map packs.
+- Beat the competitors ranking ahead of Elimenti in Hinsdale and Oak Brook, organic and in AI Mode (December 20). The December 20 competitor round found the gap is off-site; see the section above.
+- The dollar budget brackets on the contact and homepage forms stay (December 20).
+- He handles Cloudflare and the Business Profile himself (December 20).
 - No Elimenti price anywhere, ever (December 20).
 - Search results should show the site as "Elimenti Web Studio"; the logo and copy stay "Elimenti" (December 20).
 
@@ -124,7 +132,6 @@ He sometimes submits pages to Brave and Google himself. Before submitting, ask w
 
 Questions Claude has put to him (check memory for an answer before asking again):
 
-- Keep the dollar budget brackets on the contact and homepage forms? Asked December 20.
 - Should the example guides offer a free "three written fixes" review? Asked December 15.
 - Cover the North Shore ("web design evanston", 260 a month)? Asked December 14.
 
@@ -136,7 +143,7 @@ Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `pyt
 
 Ideas, not orders. Each round adds its own, cuts stale ones and re-ranks by data.
 
-1. **Competitor round (next, Hashim's call December 20).** Start with what Olive Street Design and Chris Depa show that Elimenti doesn't. In the Hinsdale and Western Springs results Chris Depa wins through its Business Profile and reviews, so read their pages, their profiles and what AI Mode says about each. Then the town-page networks above Elimenti on page 1 (Weblinx, Visual Website, Tip the Scales).
+1. **Show real Google reviews on the site once they exist.** Chris Depa shows its rating on every page and a reviews page; Elimenti has one testimonial. Verbatim, dated, no Review schema. Waits on the Business Profile.
 2. **Accountants and CPAs, the next professional-firm page.** "cpa website design" 210 a month at $45 a click, "accountants website design" 320. Oak Brook's offices make it the same local thread as the advisor page. Wait for the advisor page's January check before building.
 3. **WordPress directory listings (Hashim's side).** Bing's top 10 for "wordpress developer chicago" is mostly directories, and ChatGPT's picks cite Clutch ratings.
 4. **A dedicated Elementor page.** ChatGPT puts A&B Consulting first for an Elementor takeover because its page names Elementor and the western suburbs. ABN's site (Elementor and Neuron) is a truthful basis. "elementor developer" is 70 a month at $85 a click.
@@ -146,14 +153,14 @@ Ideas, not orders. Each round adds its own, cuts stale ones and re-ranks by data
 8. **Next higher-paying examples guide:** luxury custom home builders or interior designers ("best interior designer websites" 480).
 9. **Never measured yet:** Google Images for the guides' screenshots, starting with the salon guide.
 
-Checked and set aside: restaurants and wineries (December 19); "salon booking website" and consumer-intent "nail salon website" and "barbershop websites" (December 20); building up Western Springs (already #1 with almost no searches, December 20); Barrington and LaSalle impressions (Google testing the Hinsdale and Oak Brook pages, December 20).
+Checked and set aside: rewriting the Hinsdale and Oak Brook pages to match competitors (no content gap, December 20); Ahrefs' free authority checker (blocked by a human check, December 20; Bing's Backlinks To Any Site gives counts instead); restaurants and wineries (December 19); "salon booking website" and consumer-intent "nail salon website" and "barbershop websites" (December 20); building up Western Springs (already #1 with almost no searches, December 20); Barrington and LaSalle impressions (Google testing the Hinsdale and Oak Brook pages, December 20).
 
 ## Last rounds
 
 Newest first, one line each. Keep five.
 
+- **Dec 20 (competitor round):** teardown of every result above Elimenti on both town searches and of Olive Street and Chris Depa (links, reviews, domain age, AI Mode); `off-site-kit-v3.md`; price sweep finished; Search Console manual actions clean. No page changed.
 - **Dec 20 (PR #75):** `/financial-advisor-websites/` with the SEC and FINRA rules linked; dated at-a-glance block moved to the top of `/about/`; "Elimenti Web Studio" as the site name; Oak Brook and Hinsdale links; price sweep of the site, repo, listings and AI answers; Bing sitemap confirmed fixed.
 - **Dec 20 (PR #72):** `/salon-websites/`, `/esthetician-websites/` and a salon and spa examples guide (16 sites); ChatGPT P43–P47 and four Google salon searches as baselines.
 - **Dec 19:** WordPress page rebuilt for Chicago WordPress searches and takeovers; new `/move-to-wordpress/`; food truck examples guide (20 trucks); first Bing Webmaster and ChatGPT read.
 - **Dec 18:** set up this system: this file, `ledger.csv`, `data/keywords.csv`, `tools/changed_urls.py`, old notes moved to `seo/archive/`.
-- **Dec 16 (PR #67):** landscaping and catering example guides; stronger landscaping, catering, home builder, cost and "designer disappeared" pages.
