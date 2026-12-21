@@ -2,7 +2,7 @@
 
 The one live file for SEO work. Every SEO round and the weekly scorecard **rewrite** it; nobody appends to it. History lives in git and `seo/archive/`. Every number carries the date it was read: recheck anything older than 7 days before acting on it.
 
-**Last rewritten:** December 20, 2026, at the end of the competitor round (the PR that adds `off-site-kit-v3.md`).
+**Last rewritten:** December 20, 2026, at the end of the Elementor round (the PR that adds `/elementor-developer/`).
 
 ## Scoreboard
 
@@ -67,6 +67,17 @@ Full table, sources and the paste-ready off-site work: `seo/off-site-kit-v3.md`.
 - **ChatGPT** (rows in `seo/ai-prompts.md`): Elimenti is first for a Hinsdale boutique (P48) and for a salon or day spa near Hinsdale (P46), but absent for an Oak Brook wealth manager (P50) and an RIA (P51). Those go to firms with financial-services pages (Orbit Media, Flamingo, Advisor Designs, FA Digital, McIntosh & Co), and the answers name what they value: SEC Marketing Rule, Form ADV and CRS, CCO review, archiving, ownership.
 - **Competitor read for advisor websites** (11 ranking pages, December 20): 7 mention compliance, but only one names the Marketing Rule and Form CRS, none names FINRA 2210, and almost none put a compliance step in the designer's own process. Most hide price behind a proposal or consultation.
 
+## Elementor searches (December 20)
+
+- **Volumes:** "elementor expert" 110 a month, "elementor website design" 90, "elementor developer", "elementor designer" and "elementor website designer" 70 each. "elementor developer chicago", "near me" and every "hire" phrase: not in the database.
+- **Live Google** (built-in browser; Elimenti absent from page 1 on all five):
+  - "elementor developer": Elementor's own developer docs and homepage, Indeed, Reddit, Toptal, an Elementor article. No studio. Many of these searchers want documentation or a job, so #1 isn't a realistic target.
+  - "hire elementor developer": marketplaces (Upwork, Toptal, Codeable, Fiverr, Freelancer, Arc).
+  - "elementor expert": elementor.com, elementorexperts.com, Upwork, Fiverr.
+  - "elementor website designer": Vital Design's service page is #5, behind elementor.com, Reddit, WordPress.org and Fiverr. **Winnable.**
+  - "elementor developer chicago": Orbit Media's Elementor page #1, Upwork, job boards, ibuildelementor.com #4, then solo developers' general WordPress sites at #6, #8 and #9. **Winnable.**
+- **Competitor read** (10 pages, plus Flamingo's): most cover why Elementor, editing it yourself, speed and how to hire. None covers a defined takeover, how updates are run, who should own the Pro license, or version 4 for existing sites. The new page is built on those four.
+
 ## Strategy in force
 
 The 90-day plan Hashim approved on December 15, 2026 (Claude Doc "Elimenti national SEO plan", https://claude.ai/artifact/NCqqRRQsdYEi3CXRvgkX28):
@@ -80,7 +91,7 @@ The 90-day plan Hashim approved on December 15, 2026 (Claude Doc "Elimenti natio
 
 - Weight WordPress work heavily (70–80% in hindsight on December 19), and aim builds at niches that pay more than food trucks.
 - Beat the competitors ranking ahead of Elimenti in Hinsdale and Oak Brook, organic and in AI Mode (December 20). The December 20 competitor round found the gap is off-site; see the section above.
-- The dollar budget brackets on the contact and homepage forms stay (December 20).
+- The dollar budget brackets on the contact and homepage forms stay (December 20). Since PRs #78 and #79 the amounts load when a visitor uses the field, so they're no longer in the page's HTML.
 - He handles Cloudflare and the Business Profile himself (December 20).
 - No Elimenti price anywhere, ever (December 20).
 - Search results should show the site as "Elimenti Web Studio"; the logo and copy stay "Elimenti" (December 20).
@@ -103,24 +114,25 @@ Each bet is judged on its date, not before.
 | Food truck examples guide (20 trucks) | Dec 19 | Jan 2 (indexed), then Jan 16–23 (positions) | Top 20 for "food truck website examples" or "best food truck websites"; ChatGPT cites it for P42 | Live |
 | `/salon-websites/`, `/esthetician-websites/` and the salon and spa guide | Dec 20 | Jan 3 (indexed), then Jan 17–24 (positions) | `/esthetician-websites/` top 20 for "esthetician website design"; the guide top 20 for "best hair salon websites" or "spa website examples"; ChatGPT names Elimenti for P45 and cites the guide for P44 | Baseline: absent from all four Google searches; P43 3rd, P46 1st |
 | `/financial-advisor-websites/` (Marketing Rule, Form CRS, FINRA 2210, all linked) | Dec 20 | Jan 3 (indexed), then Jan 17–24 (positions) | Top 30 for "financial advisor website design" (170 a month) or "websites for financial advisors" (480); ChatGPT names Elimenti for P50 or P51 | Baseline: P50 and P51 absent |
+| `/elementor-developer/` (takeovers, updates, Pro license, version 4, ABN's page as the example) | Dec 20 | Jan 3 (indexed), then Jan 17–24 (positions) | Top 10 for "elementor developer chicago" and top 30 for "elementor website designer"; ChatGPT names Elimenti for P55 or P56 and keeps it first for P54 | Baseline: absent from page 1 of all five Google searches; P54 1st, P40, P55 and P56 absent |
 | At-a-glance block at the top of `/about/` | Dec 20 | Jan 17–24 | ChatGPT stops quoting old prices for P48 and P49; Copilot keeps citing `/about/` | P48 and P49 quote old prices |
 | "Elimenti Web Studio" site name (WebSite schema, homepage title, og:site_name) | Dec 20 | Jan 10 | Google shows "Elimenti Web Studio" above elimenti.com results, and the brand search stops mixing in Elementi | Shows "Elimenti" |
 | Hinsdale and Oak Brook pages | Ongoing | Feb 8 | Top 10 on average for "web design hinsdale" and "web design oak brook" | 28.8 and 38.0 (7 days); #7 for both in a live check |
 
 ## Frozen until their check
 
-Until the December 29 look, add links only to the contractor guide, `/construction-company-websites/` and the three car club pages, and change nothing else on them. Until January 16–23, the same goes for `/wordpress-websites/`, `/move-to-wordpress/`, `/guides/food-truck-website-examples/` and `/food-truck-websites/`; until January 17–24 for `/salon-websites/`, `/esthetician-websites/`, `/guides/salon-website-examples/`, `/financial-advisor-websites/` and the at-a-glance block on `/about/`. That way each check shows what its round did.
+Until the December 29 look, add links only to the contractor guide, `/construction-company-websites/` and the three car club pages, and change nothing else on them. Until January 16–23, the same goes for `/wordpress-websites/`, `/move-to-wordpress/`, `/guides/food-truck-website-examples/` and `/food-truck-websites/`; until January 17–24 for `/salon-websites/`, `/esthetician-websites/`, `/guides/salon-website-examples/`, `/financial-advisor-websites/`, `/elementor-developer/` and the at-a-glance block on `/about/`. That way each check shows what its round did.
 
 ## Measurement calendar
 
 - **Sundays:** the weekly scorecard (a scheduled task, 3:33pm Chicago time).
 - **Dec 29–30:** contractor and car club first look; whether the landscaping and catering guides are indexed.
-- **Jan 2–3:** whether the food truck guide, `/move-to-wordpress/`, the salon pages and `/financial-advisor-websites/` are indexed.
+- **Jan 2–3:** whether the food truck guide, `/move-to-wordpress/`, the salon pages, `/financial-advisor-websites/` and `/elementor-developer/` are indexed.
 - **Jan 8:** town pages, and the suburb searches in `seo/archive/summary-2026-12-14-suburbs.md`.
 - **Jan 10:** the site name in Google results.
 - **Jan 13–20:** landscaping, catering, cost guide and home builder positions.
 - **Jan 16–23:** WordPress pages and the food truck guide, with ChatGPT P39 to P42.
-- **Jan 17–24:** salon pages and guide, the financial advisor page and the at-a-glance block, with ChatGPT P43 to P51.
+- **Jan 17–24:** salon pages and guide, the financial advisor page, the Elementor page and the at-a-glance block, with ChatGPT P43 to P51 and P54 to P57.
 - **Feb 8:** results review, including the Hinsdale and Oak Brook bet. **Mar 15:** 90-day review against the plan's targets.
 - **Monthly:** the AI answer check in `seo/ai-prompts.md`. The full check (every prompt on ChatGPT, Gemini, Perplexity and Google AI Mode) is still due.
 
@@ -146,7 +158,7 @@ Ideas, not orders. Each round adds its own, cuts stale ones and re-ranks by data
 1. **Show real Google reviews on the site once they exist.** Chris Depa shows its rating on every page and a reviews page; Elimenti has one testimonial. Verbatim, dated, no Review schema. Waits on the Business Profile.
 2. **Accountants and CPAs, the next professional-firm page.** "cpa website design" 210 a month at $45 a click, "accountants website design" 320. Oak Brook's offices make it the same local thread as the advisor page. Wait for the advisor page's January check before building.
 3. **WordPress directory listings (Hashim's side).** Bing's top 10 for "wordpress developer chicago" is mostly directories, and ChatGPT's picks cite Clutch ratings.
-4. **A dedicated Elementor page.** ChatGPT puts A&B Consulting first for an Elementor takeover because its page names Elementor and the western suburbs. ABN's site (Elementor and Neuron) is a truthful basis. "elementor developer" is 70 a month at $85 a click.
+4. **Developer directories that ChatGPT cites (Hashim's side).** For P55 it named a Naperville freelancer from Crocoblock's Elementor developer directory. Check what a listing there, or on Codeable, requires before suggesting it.
 5. **Contractor website study.** About 150 homepages, totals only. The plan's way to earn links, set for Dec 31–Jan 10.
 6. **Local pitches and "you're featured" notes.** Town papers and chambers, each with its own town's numbers; and notes, with no link request, to the firms in the six example guides.
 7. **Beauty follow-ups, only if the January 17–24 check shows the salon pages moving.** Nail salons, stylists in salon suites, a skincare studio cost guide.
@@ -159,8 +171,8 @@ Checked and set aside: rewriting the Hinsdale and Oak Brook pages to match compe
 
 Newest first, one line each. Keep five.
 
+- **Dec 20 (Elementor round):** `/elementor-developer/`, linked from the footer and eleven pages; 25 Elementor keyword lookups, five live Google searches, and ChatGPT P40 and P54 to P57 as baselines.
 - **Dec 20 (competitor round):** teardown of every result above Elimenti on both town searches and of Olive Street and Chris Depa (links, reviews, domain age, AI Mode); `off-site-kit-v3.md`; price sweep finished; Search Console manual actions clean. No page changed.
 - **Dec 20 (PR #75):** `/financial-advisor-websites/` with the SEC and FINRA rules linked; dated at-a-glance block moved to the top of `/about/`; "Elimenti Web Studio" as the site name; Oak Brook and Hinsdale links; price sweep of the site, repo, listings and AI answers; Bing sitemap confirmed fixed.
 - **Dec 20 (PR #72):** `/salon-websites/`, `/esthetician-websites/` and a salon and spa examples guide (16 sites); ChatGPT P43–P47 and four Google salon searches as baselines.
 - **Dec 19:** WordPress page rebuilt for Chicago WordPress searches and takeovers; new `/move-to-wordpress/`; food truck examples guide (20 trucks); first Bing Webmaster and ChatGPT read.
-- **Dec 18:** set up this system: this file, `ledger.csv`, `data/keywords.csv`, `tools/changed_urls.py`, old notes moved to `seo/archive/`.

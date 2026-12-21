@@ -79,6 +79,9 @@ SALONS = '2026-12-20'
 # block on /about/, "Elimenti Web Studio" as the site name, and links from the town pages. The reasoning is in
 # the pull request; the bets are in seo/STATUS.md.
 LOCAL = '2026-12-20'
+# Elementor pass: a page for Elementor developer searches and takeovers of Elementor sites, linked from the footer and
+# the WordPress, care and takeover pages. The reasoning is in the pull request; the bets are in seo/STATUS.md.
+ELEMENTOR = '2026-12-20'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -381,6 +384,14 @@ PAGES = [
                          'Moving an existing business website to WordPress from Wix, Squarespace or Joomla: an inventory of the current site, export where the platform allows it, a new design built on WordPress, content carried over, permanent redirects from old page addresses, and a domain and email that keep working. The client gets their own WordPress login and a walkthrough of how to edit the site.',
                          area=US, service_type='Website migration',
                          audience='Businesses moving a website off Wix, Squarespace or Joomla')]),
+    dict(path='/elementor-developer/', file='elementor-developer/index.html', lastmod=ELEMENTOR,
+         title='Elementor Developer & Website Designer, Chicago | Elimenti',
+         description='Elementor developer in Chicago, working US-wide: takeovers of sites others built, redesigns without starting over, safe updates and new pages.',
+         crumbs=[('WordPress websites', '/wordpress-websites/'), ('Elementor developer', '/elementor-developer/')],
+         schema=[service('/elementor-developer/', 'Elementor website development and care',
+                         'Work on WordPress websites built with Elementor: takeovers of sites other firms built, starting with a backup, an inventory and a written summary; new pages and sections; redesigns on the same WordPress install; Elementor, WordPress, theme and plugin updates; and new WordPress sites on Elementor when it suits the project. Licenses stay in the client\'s name.',
+                         service_type='Elementor website development',
+                         audience='Businesses with a WordPress website built with Elementor')]),
     # Retitled 2026-11-25 for "WordPress maintenance" searches: ChatGPT left Elimenti out of a DuPage
     # County WordPress maintenance answer and Bing's results for that search were off-topic (seo/archive/baseline-2026-11-25.md).
     dict(path='/site-care/', file='site-care/index.html', lastmod=CONTRACTORS,
@@ -1198,6 +1209,8 @@ CTA_NOUN = {
 }
 CTA_TEXT = 'A few lines is enough. Hashim replies within one business day, and the proposal is free.'
 CTA_OVERRIDES = {
+    '/elementor-developer/': dict(title='Tell us about your Elementor site.',
+                                  text='Send the site\'s address and what it needs. Hashim replies within one business day, and the proposal is free.'),
     '/about/': dict(title='Tell me about your business.',
                     text='A few lines is enough. I reply within one business day, and the proposal is free.'),
     '/site-care/': dict(title='Tell us about your site.',
@@ -1209,7 +1222,7 @@ CTA_OVERRIDES = {
 }
 
 FOOTER_GROUPS = [
-    ('Services', [('/wordpress-websites/', 'WordPress websites'), ('/custom-websites/', 'Custom websites'), ('/website-redesign/', 'Redesigns'), ('/site-care/', 'Site Care'),
+    ('Services', [('/wordpress-websites/', 'WordPress websites'), ('/elementor-developer/', 'Elementor sites'), ('/custom-websites/', 'Custom websites'), ('/website-redesign/', 'Redesigns'), ('/site-care/', 'Site Care'),
                   ('/pricing/', 'Process'), ('/work/', 'Work')]),
     ('Industries', [('/med-spa-websites/', 'Med spas'), ('/salon-websites/', 'Salons'), ('/interior-designer-websites/', 'Interior designers'),
                     ('/custom-home-builder-websites/', 'Home builders'), ('/construction-company-websites/', 'Contractors'), ('/landscape-design-websites/', 'Landscape firms'),
