@@ -149,7 +149,7 @@ Questions Claude has put to him (check memory for an answer before asking again)
 
 ## Submissions
 
-Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `python3 seo/tools/changed_urls.py` to see what changed since its last submission, submit, then add one row per URL to `seo/ledger.csv`. This round's pages are logged with the round. The December 20 build changed `og:site_name` on every page; `changed_urls.py` counts words, so that isn't a reason to resubmit anything.
+Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `python3 seo/tools/changed_urls.py` to see what changed since its last submission, submit, then add one row per URL to `seo/ledger.csv`. This round's pages are logged with the round. Still to do: request Google indexing for `/elementor-developer/` (Google's daily limit was used up on December 20). The December 20 build changed `og:site_name` on every page; `changed_urls.py` counts words, so that isn't a reason to resubmit anything.
 
 ## Idea backlog
 
