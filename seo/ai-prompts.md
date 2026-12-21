@@ -70,6 +70,8 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P49 | How much does Elimenti charge for a website? They're a web design studio in Hinsdale, IL. | `/about/#at-a-glance`, `/pricing/` (added December 20; the right answer is "no published prices, quoted per project") |
 | P50 | I run a wealth management firm in Oak Brook, Illinois. Our website is dated. Who should I hire to design a new one? | `/financial-advisor-websites/`, `/oak-brook-web-design/` (added December 20) |
 | P51 | I'm an independent financial advisor (RIA) and need a new website that looks premium and stays compliant. Who should design it? | `/financial-advisor-websites/` (added December 20) |
+| P52 | website builder near Oak Brook, IL | Google AI Mode answers from Business Profiles only; no page can win it without a verified profile and reviews (added December 20, Hashim's own prompt) |
+| P53 | who builds high quality custom websites near Oak Brook IL? | Same as P52: Business Profile cards with "Best for" lines (added December 20) |
 
 ## Log
 
@@ -148,3 +150,8 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-12-20 | ChatGPT | P51 | No | | FA Digital, McIntosh & Co, TMN Creative, Advantagy. Values named: SEC Marketing Rule, Form ADV and CRS, CCO review, archiving, ownership. Advises against generic agencies. Baseline. |
 | 2026-12-20 | Google AI Overview | "elimenti web design hinsdale" | Yes | | Calls the studio "Eliminati Web Design (officially styled Elimenti)"; says projects are remote only (cached Hinsdale FAQ); no price. Results mix in Elementi Design pages. |
 | 2026-12-20 | Google AI Overview | "web design western springs il" | Cited, not named | | Summary written from map listings (Chris Depa, Rankify, AdverGroup); elimenti.com is the first source card and #1 organic. |
+| 2026-12-20 | Google AI Mode | P52 | No | | Business Profile cards only. In town: AdverGroup (5.0, 146 reviews), MP Digital (6), SEOLEVELUP (151). Nearby: Olive Street Design (4.9, 162), CyberOptik (222), Rankify (37), Zealth Digital (49), Chris Depa (69), SEO Skyline (33), Cook County Web Design Experts (20). Elimenti appears only as a sponsored Yelp result. |
+| 2026-12-20 | Google AI Mode | P53 | No | | Business Profile cards only: AdverGroup, SEOLEVELUP, CyberOptik, Zealth, Olive Street, Chris Depa ("boutique, hands-on designer", "senior creative lead"), Trackable Results (83). |
+| 2026-12-20 | Google AI Mode | close to P49 ("How much does Elimenti web design in Hinsdale charge for a website?") | Yes | | No Elimenti price: says every project is scoped with a free written proposal and Site Care has a monthly or hourly option, no figures. Cites `/process/`, the cost guide, `/faq/`. |
+| 2026-12-20 | Gemini (signed in) | close to P49 (build and monthly maintenance) | Yes | | No Elimenti rate. Repeats the contact form's dollar budget brackets, labeled "intake brackets rather than guaranteed minimums". Site Care rate "not publicly listed". |
+| 2026-12-20 | Perplexity (logged out) | close to P49 | | | Not answered: asks to sign up. Not checked. |
