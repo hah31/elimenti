@@ -76,6 +76,11 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P55 | I need an Elementor developer in Chicago for my business website. Who should I hire? | `/elementor-developer/` (added December 20) |
 | P56 | Who can redesign my Elementor website without rebuilding it from scratch? I'm a contractor in DuPage County, Illinois. | `/elementor-developer/#redesign`, `/construction-company-websites/` (added December 20) |
 | P57 | My old web developer owns the Elementor Pro license on my site. What happens if it expires, and what should I do? | `/elementor-developer/#license` (added December 20) |
+| P58 | I need a web designer for my small business in the Chicago suburbs. The site has to be on WordPress so I can edit it, with copywriting included, and live in about six weeks. Who should I hire? | Homepage facts: platform, copywriting, timeline (added December 21) |
+| P59 | Our organization's website runs on an old version of Joomla. Who can either update it on Joomla or move it to WordPress? We're in Illinois. | Joomla lines on the homepage, `/faq/`, `/website-redesign/` (added December 21) |
+| P60 | I'd rather hire one person than an agency to design, write and build my company's website, and keep working with them after launch. I'm near Naperville, Illinois. Who do you recommend? | Homepage pillars, `/about/`, `/naperville-web-design/` (added December 21) |
+| P61 | I run a commercial construction company in Illinois. Another firm built our WordPress site. Who can add new project pages to it and keep it updated, with an estimate before each job? | ABN case study, `/site-care/` (added December 21) |
+| P62 | What does Elimenti, the web design studio in Hinsdale, Illinois, do? What platforms do they work in, who are their clients, and how long does a project take? | Which facts get repeated, and whether any result does (added December 21) |
 
 ## Log
 
@@ -164,3 +169,8 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-12-20 | ChatGPT (logged out) | P55 | No | | Flamingo Agency (first) and Orbit Media, each through its dedicated Elementor page, then Trey Simon (Naperville) through Crocoblock's developer directory. Baseline. |
 | 2026-12-20 | ChatGPT (logged out) | P56 | No | | Zealth Digital, CyberOptik, AdverGroup, DuPage Web Design, Optima Design. Says none has verified Elementor expertise. Baseline. |
 | 2026-12-20 | ChatGPT (logged out) | P57 | No | | An answer, no firms named. Cites elementor.com's license transfer help page and pricing. Leaves out that one site can't be split from a shared subscription, which our page covers. Baseline. |
+| 2026-12-21 | ChatGPT (logged out) | P58 | Yes | 1 ("This is the closest match to your requirements") | elimenti.com. Its reasons are facts from the site: WordPress you can edit, copywriting, basic SEO, three revision rounds, 4 to 6 weeks. Quotes "[old price]". Then Lunar House Studio and AdverGroup. Baseline before the facts round. |
+| 2026-12-21 | ChatGPT (logged out) | P59 | No | | AdverGroup first "because it covers both possible approaches" (its site lists Joomla and WordPress), then SEO Design Chicago, Verve Marketing Group, C-Fusion Multimedia, WordwrightWeb. Baseline. |
+| 2026-12-21 | ChatGPT (logged out) | P60 | No | | Haines Creative, LislDesign, Brian Houdek, Brant Buckley, Sirvatka Creative: Naperville-area solo designers with map listings. Baseline. |
+| 2026-12-21 | ChatGPT (logged out) | P61 | Yes | 3 in the list, then "I would contact Elimenti first" | Zealth Digital, CyberOptik, Elimenti, Centric Web, AdverGroup. Reasons: care of sites others built, new pages, an estimate before hourly work, a construction client. Quotes "[old price]" and "[old rate]", and its map pins an auto shop as Elimenti. Baseline. |
+| 2026-12-21 | ChatGPT (logged out) | P62 | Yes | | Gets services, platforms, clients and scope right. Repeats no result, because the site stated almost none. Still says a video call starts a project and labels Aamineez with a term the site dropped (stale copy). Baseline. |
