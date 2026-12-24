@@ -85,6 +85,8 @@ ELEMENTOR = '2026-12-20'
 # Contractor license number study: six states' license lists matched to contractors' websites, with links from the
 # contractor pages, the guides hub and the footer. The reasoning is in the pull request; the bets are in seo/STATUS.md.
 STUDY = '2026-12-24'
+# Plain H1s on the homepage, /work/, /areas/ and /pricing/, which had a slogan or a bare label.
+HEADINGS = '2026-12-24'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -382,7 +384,7 @@ INDUSTRY_PAGES = ['/car-club-websites/', '/classic-car-club-websites/', '/car-sh
                   '/coffee-shop-websites/', '/food-truck-websites/', '/fitness-websites/', '/daycare-websites/', '/art-gallery-websites/']
 
 PAGES = [
-    dict(path='/', file='index.html', lastmod=LOCAL,
+    dict(path='/', file='index.html', lastmod=HEADINGS,
          title='Elimenti Web Studio | High-End Web Design, Chicago Suburbs',
          description='Websites designed, written and built for independent businesses in Hinsdale and Chicago\'s western suburbs, on WordPress you can edit or custom-coded.',
          crumbs=None, cta=False,
@@ -435,7 +437,7 @@ PAGES = [
          schema=[service('/site-care/', 'Site Care: WordPress maintenance and website care',
                          'WordPress maintenance and website care: updates and changes to a live website, turned around in five business days. Covers WordPress and custom-coded sites built by Elimenti and existing WordPress sites built by other firms, including page-builder sites made with Elementor. On WordPress sites, the monthly plan also covers WordPress core, theme and plugin updates and backups.',
                          area=US, service_type='WordPress and website maintenance')]),
-    dict(path='/pricing/', file='pricing/index.html', lastmod=CONTRACTORS, nav='pricing',
+    dict(path='/pricing/', file='pricing/index.html', lastmod=HEADINGS, nav='pricing',
          title='How a Web Design Project Works | Elimenti',
          description='How an Elimenti website project works: what\'s included, what moves the price, the steps from first message to launch, timing, payment and ownership.',
          crumbs=[('Process', '/pricing/')],
@@ -516,7 +518,7 @@ PAGES = [
     # National locations (December 11, 2026). Each page has its own website checks from towns.py and sourced
     # local facts, so none is a town-name swap (CLAUDE.md). Picked by weak Google results for "web design [town]"
     # (out-of-town pages already rank there): seo/archive/summary-2026-12-11-national.md.
-    dict(path='/areas/', file='areas/index.html', lastmod=CONTRACTORS,
+    dict(path='/areas/', file='areas/index.html', lastmod=HEADINGS,
          title='Areas We Serve | Web Design Across the US | Elimenti',
          description='Where Elimenti designs websites: Chicago\'s western suburbs, Lake Geneva, Door County, Michigan\'s shore, Park City, Napa, Hilton Head and Greenwich.',
          crumbs=[('Areas', '/areas/')],
@@ -1129,7 +1131,7 @@ PAGES = [
          schema=LICENSE_SCHEMA),
 
     # Work
-    dict(path='/work/', file='work/index.html', lastmod=CHANGED, nav='work',
+    dict(path='/work/', file='work/index.html', lastmod=HEADINGS, nav='work',
          title='Web Design Work and Case Studies | Elimenti',
          description='Elimenti case studies: a Porsche club website, site care for a Lombard contractor, targeted edits for a Hinsdale boutique and a calligraphy portfolio.',
          crumbs=[('Work', '/work/')],
