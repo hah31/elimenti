@@ -125,6 +125,7 @@ Each bet is judged on its date, not before.
 | At-a-glance block at the top of `/about/` | Dec 20 | Jan 17–24 | ChatGPT stops quoting old prices for P48 and P49; Copilot keeps citing `/about/` | P48 and P49 quote old prices |
 | Contractor license number study | Dec 24 | Jan 7 (indexed), then Feb 12 (links and coverage) | 3 new sites linking to it, at least one a trade or business outlet; ChatGPT cites it for P64 | Live. Baseline: 3 linking sites for the whole domain; P63 to P67 don't mention Elimenti |
 | Facts round: results and project facts on the homepage, results on `/work/`, Joomla on the homepage, `/faq/` and `/website-redesign/` | Dec 21 | Jan 18–25 | ChatGPT keeps Elimenti first for P58 and P61, names it for P59, and repeats a client result for P62 | P58 1st, P61 recommended first, P59 and P60 absent, P62 repeats no result |
+| Plain H1s on the homepage, `/work/`, `/areas/` and `/pricing/` (they were slogans or labels). The homepage and `/work/` changed inside the facts round's window, so read that bet with it in mind | Dec 24 | Jan 18–25 | No ranking bet on its own: Google reads the new H1s, and none of the four pages loses position | Live |
 | "Elimenti Web Studio" site name (WebSite schema, homepage title, og:site_name) | Dec 20 | Jan 10 | Google shows "Elimenti Web Studio" above elimenti.com results, and the brand search stops mixing in Elementi | Shows "Elimenti" |
 | Hinsdale and Oak Brook pages | Ongoing | Feb 8 | Top 10 on average for "web design hinsdale" and "web design oak brook" | 28.8 and 38.0 (7 days); #7 for both in a live check |
 
@@ -185,8 +186,8 @@ Checked and set aside: our own 50-state table of license advertising rules (Laze
 
 Newest first, one line each. Keep five.
 
+- **Dec 24 (H1 check):** headings on all 91 sitemap pages read; four vague H1s made plain; a light H2/H3 suggestion added to `CLAUDE.md`. The H2 "How pricing works" is on 34 pages: name the trade when a page is next edited.
 - **Dec 24 (contractor study round):** `/research/contractor-license-number-study/` with a CSV and chart to reuse, linked from the footer, guides hub and four contractor pages; ten pitch drafts for Hashim; ChatGPT P63 to P67 and three Google searches as baselines; 34 keyword rows.
 - **Dec 21 (facts round):** homepage results and project facts, results on `/work/` and two case studies, Joomla builds and moves stated, "most projects launch" reworded as a plan on the core pages; nine homepages audited for facts; ChatGPT P58 to P62 and seven Google searches as baselines.
 - **Dec 20 (Elementor round):** `/elementor-developer/`, linked from the footer and eleven pages; 25 Elementor keyword lookups, five live Google searches, and ChatGPT P40 and P54 to P57 as baselines.
 - **Dec 20 (competitor round):** teardown of every result above Elimenti on both town searches and of Olive Street and Chris Depa (links, reviews, domain age, AI Mode); `off-site-kit-v3.md`; price sweep finished; Search Console manual actions clean. No page changed.
-- **Dec 20 (PR #75):** `/financial-advisor-websites/` with the SEC and FINRA rules linked; dated at-a-glance block moved to the top of `/about/`; "Elimenti Web Studio" as the site name; Oak Brook and Hinsdale links; price sweep of the site, repo, listings and AI answers; Bing sitemap confirmed fixed.
