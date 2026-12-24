@@ -195,7 +195,45 @@
    "performance_90_plus": 1.6,
    "phone_not_tappable_of_shown": 19.0,
    "copyright_two_plus_years_old_of_found": 7.0,
-   "wordpress_share": 44.8
+   "wordpress_share": 44.8,
+   "platforms": {
+    "WordPress": {
+     "n": 26,
+     "performance_90_plus_count": 0
+    },
+    "No builder detected": {
+     "n": 9,
+     "performance_90_plus_count": 1
+    },
+    "Squarespace": {
+     "n": 9,
+     "performance_90_plus_count": 0
+    },
+    "Shopify": {
+     "n": 5,
+     "performance_90_plus_count": 0
+    },
+    "Wix": {
+     "n": 2,
+     "performance_90_plus_count": 0
+    },
+    "Showit": {
+     "n": 2,
+     "performance_90_plus_count": 0
+    },
+    "GoDaddy Website Builder": {
+     "n": 2,
+     "performance_90_plus_count": 0
+    },
+    "Weebly": {
+     "n": 2,
+     "performance_90_plus_count": 0
+    },
+    "Webflow": {
+     "n": 1,
+     "performance_90_plus_count": 0
+    }
+   }
   },
   "Oak Brook and Oakbrook Terrace": {
    "sites": 62,
@@ -205,7 +243,45 @@
    "performance_90_plus": 0.0,
    "phone_not_tappable_of_shown": 18.9,
    "copyright_two_plus_years_old_of_found": 6.7,
-   "wordpress_share": 52.1
+   "wordpress_share": 52.1,
+   "platforms": {
+    "WordPress": {
+     "n": 25,
+     "performance_90_plus_count": 0
+    },
+    "No builder detected": {
+     "n": 10,
+     "performance_90_plus_count": 0
+    },
+    "Duda": {
+     "n": 3,
+     "performance_90_plus_count": 0
+    },
+    "GoDaddy Website Builder": {
+     "n": 3,
+     "performance_90_plus_count": 0
+    },
+    "Shopify": {
+     "n": 2,
+     "performance_90_plus_count": 0
+    },
+    "Wix": {
+     "n": 2,
+     "performance_90_plus_count": 0
+    },
+    "Squarespace": {
+     "n": 1,
+     "performance_90_plus_count": 0
+    },
+    "Hibu or other hosted builder": {
+     "n": 1,
+     "performance_90_plus_count": 0
+    },
+    "Webflow": {
+     "n": 1,
+     "performance_90_plus_count": 0
+    }
+   }
   },
   "Neighboring suburbs": {
    "sites": 20,
@@ -215,7 +291,33 @@
    "performance_90_plus": 5.6,
    "phone_not_tappable_of_shown": 20.0,
    "copyright_two_plus_years_old_of_found": 16.7,
-   "wordpress_share": 56.2
+   "wordpress_share": 56.2,
+   "platforms": {
+    "WordPress": {
+     "n": 9,
+     "performance_90_plus_count": 1
+    },
+    "No builder detected": {
+     "n": 2,
+     "performance_90_plus_count": 0
+    },
+    "Wix": {
+     "n": 2,
+     "performance_90_plus_count": 0
+    },
+    "Weebly": {
+     "n": 1,
+     "performance_90_plus_count": 0
+    },
+    "Shopify": {
+     "n": 1,
+     "performance_90_plus_count": 0
+    },
+    "HubSpot CMS": {
+     "n": 1,
+     "performance_90_plus_count": 0
+    }
+   }
   }
  },
  "by_sector": {

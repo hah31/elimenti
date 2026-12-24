@@ -86,6 +86,9 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P65 | Can a California contractor advertise as licensed, bonded and insured? | The study's "Licensed, bonded and insured" section (added December 24) |
 | P66 | I run a roofing company in Illinois. Who should build our website? | Contractor pages, for a trade the study covers (added December 24) |
 | P67 | What are the best statistics on contractor websites in 2026, with sources? | Whether the study gets cited (added December 24) |
+| P68 | Who can help me fix my small business's Squarespace website? I'm in the western suburbs of Chicago and I'd like someone local I can call or meet. | `/squarespace-designer-chicago/` (added December 24) |
+| P69 | Who's a good Squarespace web designer in Chicago for a small business? | `/squarespace-designer-chicago/` (added December 24) |
+| P70 | Who does WordPress web design in Hinsdale, IL? I run a small shop downtown. | `/hinsdale-web-design/`, retitled for WordPress (added December 24) |
 
 ## Log
 
@@ -184,3 +187,6 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-12-24 | ChatGPT (logged out) | P65 | No | | "No", citing section 7027.4, the CSLB law book and the CSLB advertising guide. Correct. Baseline. |
 | 2026-12-24 | ChatGPT (logged out) | P66 | No | | Web Ascent (Sugar Grove) "my first call", RoofWebs, Roofing REV Marketing (South Elgin), AdverGroup and MP Digital (Oak Brook). Advises a roofing or home-service specialist over a general agency. Baseline. |
 | 2026-12-24 | ChatGPT (logged out) | P67 | No | | Debut Marketing's conversion study first, then BrightLocal, Google, Invoca, CallRail, Superior Marketing. No license number figure. Baseline. |
+| 2026-12-24 | ChatGPT (DataForSEO, US) | P68 | No | | Artisan Launchpad (Westmont) "my first choice", for Squarespace redesigns described in its Clutch reviews, then Chris Depa, Web Trax Studio (Oak Park) and AdverGroup, which it says doesn't list Squarespace. Baseline before the Squarespace page. |
+| 2026-12-24 | ChatGPT (DataForSEO, US) | P69 | No | | Week of the Website, JC Web Studio, Techzo (Skokie), Chandra Web Design. Cites DesignRush and the designers' own Squarespace pages. Baseline before the Squarespace page. |
+| 2026-12-24 | ChatGPT (DataForSEO, US) | P70 | Yes | 1 | elimenti.com/hinsdale-web-design/. Then CyberOptik, Hinsdale Web Design (cited from the Hinsdale Chamber's member list) and AdverGroup. Quotes "[old price]". Baseline before the Hinsdale page was pointed at WordPress. |

@@ -4,6 +4,8 @@ Paste-ready. Use with `off-site-kit.md` (v1: Business Profile, directories, revi
 
 ## Why off-site
 
+**Update, December 24, 2026:** a check across 16 suburbs suggests this section is half right. Pages built for the exact town, above all homepages, ranked above the rest whether or not they had more links; links went with the order among those pages. It's one day's results and a correlation. The numbers are in `seo/STATUS.md`, and the steps below still hold.
+
 On both "web design hinsdale il" and "web design oak brook il", Elimenti is #7 with a town page of about 1,460 to 1,490 words. The competing town pages run 750 to 1,680 words, several are one template with the town swapped, and AdverGroup ranks with its homepage (about 3,000 words). Length and local detail aren't what the sites above have and Elimenti lacks. What they have:
 
 | Site | Ranks on | Referring domains (Bing) | Domain registered | Google reviews |

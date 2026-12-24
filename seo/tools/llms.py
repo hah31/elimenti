@@ -56,7 +56,8 @@ def indexable():
 
 
 def name(p):
-    return p['title'].split(' | ')[0]
+    # The homepage's title leads with a search phrase (December 24, 2026); here it goes by the site's name.
+    return build.WEBSITE['name'] if p['path'] == '/' else p['title'].split(' | ')[0]
 
 
 def line(path, title, desc):
@@ -76,8 +77,8 @@ def render():
         '',
         '- Every project is scoped individually. The exact price and timeline come in a written proposal before any work starts.',
         '- Site Care: WordPress maintenance and website care, on a monthly plan or hourly edits, with a five-business-day turnaround. It covers sites Elimenti builds and existing WordPress sites built by others, including Elementor sites.',
-        '- Project types: new websites, redesigns, moves to WordPress from Wix, Squarespace and Joomla, takeovers of WordPress sites another firm built, project portfolios, event pages and one-page portfolios.',
-        '- Platforms: WordPress (including Elementor), custom-coded HTML, CSS and JavaScript, and Joomla for organizations that want to stay on it.',
+        '- Project types: new websites, redesigns, moves to WordPress from Wix, Squarespace and Joomla, takeovers of WordPress sites another firm built, fixes and redesigns of Squarespace sites, project portfolios, event pages and one-page portfolios.',
+        '- Platforms: WordPress (including Elementor) and custom-coded HTML, CSS and JavaScript, plus Squarespace and Joomla for owners who want to stay on them.',
         '- Timeline: a reply within one business day, a written proposal usually within a week of the first conversation, and launch planned for four to six weeks after kickoff.',
         '- Client work, with exact scope: full builds for 1 of 1 Car Club and Aamineez Art; targeted edits to Burdi Clothing\'s existing site; ongoing care of ABN Construction Group\'s WordPress site.',
         '- Results, checked December 21, 2026: the pages made for Burdi Clothing are the first web results on Google for "father\'s day car show hinsdale" and "toys for tots car show hinsdale", and ABN Construction Group\'s Kia of McHenry page is first for "kia of mchenry construction contractor". Details: https://elimenti.com/work/#results',

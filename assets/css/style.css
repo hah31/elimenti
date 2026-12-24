@@ -1249,6 +1249,7 @@ strong {
 .prose p + p,
 .prose p + ul,
 .prose ul + p,
+.prose p + .glance,
 .prose p + .actions,
 .prose ul + .actions,
 .prose dl + p {
