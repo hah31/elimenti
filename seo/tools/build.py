@@ -82,6 +82,9 @@ LOCAL = '2026-12-20'
 # Elementor pass: a page for Elementor developer searches and takeovers of Elementor sites, linked from the footer and
 # the WordPress, care and takeover pages. The reasoning is in the pull request; the bets are in seo/STATUS.md.
 ELEMENTOR = '2026-12-20'
+# Contractor license number study: six states' license lists matched to contractors' websites, with links from the
+# contractor pages, the guides hub and the footer. The reasoning is in the pull request; the bets are in seo/STATUS.md.
+STUDY = '2026-12-24'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -330,6 +333,37 @@ RESEARCH_SCHEMA = [
     },
 ]
 
+LICENSE_PATH = '/research/contractor-license-number-study/'
+LICENSE_SCHEMA = [
+    article(LICENSE_PATH, 'We checked 10,000 contractor websites for a license number',
+            'Websites of contractors with active licenses in California, Florida, Illinois, Oregon, Texas and Washington, matched to each state\'s own license list and read for the license number, by state, trade and license age.',
+            STUDY),
+    {
+        '@type': 'Dataset',
+        '@id': f'{SITE}{LICENSE_PATH}#dataset',
+        'name': 'License numbers on contractors\' websites in six states, 2026',
+        'description': ('Aggregate results from reading the websites of contractors with active licenses in California, Florida, Illinois '
+                        '(roofing), Oregon, Texas (air conditioning and electrical) and Washington on December 24, 2026. Licenses come '
+                        'from each state\'s public list and were matched to open map listings. The download gives the share of websites '
+                        'that show no license number by state, trade and license age, plus website platforms and homepage basics. '
+                        'Businesses are not named; the download contains totals only.'),
+        'url': f'{SITE}{LICENSE_PATH}',
+        'creator': DATASET_ORG,
+        'publisher': DATASET_ORG,
+        'license': 'https://creativecommons.org/licenses/by/4.0/',
+        'isAccessibleForFree': True,
+        'datePublished': STUDY,
+        'temporalCoverage': '2026-12-24',
+        'spatialCoverage': [{'@type': 'State', 'name': n} for n in ('California', 'Florida', 'Illinois', 'Oregon', 'Texas', 'Washington')],
+        'keywords': ['contractor license number', 'contractor websites', 'contractor advertising rules', 'roofing', 'HVAC', 'electricians'],
+        'measurementTechnique': 'State license lists matched to open map listings; homepage and up to six more pages read per site; a random subset checked in a browser with text recognition',
+        'variableMeasured': ['Share of websites with no license number', 'Share showing the firm\'s own current number',
+                             'Share using the word bonded', 'Listed website addresses with no working domain', 'Website platform',
+                             'Phone number tappable', 'Copyright year'],
+        'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv',
+                          'contentUrl': f'{SITE}{LICENSE_PATH}contractor-license-study-2026.csv'}],
+    },
+]
 
 
 # ---------------------------------------------------------------------------
@@ -787,7 +821,7 @@ PAGES = [
                          audience='Art galleries')]),
 
     # Guides
-    dict(path='/guides/', file='guides/index.html', lastmod=SALONS,
+    dict(path='/guides/', file='guides/index.html', lastmod=STUDY,
          title='Website Guides for Business Owners | Elimenti',
          description='Plain-English website guides for independent business owners, grouped by question: cost, timing, platforms, hiring, redesigns and local search.',
          crumbs=[('Guides', '/guides/')],
@@ -801,7 +835,7 @@ PAGES = [
                       '/guides/local-seo-for-boutiques/', '/guides/car-club-website-examples/',
                       '/guides/car-club-website-builders/', '/guides/car-show-website-examples/', '/guides/construction-company-website-examples/',
                       '/guides/landscaping-website-examples/', '/guides/catering-website-examples/', '/guides/food-truck-website-examples/', '/guides/salon-website-examples/',
-                      '/research/western-suburbs-website-report-2026/')]}]),
+                      '/research/western-suburbs-website-report-2026/', LICENSE_PATH)]}]),
     dict(path='/guides/website-cost-western-suburbs/', file='guides/website-cost-western-suburbs/index.html', lastmod=LANDSCAPERS, og_type='article',
          title='Web Design Cost in Chicago: 2026 Website Prices | Elimenti',
          description='What web design costs in Chicago in 2026: builder plans, agency quotes and upkeep, each price with its source, and what to ask before you hire.',
@@ -1088,6 +1122,11 @@ PAGES = [
          description='We checked 150 independent business websites from the Hinsdale and Oak Brook chambers on a phone. Speed, phone links, HTTPS and platforms, in aggregate.',
          crumbs=[('Research', '/research/western-suburbs-website-report-2026/')],
          schema=RESEARCH_SCHEMA),
+    dict(path=LICENSE_PATH, file='research/contractor-license-number-study/index.html', lastmod=STUDY, og_type='article',
+         title='Contractor License Numbers on Websites: 10,000 Sites Checked',
+         description='We matched contractors\' websites in six states to license records and looked for the number. Results by state and trade, and what each state asks for.',
+         crumbs=[('Contractor license study', LICENSE_PATH)],
+         schema=LICENSE_SCHEMA),
 
     # Work
     dict(path='/work/', file='work/index.html', lastmod=CHANGED, nav='work',
@@ -1206,6 +1245,7 @@ CTA_NOUN = {
     '/guides/car-show-website-examples/': 'your show', '/guides/construction-company-website-examples/': 'your company',
     '/guides/landscaping-website-examples/': 'your company', '/guides/catering-website-examples/': 'your catering business', '/guides/food-truck-website-examples/': 'your truck',
     '/guides/local-seo-for-boutiques/': 'your boutique', '/guides/med-spa-website-cost/': 'your med spa',
+    '/research/contractor-license-number-study/': 'your company',
 }
 CTA_TEXT = 'A few lines is enough. Hashim replies within one business day, and the proposal is free.'
 CTA_OVERRIDES = {
@@ -1236,7 +1276,8 @@ FOOTER_GROUPS = [
                ('/la-grange-web-design/', 'La Grange'), ('/western-springs-web-design/', 'Western Springs'),
                ('/areas/', 'All areas')]),
     ('Studio', [('/about/', 'About'), ('/faq/', 'FAQ'), ('/guides/', 'Guides'),
-                ('/research/western-suburbs-website-report-2026/', 'Website report 2026'), ('/contact/', 'Contact')]),
+                ('/research/western-suburbs-website-report-2026/', 'Website report 2026'), (LICENSE_PATH, 'Contractor license study'),
+                ('/contact/', 'Contact')]),
 ]
 
 # ---------------------------------------------------------------------------

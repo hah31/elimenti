@@ -81,6 +81,11 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P60 | I'd rather hire one person than an agency to design, write and build my company's website, and keep working with them after launch. I'm near Naperville, Illinois. Who do you recommend? | Homepage pillars, `/about/`, `/naperville-web-design/` (added December 21) |
 | P61 | I run a commercial construction company in Illinois. Another firm built our WordPress site. Who can add new project pages to it and keep it updated, with an estimate before each job? | ABN case study, `/site-care/` (added December 21) |
 | P62 | What does Elimenti, the web design studio in Hinsdale, Illinois, do? What platforms do they work in, who are their clients, and how long does a project take? | Which facts get repeated, and whether any result does (added December 21) |
+| P63 | Does a contractor's license number have to be on their website? | `/research/contractor-license-number-study/`, `/construction-company-websites/#license-numbers` (added December 24) |
+| P64 | What percentage of contractor websites show a license number? | Whether the study gets cited (added December 24) |
+| P65 | Can a California contractor advertise as licensed, bonded and insured? | The study's "Licensed, bonded and insured" section (added December 24) |
+| P66 | I run a roofing company in Illinois. Who should build our website? | Contractor pages, for a trade the study covers (added December 24) |
+| P67 | What are the best statistics on contractor websites in 2026, with sources? | Whether the study gets cited (added December 24) |
 
 ## Log
 
@@ -174,3 +179,8 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-12-21 | ChatGPT (logged out) | P60 | No | | Haines Creative, LislDesign, Brian Houdek, Brant Buckley, Sirvatka Creative: Naperville-area solo designers with map listings. Baseline. |
 | 2026-12-21 | ChatGPT (logged out) | P61 | Yes | 3 in the list, then "I would contact Elimenti first" | Zealth Digital, CyberOptik, Elimenti, Centric Web, AdverGroup. Reasons: care of sites others built, new pages, an estimate before hourly work, a construction client. Quotes "[old price]" and "[old rate]", and its map pins an auto shop as Elimenti. Baseline. |
 | 2026-12-21 | ChatGPT (logged out) | P62 | Yes | | Gets services, platforms, clients and scope right. Repeats no result, because the site stated almost none. Still says a video call starts a project and labels Aamineez with a term the site dropped (stale copy). Baseline. |
+| 2026-12-24 | ChatGPT (logged out) | P63 | No | | "It depends on the state." Answers for Illinois: roofers yes, citing the General Assembly; plumbers yes, citing SaySites. Baseline before the contractor license study. |
+| 2026-12-24 | ChatGPT (logged out) | P64 | No | | "Approximately 20–30%", from Advai (2,077 sites, 25%), Polayads (165, 30%), EC&M on Lobus (179, 21%) and EightySix Digital (564, 27%). Suggests 25% as a benchmark and calls it an estimate from website studies. Baseline. |
+| 2026-12-24 | ChatGPT (logged out) | P65 | No | | "No", citing section 7027.4, the CSLB law book and the CSLB advertising guide. Correct. Baseline. |
+| 2026-12-24 | ChatGPT (logged out) | P66 | No | | Web Ascent (Sugar Grove) "my first call", RoofWebs, Roofing REV Marketing (South Elgin), AdverGroup and MP Digital (Oak Brook). Advises a roofing or home-service specialist over a general agency. Baseline. |
+| 2026-12-24 | ChatGPT (logged out) | P67 | No | | Debut Marketing's conversion study first, then BrightLocal, Google, Invoca, CallRail, Superior Marketing. No license number figure. Baseline. |

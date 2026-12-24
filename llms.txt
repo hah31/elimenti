@@ -119,6 +119,7 @@ Key facts:
 ## Research
 
 - [Western Suburbs Website Report 2026](https://elimenti.com/research/western-suburbs-website-report-2026/): We checked 150 independent business websites from the Hinsdale and Oak Brook chambers on a phone. Speed, phone links, HTTPS and platforms, in aggregate.
+- [Contractor License Numbers on Websites: 10,000 Sites Checked](https://elimenti.com/research/contractor-license-number-study/): We matched contractors' websites in six states to license records and looked for the number. Results by state and trade, and what each state asks for.
 
 ## Studio
 
@@ -132,3 +133,4 @@ Key facts:
 - [Terms of Service](https://elimenti.com/terms/): The terms for using elimenti.com, the site of Elimenti, a Hinsdale web design studio. Client projects are governed by their own signed agreement.
 - [The western suburbs website report, 2026 (PDF)](https://elimenti.com/research/western-suburbs-website-report-2026/western-suburbs-website-report-2026.pdf): The research report as a printable PDF.
 - [Study findings (CSV)](https://elimenti.com/research/western-suburbs-website-report-2026/western-suburbs-2026-findings.csv): Aggregate figures from the research report. No business is named.
+- [Contractor license number study (CSV)](https://elimenti.com/research/contractor-license-number-study/contractor-license-study-2026.csv): Share of licensed contractors' websites that show no license number, by state, trade and license age. No business is named.

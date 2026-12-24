@@ -319,6 +319,7 @@ main = f'''<main id="main">
                 <h2>Press and reuse</h2>
                 <p>Anyone can cite, quote or republish these findings, as long as they credit Elimenti and link to this page. They&#x27;re published under the Creative Commons Attribution 4.0 license. Suggested credit: &quot;Elimenti, Western Suburbs Website Report 2026.&quot;</p>
                 <p>Questions about the data or the method go to <a class="text-link" href="mailto:hello@elimenti.com">hello@elimenti.com</a>.</p>
+                <p>Our second study looks at contractors in six states: <a class="text-link" href="/research/contractor-license-number-study/">10,000 contractor websites, checked for a license number</a>.</p>
             </section>
 
             <section>

@@ -18,7 +18,7 @@ This repository is public, and so is the `elimenti.pages.dev` copy of it. The br
 | `western-suburbs-2026-sites.csv` | One row per sampled site, pseudonymous (columns below). |
 | `western-suburbs-2026-summary.json` | Every aggregate the report quotes. Each number on the report page, the guides and the town pages comes from this file. |
 
-Four other files sit here. `us-towns-2026-summary.json` holds the town pages' website checks. `contractor-homepages-2026-12-15.json`, `landscaper-homepages-2026-12-16.json` and `caterer-homepages-2026-12-16.json` hold the totals behind the tables in the three example guides (totals only, for the same reason: no per-site rows).
+Other files sit here. `contractor-licenses-2026-summary.json` is the contractor license number study (its own section below). `us-towns-2026-summary.json` holds the town pages' website checks. `contractor-homepages-2026-12-15.json`, `landscaper-homepages-2026-12-16.json` and `caterer-homepages-2026-12-16.json` hold the totals behind the tables in the three example guides (totals only, for the same reason: no per-site rows).
 
 The aggregate table offered for download on the site is `research/western-suburbs-website-report-2026/western-suburbs-2026-findings.csv`.
 
@@ -84,3 +84,26 @@ python3 seo/tools/research/towns_pages.py
 - Node needs `NODE_PATH` pointing at a global Playwright install in this workspace (`/opt/npm-tools/node_modules`).
 
 `audit_pages.js` needs `NODE_PATH` pointing at a Playwright install. The public Overpass mirrors time out under load; `towns.py` retries.
+
+## Contractor license number study, 2026 (`contractor-licenses-2026-summary.json`)
+
+Totals behind `/research/contractor-license-number-study/`. Licenses downloaded December 23 and 24, 2026, websites read December 24, 2026. Totals only: no names, sites, phone numbers or license numbers, and no trade cell under 50 websites. The per-site records and the match between licenses and websites were given privately to the owner and are **never** to be committed.
+
+**Where the licenses come from.** California: CSLB data portal, license master. Florida: DBPR construction and electrical extracts. Illinois: data.illinois.gov `pzzh-kp68`, roofing contractors. Oregon: data.oregon.gov `g77e-6bhs`. Texas: TDLR air conditioning and electrical contractor lists. Washington: data.wa.gov `m8qx-ubtq`. Active licenses only. Listings: Overture Maps places, release 2026-12-16.0.
+
+| Key | Meaning |
+|---|---|
+| `states.XX.frame` | Matched websites, then what was set aside (chains and shared sites, other lines of business), what was in scope and how many were drawn |
+| `websites_used` | Read, and showing the firm's phone number, or its town or ZIP code together with its name, so the site is very likely the firm's own |
+| `own_number`, `other_number`, `no_number_in_text` | The firm's current number; a license-style number that isn't it; neither |
+| `browser_check` | No-number sites opened at random in a real browser with text recognition on the screenshots, and how many had a number after all |
+| `no_number_estimate_pct`, `margin` | `no_number_in_text` lowered by the state's browser-check rate, with a 95% margin that covers both samples. This is the figure the page uses |
+| Percentages | Stored to three decimals so the page rounds each one once, from the exact counts. The CSV gives one decimal, so 29.5 there can be 29% on the page (29.486) |
+| `all.no_number_estimate_weighted_pct` | The six states' figures weighted by each state's `in_scope` count. Quote this one for all six together, not the pooled `all.no_number_estimate_pct` |
+| `says_licensed_no_number_pct` | Sites that say "licensed" with no number, lowered the same way |
+| `says_bonded` | Sites using the word "bonded" anywhere. A count of the word, not of violations |
+| `trades`, `license_age` | Same estimate by trade and by years since the license was first issued (California, Oregon and Washington publish the date for every license) |
+| `addresses` | What was at each listed website address, before any site was left out. "Gone" means no DNS record on two public resolvers |
+| `platforms`, `basics` | Read from the homepage's code, for the websites used |
+
+The scripts are in `seo/tools/research/licenses/`, in this order: `frame_phone.py` and `frame_name.py` (match licenses to listings), `sample.py`, `crawl.py`, `retry.py`, `again.py` (sites the first try missed), `merge.py`, `name_on_site.py`, `pick.py`, `browser_check.py`, `ocr.py`, then `summary.py`. The Overture extracts, the license downloads, and two short lists of matches judged by eye aren't in the repo. They read and write a private work folder named in `LICENSE_STUDY_DIR`. After a new summary: `license_study_page.py` (page and CSV), `license_study_chart.js` (the PNG), then `build.py`.
