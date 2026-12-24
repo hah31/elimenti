@@ -50,9 +50,9 @@ Hashim asked for an honest test of this file's old line that links, not content,
 
 - **Pages built for the exact town rank first.** A page with the town and "web design" in its title ranks above one without 84% of the time, and 81% of the time even when it has fewer links.
 - **Among those pages, links go with rank.** The site with more followed linking domains is higher 66% of the time, and ten times the links goes with about 2.3 times the odds. It isn't a gate: with the same two links, Elimenti is #2 for Western Springs, #4 for La Grange, #9 for Lombard, #12 for Oak Brook, #16 for Hinsdale and #19 for Downers Grove. hinsdalewebdesign.com is #1 for Hinsdale with about five real ones, one of them its Hinsdale Chamber listing.
-- **More words showed no benefit.** Page length, how often the town is named and how often "web design" appears showed nothing. A title that starts with the phrase did. Service markup, reviews and FAQ markup go with higher positions, but that's a pattern, not proof.
+- **More words showed no benefit.** Page length, how often the town is named and how often "web design" appears showed nothing. A title that starts with the phrase did, and a town in the H1 didn't, so the homepage keeps the H1 Hashim approved the same day ("High-end web design for independent businesses"). Service markup, reviews and FAQ markup go with higher positions, but that's a pattern, not proof.
 - **Homepages did better than inner pages.** Homepages that name the town in the title were in the top 5 in 5 of 6 cases. Inner town pages with similar links were in 19 of 68. Where one site showed both for the same search, the homepage was higher all five times.
-- **So the homepage now takes "web design hinsdale"** (title, first line and footer link), and `/hinsdale-web-design/` takes "wordpress web design hinsdale il", where the only pages above it in Hashim's browser are Yelp and a page of generic town text. `/oak-brook-web-design/` was left alone as the comparison.
+- **So the homepage now takes "web design hinsdale"** (title, opening paragraph and footer link), and `/hinsdale-web-design/` takes "wordpress web design hinsdale il", where the only pages above it in Hashim's browser are Yelp and a page of generic town text. `/oak-brook-web-design/` was left alone as the comparison.
 - **Size of the prize:** "web design hinsdale" gets about 10 searches a month in the Chicago metro. "web designer near me" gets 1,600, and from Hinsdale it also shows homepages and the map, not town pages. That's the bigger reason to give Google a homepage that says where Elimenti is.
 
 **Where it stands** (December 24, before the change):
@@ -110,7 +110,7 @@ The 90-day plan Hashim approved on December 15, 2026 (Claude Doc "Elimenti natio
 3. Lift the pages that are close to page 1.
 4. Make the site read as national.
 
-**One change on December 24:** the homepage's title now names Hinsdale instead of "Chicago Suburbs", which pulls against point 4. The data is above, the homepage had 57 impressions and no clicks in three months to lose, and its first paragraph still says "across the US". It's a test with an end date, and one line in `build.py` undoes it.
+**One change on December 24:** the homepage's title now names Hinsdale instead of "Chicago Suburbs", which pulls against point 4. The data is above, the homepage had 57 impressions and no clicks in three months to lose, its H1 names no place, and its opening paragraph still says "across the US". It's a test with an end date, and one line in `build.py` undoes it.
 
 **Hashim's calls** (memory is the source if this file disagrees):
 
@@ -129,7 +129,7 @@ Each bet is judged on its date, not before.
 
 | Bet | Live since | Judge on | Pass if | Now |
 |---|---|---|---|---|
-| **Homepage for "web design hinsdale"** (title, first line, footer link) | Dec 24 | Jan 17–24 early look, Feb 8 | Page 1 in Hashim's browser and top 10 in DataForSEO from Hinsdale; the goal is #1. If the homepage hasn't passed the Hinsdale page's old #15 by Feb 8, put the old title back | Not on page 1; #15 |
+| **Homepage for "web design hinsdale"** (title, opening paragraph, footer link) | Dec 24 | Jan 17–24 early look, Feb 8 | Page 1 in Hashim's browser and top 10 in DataForSEO from Hinsdale; the goal is #1. If the homepage hasn't passed the Hinsdale page's old #15 by Feb 8, put the old title back | Not on page 1; #15 |
 | **`/hinsdale-web-design/` for "wordpress web design hinsdale il"** | Dec 24 | Jan 17–24 early look, Feb 8 | #1 in Hashim's browser | #3; #7 in DataForSEO |
 | **`/oak-brook-web-design/`, unchanged** (the comparison) | Ongoing | Feb 8 | Top 10 on average for "web design oak brook". If it climbs as much as Hinsdale, the December 24 change isn't what did it | 38.0 on average (7 days, December 20); #7 for "web design oak brook il" that day; #12 in DataForSEO |
 | **`/squarespace-designer-chicago/`** | Dec 24 | Jan 7 (indexed), then Jan 21–28 (positions) | Top 20 for "squarespace web designer chicago", "squarespace designer near me" or "squarespace help chicago"; ChatGPT names Elimenti for P68 | Absent from the top 30 on all; P68 and P69 absent |
@@ -147,6 +147,7 @@ Each bet is judged on its date, not before.
 | At-a-glance block at the top of `/about/` | Dec 20 | Jan 17–24 | ChatGPT stops quoting old prices for P48 and P49; Copilot keeps citing `/about/` | P48, P49 and P70 quote old prices |
 | Contractor license number study | Dec 24 | Jan 7 (indexed), then Feb 12 (links and coverage) | 3 new sites linking to it, at least one a trade or business outlet; ChatGPT cites it for P64 | Live. P63 to P67 don't mention Elimenti |
 | Facts round: results and project facts on the homepage, results on `/work/`, Joomla on the homepage, `/faq/` and `/website-redesign/` | Dec 21 | Jan 18–25 | ChatGPT keeps Elimenti first for P58 and P61, names it for P59, and repeats a client result for P62 | P58 1st, P61 recommended first, P59 and P60 absent, P62 repeats no result |
+| Plain H1s on the homepage, `/work/`, `/areas/` and `/pricing/` (they were slogans or labels). The homepage and `/work/` changed inside the facts round's window, so read that bet with it in mind | Dec 24 | Jan 18–25 | No ranking bet on its own: Google reads the new H1s, and none of the four pages loses position | Live |
 | "Elimenti Web Studio" site name (WebSite schema, homepage title, og:site_name) | Dec 20 | Jan 10 | Google shows "Elimenti Web Studio" above elimenti.com results, and the brand search stops mixing in Elementi | Shows "Elimenti". The name moved from the front of the homepage title to the end on December 24 |
 
 ## Frozen until their check
@@ -226,7 +227,7 @@ Checked and set aside: adding words, town mentions or "web design" to town pages
 Newest first, one line each. Keep five.
 
 - **Dec 24 (Squarespace and Hinsdale round):** `/squarespace-designer-chicago/` with counts from local Squarespace sites, linked from the footer and thirteen pages; the homepage retitled for "web design hinsdale" and the Hinsdale page rewritten for WordPress searches, after a 16-suburb test of links against content; ChatGPT P68 to P70 as baselines; 32 keyword rows.
+- **Dec 24 (H1 check):** headings on all 91 sitemap pages read; four vague H1s made plain; a light H2/H3 suggestion added to `CLAUDE.md`. The H2 "How pricing works" is on 34 pages: name the trade when a page is next edited.
 - **Dec 24 (contractor study round):** `/research/contractor-license-number-study/` with a CSV and chart to reuse, linked from the footer, guides hub and four contractor pages; ten pitch drafts for Hashim; ChatGPT P63 to P67 and three Google searches as baselines; 34 keyword rows.
 - **Dec 21 (facts round):** homepage results and project facts, results on `/work/` and two case studies, Joomla builds and moves stated, "most projects launch" reworded as a plan on the core pages; nine homepages audited for facts; ChatGPT P58 to P62 and seven Google searches as baselines.
 - **Dec 20 (Elementor round):** `/elementor-developer/`, linked from the footer and eleven pages; 25 Elementor keyword lookups, five live Google searches, and ChatGPT P40 and P54 to P57 as baselines.
-- **Dec 20 (competitor round):** teardown of every result above Elimenti on both town searches and of Olive Street and Chris Depa (links, reviews, domain age, AI Mode); `off-site-kit-v3.md`; price sweep finished; Search Console manual actions clean. No page changed.
