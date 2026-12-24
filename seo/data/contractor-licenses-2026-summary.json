@@ -1,0 +1,611 @@
+{
+ "published": "2026-12-24",
+ "license_records": {
+  "CA": "2026-12-23",
+  "FL": "2026-12-24",
+  "IL": "2026-12-23",
+  "OR": "2026-12-23",
+  "TX": "2026-12-23",
+  "WA": "2026-12-24"
+ },
+ "websites_read": "2026-12-24",
+ "listings": "Overture Maps places, release 2026-12-16.0",
+ "states": {
+  "CA": {
+   "frame": {
+    "matched_websites": 31625,
+    "chains_dropped": 357,
+    "other_line_of_business": 7910,
+    "in_scope": 23358,
+    "sampled": 4000
+   },
+   "websites_used": 2528,
+   "own_number": 1599,
+   "other_number": 14,
+   "no_number_in_text": 915,
+   "no_number_in_text_pct": 36.195,
+   "browser_check": {
+    "opened": 151,
+    "number_found": 18
+   },
+   "no_number_estimate_pct": 31.88,
+   "margin": 2.51,
+   "own_on_homepage": 1460,
+   "says_licensed_no_number_pct": 10.94,
+   "says_bonded": 537,
+   "says_bonded_pct": 21.242
+  },
+  "FL": {
+   "frame": {
+    "matched_websites": 12409,
+    "chains_dropped": 133,
+    "other_line_of_business": 1873,
+    "in_scope": 10403,
+    "sampled": 3000
+   },
+   "websites_used": 1934,
+   "own_number": 1186,
+   "other_number": 36,
+   "no_number_in_text": 712,
+   "no_number_in_text_pct": 36.815,
+   "browser_check": {
+    "opened": 142,
+    "number_found": 10
+   },
+   "no_number_estimate_pct": 34.222,
+   "margin": 2.558,
+   "own_on_homepage": 1062,
+   "says_licensed_no_number_pct": 14.66,
+   "says_bonded": 172,
+   "says_bonded_pct": 8.893
+  },
+  "IL": {
+   "frame": {
+    "matched_websites": 1005,
+    "chains_dropped": 25,
+    "other_line_of_business": 63,
+    "in_scope": 917,
+    "sampled": 917
+   },
+   "websites_used": 599,
+   "own_number": 245,
+   "other_number": 8,
+   "no_number_in_text": 346,
+   "no_number_in_text_pct": 57.763,
+   "browser_check": {
+    "opened": 110,
+    "number_found": 0
+   },
+   "no_number_estimate_pct": 57.763,
+   "margin": 4.082,
+   "own_on_homepage": 215,
+   "says_licensed_no_number_pct": 27.379,
+   "says_bonded": 203,
+   "says_bonded_pct": 33.89
+  },
+  "OR": {
+   "frame": {
+    "matched_websites": 4183,
+    "chains_dropped": 94,
+    "other_line_of_business": 1092,
+    "in_scope": 2997,
+    "sampled": 2400
+   },
+   "websites_used": 1646,
+   "own_number": 1079,
+   "other_number": 22,
+   "no_number_in_text": 545,
+   "no_number_in_text_pct": 33.111,
+   "browser_check": {
+    "opened": 134,
+    "number_found": 7
+   },
+   "no_number_estimate_pct": 31.381,
+   "margin": 2.521,
+   "own_on_homepage": 1000,
+   "says_licensed_no_number_pct": 10.71,
+   "says_bonded": 520,
+   "says_bonded_pct": 31.592
+  },
+  "TX": {
+   "frame": {
+    "matched_websites": 3866,
+    "chains_dropped": 70,
+    "other_line_of_business": 522,
+    "in_scope": 3274,
+    "sampled": 2600
+   },
+   "websites_used": 1665,
+   "own_number": 969,
+   "other_number": 40,
+   "no_number_in_text": 656,
+   "no_number_in_text_pct": 39.399,
+   "browser_check": {
+    "opened": 126,
+    "number_found": 8
+   },
+   "no_number_estimate_pct": 36.898,
+   "margin": 2.807,
+   "own_on_homepage": 887,
+   "says_licensed_no_number_pct": 17.549,
+   "says_bonded": 158,
+   "says_bonded_pct": 9.489
+  },
+  "WA": {
+   "frame": {
+    "matched_websites": 8384,
+    "chains_dropped": 204,
+    "other_line_of_business": 2240,
+    "in_scope": 5940,
+    "sampled": 2600
+   },
+   "websites_used": 1782,
+   "own_number": 601,
+   "other_number": 61,
+   "no_number_in_text": 1120,
+   "no_number_in_text_pct": 62.851,
+   "browser_check": {
+    "opened": 118,
+    "number_found": 0
+   },
+   "no_number_estimate_pct": 62.851,
+   "margin": 2.465,
+   "own_on_homepage": 533,
+   "says_licensed_no_number_pct": 21.38,
+   "says_bonded": 568,
+   "says_bonded_pct": 31.874
+  }
+ },
+ "all": {
+  "no_number_estimate_weighted_pct": 37.148,
+  "websites_used": 10154,
+  "own_number": 5679,
+  "other_number": 181,
+  "no_number_in_text": 4294,
+  "no_number_estimate_pct": 40.03,
+  "says_licensed_no_number_pct": 15.497,
+  "own_on_homepage": 5157,
+  "browser_opened": 781
+ },
+ "trades": {
+  "General contracting and remodeling": {
+   "websites": 3596,
+   "no_number_estimate_pct": 44.615,
+   "states": {
+    "CA": {
+     "websites": 948,
+     "no_number_estimate_pct": 33.076
+    },
+    "FL": {
+     "websites": 818,
+     "no_number_estimate_pct": 40.342
+    },
+    "IL": {
+     "websites": 188,
+     "no_number_estimate_pct": 78.191
+    },
+    "OR": {
+     "websites": 712,
+     "no_number_estimate_pct": 32.479
+    },
+    "TX": {
+     "websites": 205,
+     "no_number_estimate_pct": 46.597
+    },
+    "WA": {
+     "websites": 725,
+     "no_number_estimate_pct": 67.172
+    }
+   }
+  },
+  "Heating and cooling": {
+   "websites": 1593,
+   "no_number_estimate_pct": 31.0,
+   "states": {
+    "CA": {
+     "websites": 195,
+     "no_number_estimate_pct": 35.232
+    },
+    "FL": {
+     "websites": 310,
+     "no_number_estimate_pct": 27.587
+    },
+    "OR": {
+     "websites": 136,
+     "no_number_estimate_pct": 25.785
+    },
+    "TX": {
+     "websites": 850,
+     "no_number_estimate_pct": 30.299
+    },
+    "WA": {
+     "websites": 101,
+     "no_number_estimate_pct": 46.535
+    }
+   }
+  },
+  "Electrical": {
+   "websites": 1106,
+   "no_number_estimate_pct": 38.685,
+   "states": {
+    "CA": {
+     "websites": 178,
+     "no_number_estimate_pct": 24.247
+    },
+    "FL": {
+     "websites": 170,
+     "no_number_estimate_pct": 28.434
+    },
+    "OR": {
+     "websites": 96,
+     "no_number_estimate_pct": 28.63
+    },
+    "TX": {
+     "websites": 548,
+     "no_number_estimate_pct": 43.407
+    },
+    "WA": {
+     "websites": 113,
+     "no_number_estimate_pct": 61.947
+    }
+   }
+  },
+  "Roofing": {
+   "websites": 1029,
+   "no_number_estimate_pct": 33.79,
+   "states": {
+    "CA": {
+     "websites": 155,
+     "no_number_estimate_pct": 19.889
+    },
+    "FL": {
+     "websites": 231,
+     "no_number_estimate_pct": 22.535
+    },
+    "IL": {
+     "websites": 390,
+     "no_number_estimate_pct": 46.41
+    },
+    "OR": {
+     "websites": 102,
+     "no_number_estimate_pct": 17.654
+    },
+    "WA": {
+     "websites": 144,
+     "no_number_estimate_pct": 43.75
+    }
+   }
+  },
+  "Other trades": {
+   "websites": 905,
+   "no_number_estimate_pct": 45.565,
+   "states": {
+    "CA": {
+     "websites": 367,
+     "no_number_estimate_pct": 38.4
+    },
+    "FL": {
+     "websites": 186,
+     "no_number_estimate_pct": 34.484
+    },
+    "OR": {
+     "websites": 154,
+     "no_number_estimate_pct": 40.618
+    },
+    "WA": {
+     "websites": 178,
+     "no_number_estimate_pct": 73.034
+    }
+   }
+  },
+  "Plumbing": {
+   "websites": 611,
+   "no_number_estimate_pct": 32.548,
+   "states": {
+    "CA": {
+     "websites": 200,
+     "no_number_estimate_pct": 21.139
+    },
+    "FL": {
+     "websites": 162,
+     "no_number_estimate_pct": 30.986
+    },
+    "OR": {
+     "websites": 90,
+     "no_number_estimate_pct": 29.486
+    },
+    "WA": {
+     "websites": 113,
+     "no_number_estimate_pct": 55.752
+    }
+   }
+  },
+  "Landscaping and tree care": {
+   "websites": 457,
+   "no_number_estimate_pct": 42.325,
+   "states": {
+    "CA": {
+     "websites": 180,
+     "no_number_estimate_pct": 30.338
+    },
+    "OR": {
+     "websites": 94,
+     "no_number_estimate_pct": 27.223
+    },
+    "WA": {
+     "websites": 165,
+     "no_number_estimate_pct": 61.818
+    }
+   }
+  },
+  "Concrete, masonry and excavation": {
+   "websites": 427,
+   "no_number_estimate_pct": 42.533,
+   "states": {
+    "CA": {
+     "websites": 133,
+     "no_number_estimate_pct": 33.113
+    },
+    "OR": {
+     "websites": 134,
+     "no_number_estimate_pct": 31.121
+    },
+    "WA": {
+     "websites": 124,
+     "no_number_estimate_pct": 61.29
+    }
+   }
+  },
+  "Painting": {
+   "websites": 254,
+   "no_number_estimate_pct": 41.425,
+   "states": {
+    "CA": {
+     "websites": 102,
+     "no_number_estimate_pct": 37.132
+    },
+    "OR": {
+     "websites": 79,
+     "no_number_estimate_pct": 34.791
+    },
+    "WA": {
+     "websites": 68,
+     "no_number_estimate_pct": 55.882
+    }
+   }
+  },
+  "Flooring, tile and countertops": {
+   "websites": 176,
+   "no_number_estimate_pct": 56.503,
+   "states": {
+    "CA": {
+     "websites": 70,
+     "no_number_estimate_pct": 42.781
+    },
+    "WA": {
+     "websites": 51,
+     "no_number_estimate_pct": 86.275
+    }
+   }
+  }
+ },
+ "license_age": {
+  "CA": {
+   "Under 5 years": {
+    "websites": 320,
+    "no_number_estimate_pct": 25.323
+   },
+   "5 to 9 years": {
+    "websites": 409,
+    "no_number_estimate_pct": 25.627
+   },
+   "10 to 19 years": {
+    "websites": 639,
+    "no_number_estimate_pct": 31.703
+   },
+   "20 to 29 years": {
+    "websites": 509,
+    "no_number_estimate_pct": 36.512
+   },
+   "30 years or more": {
+    "websites": 651,
+    "no_number_estimate_pct": 35.584
+   }
+  },
+  "OR": {
+   "Under 5 years": {
+    "websites": 284,
+    "no_number_estimate_pct": 26.697
+   },
+   "5 to 9 years": {
+    "websites": 314,
+    "no_number_estimate_pct": 31.089
+   },
+   "10 to 19 years": {
+    "websites": 419,
+    "no_number_estimate_pct": 32.572
+   },
+   "20 to 29 years": {
+    "websites": 274,
+    "no_number_estimate_pct": 29.401
+   },
+   "30 years or more": {
+    "websites": 355,
+    "no_number_estimate_pct": 35.508
+   }
+  },
+  "WA": {
+   "Under 5 years": {
+    "websites": 448,
+    "no_number_estimate_pct": 56.027
+   },
+   "5 to 9 years": {
+    "websites": 359,
+    "no_number_estimate_pct": 58.496
+   },
+   "10 to 19 years": {
+    "websites": 480,
+    "no_number_estimate_pct": 63.542
+   },
+   "20 to 29 years": {
+    "websites": 274,
+    "no_number_estimate_pct": 68.248
+   },
+   "30 years or more": {
+    "websites": 221,
+    "no_number_estimate_pct": 75.566
+   }
+  }
+ },
+ "addresses": {
+  "sampled": 15517,
+  "outcomes": {
+   "read": {
+    "n": 10869,
+    "pct": 70.046
+   },
+   "wall": {
+    "n": 2125,
+    "pct": 13.695
+   },
+   "gone": {
+    "n": 992,
+    "pct": 6.393
+   },
+   "thin": {
+    "n": 527,
+    "pct": 3.396
+   },
+   "parked": {
+    "n": 280,
+    "pct": 1.804
+   },
+   "missing": {
+    "n": 276,
+    "pct": 1.779
+   },
+   "no answer": {
+    "n": 245,
+    "pct": 1.579
+   },
+   "down": {
+    "n": 113,
+    "pct": 0.728
+   },
+   "server error": {
+    "n": 51,
+    "pct": 0.329
+   },
+   "bad certificate": {
+    "n": 39,
+    "pct": 0.251
+   }
+  },
+  "dead": {
+   "n": 1272,
+   "pct": 8.197
+  },
+  "dead_by_state": {
+   "CA": 9.3,
+   "FL": 7.433,
+   "IL": 6.325,
+   "OR": 7.625,
+   "TX": 9.0,
+   "WA": 7.769
+  },
+  "read": 10869,
+  "not_confirmed_as_the_firms": 715
+ },
+ "platforms": {
+  "WordPress": {
+   "n": 4322,
+   "pct": 42.565
+  },
+  "No builder detected": {
+   "n": 2401,
+   "pct": 23.646
+  },
+  "Wix": {
+   "n": 1120,
+   "pct": 11.03
+  },
+  "Duda": {
+   "n": 804,
+   "pct": 7.918
+  },
+  "Squarespace": {
+   "n": 623,
+   "pct": 6.136
+  },
+  "GoDaddy Website Builder": {
+   "n": 556,
+   "pct": 5.476
+  },
+  "Webflow": {
+   "n": 191,
+   "pct": 1.881
+  },
+  "Joomla": {
+   "n": 33,
+   "pct": 0.325
+  },
+  "HubSpot": {
+   "n": 27,
+   "pct": 0.266
+  },
+  "Framer": {
+   "n": 21,
+   "pct": 0.207
+  },
+  "Weebly": {
+   "n": 18,
+   "pct": 0.177
+  },
+  "Shopify": {
+   "n": 14,
+   "pct": 0.138
+  },
+  "Drupal": {
+   "n": 14,
+   "pct": 0.138
+  },
+  "Showit": {
+   "n": 10,
+   "pct": 0.098
+  }
+ },
+ "basics": {
+  "phone_on_homepage": {
+   "n": 9207,
+   "pct": 90.674
+  },
+  "phone_not_tappable_of_shown": {
+   "n": 1540,
+   "pct": 16.726
+  },
+  "free_email_address": {
+   "n": 2000,
+   "pct": 19.697
+  },
+  "no_meta_description": {
+   "n": 2200,
+   "pct": 21.666
+  },
+  "title_starts_with_home": {
+   "n": 1140,
+   "pct": 11.227
+  },
+  "copyright_year_shown": {
+   "n": 7044,
+   "pct": 69.372
+  },
+  "copyright_2024_or_older_of_shown": {
+   "n": 1582,
+   "pct": 22.459
+  },
+  "no_local_business_data": {
+   "n": 5889,
+   "pct": 57.997
+  }
+ }
+}

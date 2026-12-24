@@ -45,6 +45,8 @@ DOWNLOADS = [
      'The research report as a printable PDF.'),
     (f'{RESEARCH}western-suburbs-2026-findings.csv', 'Study findings (CSV)',
      'Aggregate figures from the research report. No business is named.'),
+    ('/research/contractor-license-number-study/contractor-license-study-2026.csv', 'Contractor license number study (CSV)',
+     'Share of licensed contractors\' websites that show no license number, by state, trade and license age. No business is named.'),
 ]
 
 

@@ -1,0 +1,142 @@
+measure,group,state,value,unit,websites,note
+no_license_number_estimate,All licensed contractors,CA,31.9,percent,2528,after the browser check; plus or minus 2.5 points
+no_license_number_in_text,All licensed contractors,CA,36.2,percent,2528,before the browser check
+shows_own_number,All licensed contractors,CA,1599,websites,2528,
+shows_different_number,All licensed contractors,CA,14,websites,2528,"typo, expired, another state or trade, or not matched"
+browser_check_opened,All licensed contractors,CA,151,websites,,random no-number sites opened in a browser
+browser_check_number_found,All licensed contractors,CA,18,websites,,
+says_licensed_without_number,All licensed contractors,CA,10.9,percent,2528,after the browser check
+uses_the_word_bonded,All licensed contractors,CA,21.2,percent,2528,"counts the word, not violations"
+listed_address_dead,All licensed contractors,CA,9.3,percent,4000,"domain gone, parked or for sale"
+no_license_number_estimate,Certified and registered contractors,FL,34.2,percent,1934,after the browser check; plus or minus 2.6 points
+no_license_number_in_text,Certified and registered contractors,FL,36.8,percent,1934,before the browser check
+shows_own_number,Certified and registered contractors,FL,1186,websites,1934,
+shows_different_number,Certified and registered contractors,FL,36,websites,1934,"typo, expired, another state or trade, or not matched"
+browser_check_opened,Certified and registered contractors,FL,142,websites,,random no-number sites opened in a browser
+browser_check_number_found,Certified and registered contractors,FL,10,websites,,
+says_licensed_without_number,Certified and registered contractors,FL,14.7,percent,1934,after the browser check
+uses_the_word_bonded,Certified and registered contractors,FL,8.9,percent,1934,"counts the word, not violations"
+listed_address_dead,Certified and registered contractors,FL,7.4,percent,3000,"domain gone, parked or for sale"
+no_license_number_estimate,Licensed roofing contractors,IL,57.8,percent,599,after the browser check; plus or minus 4.1 points
+no_license_number_in_text,Licensed roofing contractors,IL,57.8,percent,599,before the browser check
+shows_own_number,Licensed roofing contractors,IL,245,websites,599,
+shows_different_number,Licensed roofing contractors,IL,8,websites,599,"typo, expired, another state or trade, or not matched"
+browser_check_opened,Licensed roofing contractors,IL,110,websites,,random no-number sites opened in a browser
+browser_check_number_found,Licensed roofing contractors,IL,0,websites,,
+says_licensed_without_number,Licensed roofing contractors,IL,27.4,percent,599,after the browser check
+uses_the_word_bonded,Licensed roofing contractors,IL,33.9,percent,599,"counts the word, not violations"
+listed_address_dead,Licensed roofing contractors,IL,6.3,percent,917,"domain gone, parked or for sale"
+no_license_number_estimate,Licensed contractors,OR,31.4,percent,1646,after the browser check; plus or minus 2.5 points
+no_license_number_in_text,Licensed contractors,OR,33.1,percent,1646,before the browser check
+shows_own_number,Licensed contractors,OR,1079,websites,1646,
+shows_different_number,Licensed contractors,OR,22,websites,1646,"typo, expired, another state or trade, or not matched"
+browser_check_opened,Licensed contractors,OR,134,websites,,random no-number sites opened in a browser
+browser_check_number_found,Licensed contractors,OR,7,websites,,
+says_licensed_without_number,Licensed contractors,OR,10.7,percent,1646,after the browser check
+uses_the_word_bonded,Licensed contractors,OR,31.6,percent,1646,"counts the word, not violations"
+listed_address_dead,Licensed contractors,OR,7.6,percent,2400,"domain gone, parked or for sale"
+no_license_number_estimate,Air conditioning and electrical contractors,TX,36.9,percent,1665,after the browser check; plus or minus 2.8 points
+no_license_number_in_text,Air conditioning and electrical contractors,TX,39.4,percent,1665,before the browser check
+shows_own_number,Air conditioning and electrical contractors,TX,969,websites,1665,
+shows_different_number,Air conditioning and electrical contractors,TX,40,websites,1665,"typo, expired, another state or trade, or not matched"
+browser_check_opened,Air conditioning and electrical contractors,TX,126,websites,,random no-number sites opened in a browser
+browser_check_number_found,Air conditioning and electrical contractors,TX,8,websites,,
+says_licensed_without_number,Air conditioning and electrical contractors,TX,17.5,percent,1665,after the browser check
+uses_the_word_bonded,Air conditioning and electrical contractors,TX,9.5,percent,1665,"counts the word, not violations"
+listed_address_dead,Air conditioning and electrical contractors,TX,9.0,percent,2600,"domain gone, parked or for sale"
+no_license_number_estimate,Registered contractors,WA,62.9,percent,1782,after the browser check; plus or minus 2.5 points
+no_license_number_in_text,Registered contractors,WA,62.9,percent,1782,before the browser check
+shows_own_number,Registered contractors,WA,601,websites,1782,
+shows_different_number,Registered contractors,WA,61,websites,1782,"typo, expired, another state or trade, or not matched"
+browser_check_opened,Registered contractors,WA,118,websites,,random no-number sites opened in a browser
+browser_check_number_found,Registered contractors,WA,0,websites,,
+says_licensed_without_number,Registered contractors,WA,21.4,percent,1782,after the browser check
+uses_the_word_bonded,Registered contractors,WA,31.9,percent,1782,"counts the word, not violations"
+listed_address_dead,Registered contractors,WA,7.8,percent,2600,"domain gone, parked or for sale"
+no_license_number_estimate_by_trade,General contracting and remodeling,CA,33.1,percent,948,cells with 50 or more websites
+no_license_number_estimate_by_trade,General contracting and remodeling,FL,40.3,percent,818,cells with 50 or more websites
+no_license_number_estimate_by_trade,General contracting and remodeling,IL,78.2,percent,188,cells with 50 or more websites
+no_license_number_estimate_by_trade,General contracting and remodeling,OR,32.5,percent,712,cells with 50 or more websites
+no_license_number_estimate_by_trade,General contracting and remodeling,TX,46.6,percent,205,cells with 50 or more websites
+no_license_number_estimate_by_trade,General contracting and remodeling,WA,67.2,percent,725,cells with 50 or more websites
+no_license_number_estimate_by_trade,Heating and cooling,CA,35.2,percent,195,cells with 50 or more websites
+no_license_number_estimate_by_trade,Heating and cooling,FL,27.6,percent,310,cells with 50 or more websites
+no_license_number_estimate_by_trade,Heating and cooling,OR,25.8,percent,136,cells with 50 or more websites
+no_license_number_estimate_by_trade,Heating and cooling,TX,30.3,percent,850,cells with 50 or more websites
+no_license_number_estimate_by_trade,Heating and cooling,WA,46.5,percent,101,cells with 50 or more websites
+no_license_number_estimate_by_trade,Electrical,CA,24.2,percent,178,cells with 50 or more websites
+no_license_number_estimate_by_trade,Electrical,FL,28.4,percent,170,cells with 50 or more websites
+no_license_number_estimate_by_trade,Electrical,OR,28.6,percent,96,cells with 50 or more websites
+no_license_number_estimate_by_trade,Electrical,TX,43.4,percent,548,cells with 50 or more websites
+no_license_number_estimate_by_trade,Electrical,WA,61.9,percent,113,cells with 50 or more websites
+no_license_number_estimate_by_trade,Roofing,CA,19.9,percent,155,cells with 50 or more websites
+no_license_number_estimate_by_trade,Roofing,FL,22.5,percent,231,cells with 50 or more websites
+no_license_number_estimate_by_trade,Roofing,IL,46.4,percent,390,cells with 50 or more websites
+no_license_number_estimate_by_trade,Roofing,OR,17.7,percent,102,cells with 50 or more websites
+no_license_number_estimate_by_trade,Roofing,WA,43.8,percent,144,cells with 50 or more websites
+no_license_number_estimate_by_trade,Other trades,CA,38.4,percent,367,cells with 50 or more websites
+no_license_number_estimate_by_trade,Other trades,FL,34.5,percent,186,cells with 50 or more websites
+no_license_number_estimate_by_trade,Other trades,OR,40.6,percent,154,cells with 50 or more websites
+no_license_number_estimate_by_trade,Other trades,WA,73.0,percent,178,cells with 50 or more websites
+no_license_number_estimate_by_trade,Plumbing,CA,21.1,percent,200,cells with 50 or more websites
+no_license_number_estimate_by_trade,Plumbing,FL,31.0,percent,162,cells with 50 or more websites
+no_license_number_estimate_by_trade,Plumbing,OR,29.5,percent,90,cells with 50 or more websites
+no_license_number_estimate_by_trade,Plumbing,WA,55.8,percent,113,cells with 50 or more websites
+no_license_number_estimate_by_trade,Landscaping and tree care,CA,30.3,percent,180,cells with 50 or more websites
+no_license_number_estimate_by_trade,Landscaping and tree care,OR,27.2,percent,94,cells with 50 or more websites
+no_license_number_estimate_by_trade,Landscaping and tree care,WA,61.8,percent,165,cells with 50 or more websites
+no_license_number_estimate_by_trade,"Concrete, masonry and excavation",CA,33.1,percent,133,cells with 50 or more websites
+no_license_number_estimate_by_trade,"Concrete, masonry and excavation",OR,31.1,percent,134,cells with 50 or more websites
+no_license_number_estimate_by_trade,"Concrete, masonry and excavation",WA,61.3,percent,124,cells with 50 or more websites
+no_license_number_estimate_by_trade,Painting,CA,37.1,percent,102,cells with 50 or more websites
+no_license_number_estimate_by_trade,Painting,OR,34.8,percent,79,cells with 50 or more websites
+no_license_number_estimate_by_trade,Painting,WA,55.9,percent,68,cells with 50 or more websites
+no_license_number_estimate_by_trade,"Flooring, tile and countertops",CA,42.8,percent,70,cells with 50 or more websites
+no_license_number_estimate_by_trade,"Flooring, tile and countertops",WA,86.3,percent,51,cells with 50 or more websites
+no_license_number_estimate_by_license_age,Under 5 years,CA,25.3,percent,320,years since the license was first issued
+no_license_number_estimate_by_license_age,5 to 9 years,CA,25.6,percent,409,years since the license was first issued
+no_license_number_estimate_by_license_age,10 to 19 years,CA,31.7,percent,639,years since the license was first issued
+no_license_number_estimate_by_license_age,20 to 29 years,CA,36.5,percent,509,years since the license was first issued
+no_license_number_estimate_by_license_age,30 years or more,CA,35.6,percent,651,years since the license was first issued
+no_license_number_estimate_by_license_age,Under 5 years,OR,26.7,percent,284,years since the license was first issued
+no_license_number_estimate_by_license_age,5 to 9 years,OR,31.1,percent,314,years since the license was first issued
+no_license_number_estimate_by_license_age,10 to 19 years,OR,32.6,percent,419,years since the license was first issued
+no_license_number_estimate_by_license_age,20 to 29 years,OR,29.4,percent,274,years since the license was first issued
+no_license_number_estimate_by_license_age,30 years or more,OR,35.5,percent,355,years since the license was first issued
+no_license_number_estimate_by_license_age,Under 5 years,WA,56.0,percent,448,years since the license was first issued
+no_license_number_estimate_by_license_age,5 to 9 years,WA,58.5,percent,359,years since the license was first issued
+no_license_number_estimate_by_license_age,10 to 19 years,WA,63.5,percent,480,years since the license was first issued
+no_license_number_estimate_by_license_age,20 to 29 years,WA,68.2,percent,274,years since the license was first issued
+no_license_number_estimate_by_license_age,30 years or more,WA,75.6,percent,221,years since the license was first issued
+platform,WordPress,all six,42.6,percent,10154,
+platform,No builder detected,all six,23.6,percent,10154,
+platform,Wix,all six,11.0,percent,10154,
+platform,Duda,all six,7.9,percent,10154,
+platform,Squarespace,all six,6.1,percent,10154,
+platform,GoDaddy Website Builder,all six,5.5,percent,10154,
+platform,Webflow,all six,1.9,percent,10154,
+platform,Joomla,all six,0.3,percent,10154,
+platform,HubSpot,all six,0.3,percent,10154,
+platform,Framer,all six,0.2,percent,10154,
+platform,Weebly,all six,0.2,percent,10154,
+platform,Shopify,all six,0.1,percent,10154,
+platform,Drupal,all six,0.1,percent,10154,
+platform,Showit,all six,0.1,percent,10154,
+homepage_basics,phone_on_homepage,all six,90.7,percent,10154,
+homepage_basics,phone_not_tappable_of_shown,all six,16.7,percent,9207,of the sites that show one
+homepage_basics,free_email_address,all six,19.7,percent,10154,
+homepage_basics,no_meta_description,all six,21.7,percent,10154,
+homepage_basics,title_starts_with_home,all six,11.2,percent,10154,
+homepage_basics,copyright_year_shown,all six,69.4,percent,10154,
+homepage_basics,copyright_2024_or_older_of_shown,all six,22.5,percent,7044,of the sites that show one
+homepage_basics,no_local_business_data,all six,58.0,percent,10154,
+listed_address_outcome,read,all six,70.0,percent,15517,
+listed_address_outcome,wall,all six,13.7,percent,15517,
+listed_address_outcome,gone,all six,6.4,percent,15517,
+listed_address_outcome,thin,all six,3.4,percent,15517,
+listed_address_outcome,parked,all six,1.8,percent,15517,
+listed_address_outcome,missing,all six,1.8,percent,15517,
+listed_address_outcome,no answer,all six,1.6,percent,15517,
+listed_address_outcome,down,all six,0.7,percent,15517,
+listed_address_outcome,server error,all six,0.3,percent,15517,
+listed_address_outcome,bad certificate,all six,0.3,percent,15517,
