@@ -1,0 +1,201 @@
+{
+ "collected": "2026-12-24",
+ "method": "Independent businesses mapped in OpenStreetMap with a website in Chicago, DuPage County and 33 western Cook County suburbs; chains, public bodies and most nonprofits left out; one entry per website. Homepage code read once.",
+ "frame": {
+  "listings_with_a_website": 17468,
+  "left_out": {
+   "chain or franchise (brand tag)": 7750,
+   "chain or franchise (location page)": 289,
+   "no website of its own": 91,
+   "same website as another listing": 353,
+   "chain (same website on more than three listings)": 295,
+   "public body, nonprofit or not a business": 2297,
+   "chain or franchise (national domain)": 28,
+   "website address is malformed": 2
+  },
+  "websites": 6363
+ },
+ "loaded": 4766,
+ "loaded_but_rate_limited": 177,
+ "address_check": {
+  "squarespace_sites_found": 578,
+  "squarespace_sites_tested": 597,
+  "other_sites_flagged": 0,
+  "other_sites_tested": 600
+ },
+ "squarespace": {
+  "count": 733,
+  "pct_of_loaded": 15.4
+ },
+ "by_area": {
+  "chicago": {
+   "loaded": 2890,
+   "squarespace": 532,
+   "pct": 18.4
+  },
+  "suburbs": {
+   "loaded": 1876,
+   "squarespace": 201,
+   "pct": 10.7
+  }
+ },
+ "all": {
+  "homepages_read": 595,
+  "title_is_only_the_name": {
+   "count": 423,
+   "of": 595,
+   "pct": 71.1
+  },
+  "no_local_business_code": {
+   "count": 294,
+   "of": 595,
+   "pct": 49.4
+  },
+  "no_description": {
+   "count": 258,
+   "of": 595,
+   "pct": 43.4
+  },
+  "version_7_0": {
+   "count": 234,
+   "of": 595,
+   "pct": 39.3
+  },
+  "unchanged_12_months": {
+   "count": 114,
+   "of": 595,
+   "pct": 19.2
+  },
+  "default_icon": {
+   "count": 104,
+   "of": 595,
+   "pct": 17.5
+  },
+  "phone_shown": {
+   "count": 385,
+   "of": 595,
+   "pct": 64.7
+  },
+  "phone_not_tappable_of_shown": {
+   "count": 216,
+   "of": 385,
+   "pct": 56.1
+  },
+  "local_business_code_with_street_address": {
+   "count": 269,
+   "of": 275,
+   "pct": 97.8
+  },
+  "local_business_code_without_street_address": {
+   "count": 32,
+   "of": 320,
+   "pct": 10.0
+  }
+ },
+ "chicago": {
+  "homepages_read": 465,
+  "title_is_only_the_name": {
+   "count": 326,
+   "of": 465,
+   "pct": 70.1
+  },
+  "no_local_business_code": {
+   "count": 229,
+   "of": 465,
+   "pct": 49.2
+  },
+  "no_description": {
+   "count": 197,
+   "of": 465,
+   "pct": 42.4
+  },
+  "version_7_0": {
+   "count": 178,
+   "of": 465,
+   "pct": 38.3
+  },
+  "unchanged_12_months": {
+   "count": 80,
+   "of": 465,
+   "pct": 17.2
+  },
+  "default_icon": {
+   "count": 69,
+   "of": 465,
+   "pct": 14.8
+  },
+  "phone_shown": {
+   "count": 291,
+   "of": 465,
+   "pct": 62.6
+  },
+  "phone_not_tappable_of_shown": {
+   "count": 162,
+   "of": 291,
+   "pct": 55.7
+  },
+  "local_business_code_with_street_address": {
+   "count": 214,
+   "of": 219,
+   "pct": 97.7
+  },
+  "local_business_code_without_street_address": {
+   "count": 22,
+   "of": 246,
+   "pct": 8.9
+  }
+ },
+ "suburbs": {
+  "homepages_read": 130,
+  "title_is_only_the_name": {
+   "count": 97,
+   "of": 130,
+   "pct": 74.6
+  },
+  "no_local_business_code": {
+   "count": 65,
+   "of": 130,
+   "pct": 50.0
+  },
+  "no_description": {
+   "count": 61,
+   "of": 130,
+   "pct": 46.9
+  },
+  "version_7_0": {
+   "count": 56,
+   "of": 130,
+   "pct": 43.1
+  },
+  "unchanged_12_months": {
+   "count": 34,
+   "of": 130,
+   "pct": 26.2
+  },
+  "default_icon": {
+   "count": 35,
+   "of": 130,
+   "pct": 26.9
+  },
+  "phone_shown": {
+   "count": 94,
+   "of": 130,
+   "pct": 72.3
+  },
+  "phone_not_tappable_of_shown": {
+   "count": 54,
+   "of": 94,
+   "pct": 57.4
+  },
+  "local_business_code_with_street_address": {
+   "count": 55,
+   "of": 56,
+   "pct": 98.2
+  },
+  "local_business_code_without_street_address": {
+   "count": 10,
+   "of": 74,
+   "pct": 13.5
+  }
+ }
+}

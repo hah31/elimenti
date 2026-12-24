@@ -18,7 +18,7 @@ This repository is public, and so is the `elimenti.pages.dev` copy of it. The br
 | `western-suburbs-2026-sites.csv` | One row per sampled site, pseudonymous (columns below). |
 | `western-suburbs-2026-summary.json` | Every aggregate the report quotes. Each number on the report page, the guides and the town pages comes from this file. |
 
-Other files sit here. `contractor-licenses-2026-summary.json` is the contractor license number study (its own section below). `us-towns-2026-summary.json` holds the town pages' website checks. `contractor-homepages-2026-12-15.json`, `landscaper-homepages-2026-12-16.json` and `caterer-homepages-2026-12-16.json` hold the totals behind the tables in the three example guides (totals only, for the same reason: no per-site rows).
+Other files sit here. `contractor-licenses-2026-summary.json` is the contractor license number study and `squarespace-chicago-2026-summary.json` the local Squarespace check (their own sections below). `us-towns-2026-summary.json` holds the town pages' website checks. `contractor-homepages-2026-12-15.json`, `landscaper-homepages-2026-12-16.json` and `caterer-homepages-2026-12-16.json` hold the totals behind the tables in the three example guides (totals only, for the same reason: no per-site rows).
 
 The aggregate table offered for download on the site is `research/western-suburbs-website-report-2026/western-suburbs-2026-findings.csv`.
 
@@ -84,6 +84,27 @@ python3 seo/tools/research/towns_pages.py
 - Node needs `NODE_PATH` pointing at a global Playwright install in this workspace (`/opt/npm-tools/node_modules`).
 
 `audit_pages.js` needs `NODE_PATH` pointing at a Playwright install. The public Overpass mirrors time out under load; `towns.py` retries.
+
+## Local Squarespace check, 2026 (`squarespace-chicago-2026-summary.json`)
+
+Behind the findings on `/squarespace-designer-chicago/`. Collected December 24, 2026 with `seo/tools/research/squarespace_sites.py`: every independent business mapped in OpenStreetMap with a website in Chicago, DuPage County and 33 western Cook County suburbs, using the same exclusions as `towns.py` (chains, franchises, public bodies and most nonprofits), one entry per website. Totals only. The site list and the saved pages name businesses, stay in a private folder and are **never** to be committed.
+
+| Key | Meaning |
+|---|---|
+| `frame` | Listings with a website, how many were left out and why, and how many websites were opened |
+| `loaded`, `loaded_but_rate_limited` | Websites that answered with a page, plus those that only said "too many requests" (the second figure) |
+| `squarespace`, `by_area` | How many of those run on Squarespace, from the marker it puts in every page. When the reply was "too many requests", from the server's name or the domain pointing at one of Squarespace's website addresses. Squarespace's "Website Expired" pages answer 404, so they're in neither figure |
+| `address_check` | How well the address lookup did on sites whose platform was already known: Squarespace sites it found, and other sites it wrongly flagged |
+| `all`, `chicago`, `suburbs` | Figures from the homepages that could be read. `of` is the base for each one; `suburbs` is DuPage and western Cook together |
+| `title_is_only_the_name` | The page title is exactly the site title set in Squarespace, with nothing added. Some of those site titles already include a town or a trade |
+| `no_local_business_code` | No LocalBusiness markup in the page, or one of the narrower types listed in `analyze.py` |
+| `phone_not_tappable_of_shown` | Of homepages with a phone number in the text, those with no tap-to-call link and no phone button in Squarespace's mobile information bar |
+| `version_7_0` | The site runs on version 7.0 |
+| `unchanged_12_months` | Squarespace's own last-changed date is more than a year before the check |
+| `default_icon` | Squarespace's default cube as the browser icon, or no icon |
+| `local_business_code_with_street_address`, `..._without_street_address` | Whether that markup is there, split by whether a street address is filled in under Business Information |
+
+Checks behind it: 62 of the homepages were also loaded in a real browser at phone size. The description reading matched on all 62, and so did tap-to-call on every site that showed a number; whether a number shows at all differed on one. Sites with a site status on their Squarespace account (two lapsed domains had been taken over for spam) were left out of the homepage figures. It's a count of what's mapped, not a random sample. `homepages_read` is lower than the Squarespace count because Squarespace limits repeat visits and some homepages couldn't be read.
 
 ## Contractor license number study, 2026 (`contractor-licenses-2026-summary.json`)
 

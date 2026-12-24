@@ -6,8 +6,8 @@ Key facts:
 
 - Every project is scoped individually. The exact price and timeline come in a written proposal before any work starts.
 - Site Care: WordPress maintenance and website care, on a monthly plan or hourly edits, with a five-business-day turnaround. It covers sites Elimenti builds and existing WordPress sites built by others, including Elementor sites.
-- Project types: new websites, redesigns, moves to WordPress from Wix, Squarespace and Joomla, takeovers of WordPress sites another firm built, project portfolios, event pages and one-page portfolios.
-- Platforms: WordPress (including Elementor), custom-coded HTML, CSS and JavaScript, and Joomla for organizations that want to stay on it.
+- Project types: new websites, redesigns, moves to WordPress from Wix, Squarespace and Joomla, takeovers of WordPress sites another firm built, fixes and redesigns of Squarespace sites, project portfolios, event pages and one-page portfolios.
+- Platforms: WordPress (including Elementor) and custom-coded HTML, CSS and JavaScript, plus Squarespace and Joomla for owners who want to stay on them.
 - Timeline: a reply within one business day, a written proposal usually within a week of the first conversation, and launch planned for four to six weeks after kickoff.
 - Client work, with exact scope: full builds for 1 of 1 Car Club and Aamineez Art; targeted edits to Burdi Clothing's existing site; ongoing care of ABN Construction Group's WordPress site.
 - Results, checked December 21, 2026: the pages made for Burdi Clothing are the first web results on Google for "father's day car show hinsdale" and "toys for tots car show hinsdale", and ABN Construction Group's Kia of McHenry page is first for "kia of mchenry construction contractor". Details: https://elimenti.com/work/#results
@@ -19,12 +19,13 @@ Key facts:
 
 ## Services
 
-- [Elimenti Web Studio](https://elimenti.com/): Websites designed, written and built for independent businesses in Hinsdale and Chicago's western suburbs, on WordPress you can edit or custom-coded.
+- [Elimenti Web Studio](https://elimenti.com/): Elimenti is a web design studio in Hinsdale, IL. We design, write and build websites for independent businesses, on WordPress you can edit or custom-coded.
 - [Custom Website Design for Independent Businesses](https://elimenti.com/custom-websites/): Custom-designed websites for independent businesses across the US, built on WordPress or custom-coded. Copywriting and a basic SEO setup are included.
 - [Chicago WordPress Web Designer & Developer](https://elimenti.com/wordpress-websites/): WordPress web design and development in Chicago and US-wide: new sites you can edit, takeovers of sites others built, and moves off Wix or Squarespace.
 - [Website Redesign for Independent Businesses](https://elimenti.com/website-redesign/): Website redesign for independent businesses, Chicago suburbs and US-wide: new design, rewritten copy, redirects, and a domain and email that keep working.
 - [Wix, Squarespace & Joomla to WordPress Migration](https://elimenti.com/move-to-wordpress/): Moving to WordPress from Wix, Squarespace or Joomla: what each platform exports, what gets rebuilt, redirects, and a domain and email that keep working.
 - [Elementor Developer & Website Designer, Chicago](https://elimenti.com/elementor-developer/): Elementor developer in Chicago, working US-wide: takeovers of sites others built, redesigns without starting over, safe updates and new pages.
+- [Squarespace Web Designer in Chicago: Help & Fixes](https://elimenti.com/squarespace-designer-chicago/): Squarespace help in Chicago and the western suburbs: fixes, redesigns and new sites, from a designer in Hinsdale you can call or text.
 - [WordPress & Website Maintenance Services](https://elimenti.com/site-care/): WordPress maintenance and website care for businesses across the US: a monthly plan or hourly edits, updates and backups, five-business-day turnaround.
 - [How a Web Design Project Works](https://elimenti.com/pricing/): How an Elimenti website project works: what's included, what moves the price, the steps from first message to launch, timing, payment and ownership.
 
@@ -67,7 +68,7 @@ Key facts:
 ## Areas
 
 - [Web Design for Chicago's Western Suburbs](https://elimenti.com/chicago-suburbs-web-design/): Web design for independent businesses in Naperville, Downers Grove, Elmhurst, La Grange, Westmont, Western Springs, Burr Ridge and nearby towns.
-- [Web Design in Hinsdale, IL](https://elimenti.com/hinsdale-web-design/): Websites for Hinsdale boutiques, clinics, builders and firms, on WordPress or custom-coded, from a web designer based in Hinsdale with real work in town.
+- [WordPress Web Design in Hinsdale, IL](https://elimenti.com/hinsdale-web-design/): WordPress and custom web design in Hinsdale, IL: new sites, redesigns, takeovers and updates, from a local web designer you can call, text or meet.
 - [Web Design in Oak Brook & Oakbrook Terrace, IL](https://elimenti.com/oak-brook-web-design/): Websites for firms, clinics and shops in Oak Brook and Oakbrook Terrace, on WordPress or custom-coded, from a studio next door in Hinsdale.
 - [Web Design in Lombard, IL](https://elimenti.com/lombard-web-design/): Websites for Lombard shops, restaurants, contractors and firms, on WordPress or custom-coded, from a Hinsdale studio with a Lombard client.
 - [Web Design in Naperville, IL](https://elimenti.com/naperville-web-design/): Websites for Naperville shops, restaurants, practices and firms, from downtown and Route 59 to the I-88 offices, on WordPress or custom-coded.

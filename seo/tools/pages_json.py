@@ -22,7 +22,7 @@ for p in PAGES:
         continue
     m = re.search(r'<h1[^>]*>(.*?)</h1>', open(fp, encoding='utf-8').read(), re.S)
     h1 = re.sub(r'<[^>]+>', '', m.group(1)).strip() if m else p['title'].split(' | ')[0]
-    h1 = h1.replace('&#x27;', '’').replace('&amp;', '&').replace("'", '’')
+    h1 = h1.replace('&#x27;', '’').replace('&amp;', '&').replace("'", '’').replace('&nbsp;', '\u00a0')
     kicker = 'Elimenti'
     for frag, k in KICKERS:
         if frag in p['path']:
@@ -37,5 +37,7 @@ for p in PAGES:
     # Service pages whose slug would otherwise read as an industry page (December 19, 2026).
     if p['path'] in ('/wordpress-websites/', '/move-to-wordpress/', '/elementor-developer/'):
         kicker = 'WordPress websites'
+    if p['path'] == '/squarespace-designer-chicago/':
+        kicker = 'Squarespace websites'
     out.append({'slug': slug_for(p['path']), 'h1': h1, 'kicker': kicker})
 print(json.dumps(out))

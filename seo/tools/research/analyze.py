@@ -263,7 +263,11 @@ def main(private_dir):
                               'performance_90_plus': pct(sum(1 for x in ap if x >= 90), len(ap)),
                               'phone_not_tappable_of_shown': pct(sum(1 for r in ash if r['phone_not_tappable']), len(ash)),
                               'copyright_two_plus_years_old_of_found': pct(sum(1 for y in ay if y <= CURRENT_YEAR - 2), len(ay)),
-                              'wordpress_share': pct(sum(1 for r in al if r['platform'] == 'WordPress'), len(al))}
+                              'wordpress_share': pct(sum(1 for r in al if r['platform'] == 'WordPress'), len(al)),
+                              # Behind the WordPress section of /hinsdale-web-design/ (added December 24, 2026)
+                              'platforms': {k: {'n': v, 'performance_90_plus_count': sum(
+                                  1 for r in al if r['platform'] == k and r['lh_performance'] != '' and r['lh_performance'] >= 90)}
+                                  for k, v in Counter(r['platform'] for r in al).most_common()}}
     S['by_sector'] = {}
     for sec in sorted({r['sector'] for r in rows}):
         sr = [r for r in rows if r['sector'] == sec]

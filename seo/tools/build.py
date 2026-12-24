@@ -87,6 +87,10 @@ ELEMENTOR = '2026-12-20'
 STUDY = '2026-12-24'
 # Plain H1s on the homepage, /work/, /areas/ and /pricing/, which had a slogan or a bare label.
 HEADINGS = '2026-12-24'
+# Squarespace and Hinsdale pass: a Squarespace help page for Chicago and the western suburbs, built on checks of local
+# Squarespace sites, the homepage retitled for Hinsdale searches and the Hinsdale page pointed at WordPress searches.
+# The reasoning is in the pull request; the bets are in seo/STATUS.md.
+SQUARESPACE = '2026-12-24'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -167,7 +171,7 @@ BUSINESS = {
     'currenciesAccepted': 'USD',
     'address': {'@type': 'PostalAddress', 'addressLocality': 'Hinsdale', 'addressRegion': 'IL', 'addressCountry': 'US'},
     'areaServed': AREA_SERVED,
-    'knowsAbout': ['Web design', 'Website development', 'WordPress', 'Elementor', 'Joomla', 'Copywriting', 'Search engine optimization', 'WordPress maintenance'],
+    'knowsAbout': ['Web design', 'Website development', 'WordPress', 'Elementor', 'Squarespace', 'Joomla', 'Copywriting', 'Search engine optimization', 'WordPress maintenance'],
     'contactPoint': {'@type': 'ContactPoint', 'contactType': 'sales', 'telephone': '+1-630-509-8822', 'email': EMAIL,
                      'areaServed': 'US', 'availableLanguage': 'en'},
     'hasOfferCatalog': {
@@ -177,6 +181,7 @@ BUSINESS = {
             {'@type': 'Offer', 'itemOffered': {'@id': f'{SITE}/wordpress-websites/#service'}},
             {'@type': 'Offer', 'itemOffered': {'@id': f'{SITE}/custom-websites/#service'}},
             {'@type': 'Offer', 'itemOffered': {'@id': f'{SITE}/website-redesign/#service'}},
+            {'@type': 'Offer', 'itemOffered': {'@id': f'{SITE}/squarespace-designer-chicago/#service'}},
             {'@type': 'Offer', 'itemOffered': {'@id': f'{SITE}/site-care/#service'}},
         ],
     },
@@ -384,9 +389,12 @@ INDUSTRY_PAGES = ['/car-club-websites/', '/classic-car-club-websites/', '/car-sh
                   '/coffee-shop-websites/', '/food-truck-websites/', '/fitness-websites/', '/daycare-websites/', '/art-gallery-websites/']
 
 PAGES = [
-    dict(path='/', file='index.html', lastmod=HEADINGS,
-         title='Elimenti Web Studio | High-End Web Design, Chicago Suburbs',
-         description='Websites designed, written and built for independent businesses in Hinsdale and Chicago\'s western suburbs, on WordPress you can edit or custom-coded.',
+    # Retitled 2026-12-24 for "web design hinsdale". Across 16 suburbs' searches, homepages that name the town in the title
+    # ranked in the top 5 five times out of six; inner town pages with similar links did 19 times out of 68. The old title
+    # had 57 impressions and no clicks in three months. Keep "Elimenti Web Studio" in it: it backs up the site name.
+    dict(path='/', file='index.html', lastmod=SQUARESPACE,
+         title='Web Design in Hinsdale, IL | Elimenti Web Studio',
+         description='Elimenti is a web design studio in Hinsdale, IL. We design, write and build websites for independent businesses, on WordPress you can edit or custom-coded.',
          crumbs=None, cta=False,
          schema=[]),
 
@@ -428,6 +436,16 @@ PAGES = [
                          'Work on WordPress websites built with Elementor: takeovers of sites other firms built, starting with a backup, an inventory and a written summary; new pages and sections; redesigns on the same WordPress install; Elementor, WordPress, theme and plugin updates; and new WordPress sites on Elementor when it suits the project. Licenses stay in the client\'s name.',
                          service_type='Elementor website development',
                          audience='Businesses with a WordPress website built with Elementor')]),
+    # Built 2026-12-24 for people in Chicago and the suburbs who want help with a Squarespace site. Its findings come from
+    # seo/data/squarespace-chicago-2026-summary.json (seo/tools/research/squarespace_sites.py).
+    dict(path='/squarespace-designer-chicago/', file='squarespace-designer-chicago/index.html', lastmod=SQUARESPACE,
+         title='Squarespace Web Designer in Chicago: Help & Fixes | Elimenti',
+         description='Squarespace help in Chicago and the western suburbs: fixes, redesigns and new sites, from a designer in Hinsdale you can call or text.',
+         crumbs=[('Squarespace help', '/squarespace-designer-chicago/')],
+         schema=[service('/squarespace-designer-chicago/', 'Squarespace website design and help',
+                         'Work on Squarespace websites for businesses in Chicago and the western suburbs: single fixes by the hour with an estimate first, unfinished sites taken to launch, redesigns, new sites, version 7.0 to 7.1 updates, and search basics such as page titles, descriptions and business details. The site stays in the client\'s own Squarespace account.',
+                         area=[a for a in AREA_SERVED if a['@type'] != 'Country'], service_type='Squarespace website design and support',
+                         audience='Businesses with a Squarespace website')]),
     # Retitled 2026-11-25 for "WordPress maintenance" searches: ChatGPT left Elimenti out of a DuPage
     # County WordPress maintenance answer and Bing's results for that search were off-topic (seo/archive/baseline-2026-11-25.md).
     dict(path='/site-care/', file='site-care/index.html', lastmod=CONTRACTORS,
@@ -459,12 +477,14 @@ PAGES = [
     # Dec 5, 2026: "Local Web Designer" for "web designer hinsdale" searches, where Google's AI Overview names
     # Elimenti but no Elimenti page was in the top 9.
     # Dec 14, 2026: the Chamber's event calendar, a photo of a Burdi show on Hinsdale Avenue, an events FAQ.
-    dict(path='/hinsdale-web-design/', file='hinsdale-web-design/index.html', lastmod=LOCAL,
-         title='Web Design in Hinsdale, IL | Local Web Designer | Elimenti',
-         description='Websites for Hinsdale boutiques, clinics, builders and firms, on WordPress or custom-coded, from a web designer based in Hinsdale with real work in town.',
+    # Dec 24, 2026: pointed at "wordpress web design hinsdale il" (the pages above it name WordPress in the title and
+    # headings; this one didn't), while the homepage takes "web design hinsdale".
+    dict(path='/hinsdale-web-design/', file='hinsdale-web-design/index.html', lastmod=SQUARESPACE,
+         title='WordPress Web Design in Hinsdale, IL | Elimenti',
+         description='WordPress and custom web design in Hinsdale, IL: new sites, redesigns, takeovers and updates, from a local web designer you can call, text or meet.',
          crumbs=[('Chicago suburbs', '/chicago-suburbs-web-design/'), ('Hinsdale', '/hinsdale-web-design/')],
-         schema=[service('/hinsdale-web-design/', 'Web design in Hinsdale, IL',
-                         'Websites for Hinsdale boutiques, clinics, builders and professional firms, built on WordPress or custom-coded.', area=[TOWN['Hinsdale']])]),
+         schema=[service('/hinsdale-web-design/', 'WordPress and custom web design in Hinsdale, IL',
+                         'Websites for Hinsdale boutiques, clinics, builders and professional firms, built on WordPress or custom-coded: new sites, redesigns, takeovers of WordPress sites other people built, updates and edits.', area=[TOWN['Hinsdale']])]),
     # Dec 5, 2026: Oakbrook Terrace added (the study counts it with Oak Brook: 62 sites between them).
     dict(path='/oak-brook-web-design/', file='oak-brook-web-design/index.html', lastmod=LOCAL,
          title='Web Design in Oak Brook & Oakbrook Terrace, IL | Elimenti',
@@ -1253,6 +1273,8 @@ CTA_TEXT = 'A few lines is enough. Hashim replies within one business day, and t
 CTA_OVERRIDES = {
     '/elementor-developer/': dict(title='Tell us about your Elementor site.',
                                   text='Send the site\'s address and what it needs. Hashim replies within one business day, and the proposal is free.'),
+    '/squarespace-designer-chicago/': dict(title='Tell us about your Squarespace site.',
+                                           text='Send the site\'s address and what\'s bothering you. Hashim replies within one business day, and the proposal is free.'),
     '/about/': dict(title='Tell me about your business.',
                     text='A few lines is enough. I reply within one business day, and the proposal is free.'),
     '/site-care/': dict(title='Tell us about your site.',
@@ -1264,7 +1286,8 @@ CTA_OVERRIDES = {
 }
 
 FOOTER_GROUPS = [
-    ('Services', [('/wordpress-websites/', 'WordPress websites'), ('/elementor-developer/', 'Elementor sites'), ('/custom-websites/', 'Custom websites'), ('/website-redesign/', 'Redesigns'), ('/site-care/', 'Site Care'),
+    ('Services', [('/wordpress-websites/', 'WordPress websites'), ('/elementor-developer/', 'Elementor sites'), ('/squarespace-designer-chicago/', 'Squarespace help'),
+                  ('/custom-websites/', 'Custom websites'), ('/website-redesign/', 'Redesigns'), ('/site-care/', 'Site Care'),
                   ('/pricing/', 'Process'), ('/work/', 'Work')]),
     ('Industries', [('/med-spa-websites/', 'Med spas'), ('/salon-websites/', 'Salons'), ('/interior-designer-websites/', 'Interior designers'),
                     ('/custom-home-builder-websites/', 'Home builders'), ('/construction-company-websites/', 'Contractors'), ('/landscape-design-websites/', 'Landscape firms'),
@@ -1426,7 +1449,7 @@ def footer_html():
                 </div>''')
     return f'''    <footer class="footer">
         <div class="footer__inner">
-            <p class="footer__nap">Elimenti · WordPress and custom-coded websites · Hinsdale, IL · <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a> · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+            <p class="footer__nap">Elimenti · <a href="/">Web design in Hinsdale, IL</a> · WordPress and custom-coded websites · <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a> · <a href="mailto:{EMAIL}">{EMAIL}</a></p>
             <p class="footer__serving">Serving Chicago&#x27;s western suburbs, and businesses anywhere in the US.</p>
             <nav class="footer__nav" aria-label="Footer">
 {chr(10).join(groups)}
