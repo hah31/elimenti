@@ -81,7 +81,7 @@ Hashim asked for pages a stranger would learn something from that ten other agen
 |---|---|---|
 | `/guides/what-makes-a-website-look-high-end/` | 318 homepages measured: AD100 designers and starred restaurants against ordinary firms in the same trades. One made-up homepage changed in seven steps | 10 impressions at 25.8 |
 | `/boutique-websites/` | 107 independent clothing shops opened on a phone, two drawn phone screens, Burdi's four event pages with the day each went live | 4 at 50.2 |
-| `/guides/how-long-does-a-website-take/` | Published timelines of 178 web design firms, with prices for 91 of them | None |
+| `/guides/how-long-does-a-website-take/` | Published timelines of 175 web design firms, with prices for 91 of them | None |
 | `/guides/questions-to-ask-a-web-designer/` | What 731 firms say in public about price, timeline and ownership | None |
 | `/car-show-websites/` | What running a 200-car meet taught Hashim, with a photo of it | None |
 
