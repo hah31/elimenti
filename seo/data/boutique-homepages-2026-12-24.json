@@ -1,0 +1,22 @@
+{
+ "read": "2026-12-24",
+ "source": "OpenStreetMap, 20 US metro areas, independent clothing shops, random draw",
+ "addresses": 160,
+ "spam": 6,
+ "no_dns": 10,
+ "error_or_parked": 8,
+ "closing_notice": 1,
+ "not_a_shop": 4,
+ "unreadable": 21,
+ "homepages_read": 110,
+ "town_address_or_hours_on_first_phone_screen": 24,
+ "hours_on_homepage": 52,
+ "address_on_homepage": 72,
+ "holiday_hours_on_homepage": 9,
+ "cart": 77,
+ "signup_box_over_page": 16,
+ "phone_link": 37,
+ "events_link": 24,
+ "restaurants_drawn": 110,
+ "restaurants_spam": 3
+}

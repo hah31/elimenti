@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!-- The step-by-step example on /guides/what-makes-a-website-look-high-end/. One fictional studio (the Harrow & Finch
+     concept), one set of photos, seven steps: demo.html?step=0 … 6. demo_shots.js takes the pictures. -->
+<html lang="en"><head><meta charset="utf-8"><title>High-end demo</title>
+<style>
+@font-face{font-family:'Libre Caslon Display';src:url('/concepts/interior-designer/fonts/libre-caslon-display.woff2')}
+@font-face{font-family:'Hanken Grotesk';font-weight:300 600;src:url('/concepts/interior-designer/fonts/hanken-grotesk.woff2')}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;height:900px;overflow:hidden;position:relative;background:#fff;color:#222;font-family:Verdana,'DejaVu Sans',sans-serif}
+a{color:inherit;text-decoration:none}
+/* ---- step 0: how a template arrives */
+.top{height:44px;background:#1f3a5f;color:#fff;font:400 14px/44px Verdana,'DejaVu Sans',sans-serif;padding:0 60px;display:flex;justify-content:space-between}
+.top b{color:#f2b632}
+.head{height:104px;padding:0 60px;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:3px solid #f2b632}
+.logo{font:700 34px/1 'Z003','URW Chancery L','Brush Script MT',cursive;color:#1f3a5f}
+.logo small{display:block;font:700 11px/1.6 Arial,'Liberation Sans',sans-serif;letter-spacing:.18em;color:#d08a00}
+nav{display:flex;gap:26px;align-items:center;font:700 14px/1 Arial,'Liberation Sans',sans-serif;text-transform:uppercase;color:#1f3a5f}
+nav .btn{background:#d08a00;color:#fff;padding:14px 20px;border-radius:24px}
+.hero{position:relative;height:508px;background:url('/concepts/interior-designer/img/hero-1600.webp') center 58%/cover}
+.hero::before{content:'';position:absolute;inset:0;background:rgba(16,34,60,.62)}
+.copy{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:0 190px 18px}
+.copy .kick{font:700 17px/1 'Z003','URW Chancery L',cursive;font-size:28px;color:#f2b632;margin-bottom:14px}
+.copy h1{font:700 56px/1.12 Arial,'Liberation Sans',sans-serif;text-shadow:0 2px 8px rgba(0,0,0,.45)}
+.copy p{font:400 18px/1.6 Verdana,'DejaVu Sans',sans-serif;margin:20px 0 28px}
+.cta a{display:inline-block;font:700 16px/1 Arial,'Liberation Sans',sans-serif;padding:18px 30px;border-radius:30px;background:#d08a00;color:#fff;margin:0 8px;text-transform:uppercase}
+.cta a+a{background:#2e7d5b}
+.arrow{position:absolute;top:50%;width:48px;height:48px;margin-top:-24px;background:rgba(0,0,0,.45);color:#fff;font:700 26px/46px Arial,sans-serif;text-align:center}
+.arrow.l{left:20px}.arrow.r{right:20px}
+.dots{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#fff;font:18px Arial;letter-spacing:8px}
+.icons{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:26px 60px 0}
+.icons div{background:#f1f5fa;border-radius:10px;box-shadow:0 3px 10px rgba(0,0,0,.18);text-align:center;padding:20px 16px 0;height:196px}
+.icons i{display:block;width:54px;height:54px;border-radius:50%;margin:0 auto 12px;background:#1f3a5f;color:#fff;font:700 26px/54px Arial;font-style:normal}
+.icons h3{font:700 18px/1.2 Arial,'Liberation Sans',sans-serif;color:#1f3a5f;margin-bottom:8px}
+.icons p{font:400 13.5px/1.45 Verdana,'DejaVu Sans',sans-serif}
+.cap,.line{display:none}
+/* ---- 1: fewer words */
+.s1 .kick,.s1 .icons p,.s1 .copy p{display:none}
+.s1 .icons div{height:132px}.s1 .icons{padding-top:40px}
+.s1 .copy h1{margin-bottom:28px}
+/* ---- 2: two typefaces, lighter */
+.s2 .top,.s2 nav,.s2 .cta a,.s2 .icons h3{font-family:'Hanken Grotesk';font-weight:500;letter-spacing:.02em}
+.s2 .logo{font:400 30px/1 'Libre Caslon Display';color:#1f3a5f}.s2 .logo small{font:500 10px/1.8 'Hanken Grotesk';letter-spacing:.22em}
+.s2 .copy h1{font:400 56px/1.12 'Libre Caslon Display';text-shadow:none}
+.s2 nav,.s2 .cta a{font-size:14px}
+/* ---- 3: fewer things to press */
+.s3 .top{display:none}.s3 nav a:nth-child(n+4){display:none}.s3 .head{height:104px}.s3 .hero{height:552px}
+.s3 .cta a+a,.s3 .arrow,.s3 .dots{display:none}
+/* ---- 4: one photograph, with the room to itself */
+.s4 .icons{display:none}.s4 .hero{height:796px;background-position:center 70%}.s4 .hero::before{background:linear-gradient(transparent 62%,rgba(20,14,8,.55))}
+.s4 .copy{inset:auto auto 56px 60px;padding:0;align-items:flex-start;text-align:left;color:#fff}.s4 .copy h1{font-size:46px;margin-bottom:0;text-shadow:0 1px 24px rgba(0,0,0,.55)}
+.s4 .cta{display:none}
+/* ---- 5: quiet color and empty space */
+.s5{background:#F3EFE8;color:#1D1E1B}
+.s5 .head{background:none;border:0;height:132px;padding:0 120px}.s5 .logo{color:#1D1E1B;font-size:32px}.s5 .logo small{color:#7A5E36}
+.s5 nav{color:#1D1E1B;font-size:12px;letter-spacing:.14em;font-weight:500;gap:40px}
+.s5 .hero{height:610px;margin:0 120px;background-position:center 66%}
+.s5 .copy,.s5 .hero::before{display:none}
+.s5 .cap{display:block;margin:20px 120px 0;font:400 14px/1.5 'Hanken Grotesk';color:#5E5D56}
+/* ---- 6: put back what a stranger needs */
+.s6 .hero{height:522px}.s6 .cap{display:none}
+.s6 .line{display:flex;justify-content:space-between;align-items:flex-end;margin:40px 120px 0}
+.s6 .line h1{font:400 44px/1.12 'Libre Caslon Display';max-width:760px}
+.s6 .line p{font:400 17px/1.6 'Hanken Grotesk';text-align:right;color:#1D1E1B}.s6 .line u{text-underline-offset:5px;text-decoration-thickness:1px}
+</style></head><body>
+<div class="top"><span>Welcome to Harrow &amp; Finch!</span><span><b>FREE CONSULTATION!</b> &nbsp; Call Us Today: (708) 555-0187</span></div>
+<div class="head"><div class="logo">Harrow &amp; Finch<small>INTERIORS</small></div>
+<nav><a>Projects</a><a>Process</a><a>Inquire</a><a>About Us</a><a>Services</a><a>Gallery</a><a>Testimonials</a><a>Blog</a><a class="btn">Get a Quote</a></nav></div>
+<div class="hero"><div class="copy"><div class="kick">Turning Houses Into Homes</div><h1>Western Springs&rsquo; Premier Interior Design Experts</h1>
+<p>We are passionate about creating beautiful, unique, high-quality spaces that elevate your lifestyle. Our award-winning team is dedicated to exceeding your expectations!</p>
+<div class="cta"><a>Get Started Today!</a><a>View Our Work</a></div></div><div class="arrow l">&lsaquo;</div><div class="arrow r">&rsaquo;</div><div class="dots">&#9679;&#9675;&#9675;&#9675;</div></div>
+<div class="icons"><div><i>&#9733;</i><h3>Full-Service Design</h3><p>From concept to completion, we handle every detail.</p></div><div><i>&#10003;</i><h3>Quality Guaranteed</h3><p>Only the finest materials and craftsmanship.</p></div><div><i>&#9829;</i><h3>Client Focused</h3><p>Your satisfaction is our number one priority.</p></div><div><i>&#9998;</i><h3>Unique Solutions</h3><p>Custom designs tailored to your style and budget.</p></div></div>
+<p class="cap">The Hillside House, Western Springs. Living room.</p>
+<div class="line"><h1>Whole-home interior design for old houses in the western suburbs</h1><p>Western Springs, Illinois<br>(708) 555-0187<br><u>Tell us about your house</u></p></div>
+<script>const n=+(new URLSearchParams(location.search).get('step')||0);for(let i=1;i<=n;i++)document.body.classList.add('s'+i)</script>
+</body></html>

@@ -1,0 +1,69 @@
+{
+ "read": "2026-12-24",
+ "source": "Firms linked from Expertise.com's web designer pages for 50 US cities",
+ "firms_listed": 925,
+ "websites_read": 731,
+ "pages_read": 5006,
+ "publishes": {
+  "timeline": 178,
+  "price_for_a_website": 177,
+  "client_owns_the_site": 129,
+  "all_three": 46,
+  "none": 431
+ },
+ "timeline_weeks": {
+  "median_short_end": 4,
+  "median_long_end": 8,
+  "middle_of_range": {
+   "2_or_less": 13,
+   "over_2_to_4": 36,
+   "over_4_to_6": 46,
+   "over_6_to_8": 33,
+   "over_8_to_12": 29,
+   "over_12": 21
+  },
+  "range_includes_6_weeks": 85,
+  "a_week_or_less": 3
+ },
+ "clock_starts": {
+  "kickoff_or_signing": 46,
+  "when_content_is_ready": 12,
+  "not_stated": 120
+ },
+ "client_content_or_feedback_named_beside_timeline": 80,
+ "by_lowest_price": {
+  "under_2000": {
+   "firms": 28,
+   "weeks": [
+    3,
+    4.65
+   ]
+  },
+  "2000_to_4999": {
+   "firms": 35,
+   "weeks": [
+    4,
+    8
+   ]
+  },
+  "5000_to_9999": {
+   "firms": 16,
+   "weeks": [
+    4,
+    8
+   ]
+  },
+  "10000_and_up": {
+   "firms": 12,
+   "weeks": [
+    9,
+    16
+   ]
+  }
+ },
+ "ownership": {
+  "only_after_a_minimum_term": 5,
+  "firm_keeps_design_code_and_copy": 1,
+  "settled_in_the_agreement": 3
+ }
+}
