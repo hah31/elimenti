@@ -70,7 +70,7 @@ The two don't match exactly, so compare each with itself. The map pack for all o
 - **Elimenti was absent** from the top 30 for "squarespace web designer chicago", "squarespace designer near me", "squarespace expert chicago" and "squarespace help chicago".
 - **Few of the pages that rank are local.** Six of the "Chicago" pages belong to designers in Ontario, Texas, Minnesota, Ohio and Wyoming or to a national firm. Someone in the suburbs who can meet is the open spot. Google suggests "squarespace designer near hinsdale, il".
 - **Volume is small here and larger nationally:** in the Chicago metro "squarespace web designer" averages 20 a month (110 in November) and "squarespace help" 50. Across the US "squarespace web designer" gets 720 at $30 a click, "squarespace website redesign" 590, "squarespace expert" 210 at $42. "Squarespace support phone number" gets 2,400, but those people want Squarespace, which has no phone support.
-- **What the page has that the others don't:** counts from local Squarespace sites (`seo/data/squarespace-chicago-2026-summary.json`), what the 7.0 to 7.1 update changes, how to give access without a password, and a plain line that no Squarespace project is published yet.
+- **What the page has that the others don't:** counts from local Squarespace sites (`seo/data/squarespace-chicago-2026-summary.json`), what the 7.0 to 7.1 update changes, and how to give access without a password.
 - **In the one P68 answer, ChatGPT's first pick was a local designer whose Clutch reviews describe a Squarespace job.** A review that names the platform is worth asking for once there is such a job.
 
 ## Contractor license number study (December 24)
@@ -193,7 +193,7 @@ Questions Claude has put to him (check memory for an answer before asking again)
 
 Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `python3 seo/tools/changed_urls.py` to see what changed since its last submission, submit, then add one row per URL to `seo/ledger.csv`. New footer links touch every page, but `changed_urls.py` counts words, so they aren't a reason to resubmit anything.
 
-**Not sent to Brave yet (December 24):** `/hinsdale-web-design/`, `/`, `/website-redesign/` and `/guides/squarespace-vs-custom-website/`. The permission check stopped Claude after the first page, because Brave's form runs a "verifying you're a human being" step. Ask Hashim whether he sent them. `changed_urls.py` won't list the homepage: it went to Brave earlier the same day, before its title changed.
+**Not sent to Brave yet (December 24):** `/hinsdale-web-design/`, `/`, `/website-redesign/` and `/guides/squarespace-vs-custom-website/`. The permission check stopped Claude after the first page, because Brave's form runs a "verifying you're a human being" step. Hashim said to hold these until he gives the word. `changed_urls.py` won't list the homepage: it went to Brave earlier the same day, before its title changed.
 
 ## Tools worth knowing
 
