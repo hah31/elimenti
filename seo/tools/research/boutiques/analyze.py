@@ -14,12 +14,13 @@ from collections import defaultdict
 WORK = sys.argv[1]
 SPAM = 'bq011 bq075 bq107 bq108 bq141 bq150'.split()                          # now a gambling or sports streaming page
 NO_DNS = 'bq002 bq003 bq058 bq086 bq087 bq089 bq103 bq106 bq114 bq142'.split()   # no address at dns.google on December 24
-ERROR_PAGE = 'bq000 bq019 bq035 bq040 bq083 bq088 bq119 bq133'.split()       # expired, parked, "coming soon" or not found
-CLOSED = ['bq012']                                                             # a goodbye notice
+ERROR_PAGE = 'bq000 bq019 bq035 bq040 bq047 bq083 bq088 bq119 bq133'.split()       # expired, parked, "coming soon" or not found
+CLOSED = ['bq012', 'bq105']                                                    # a goodbye notice
 NOT_A_SHOP = 'bq027 bq041 bq132 bq146'.split()                                # T-shirt printer, travel firm, unclear, charity shop
 LATE_POPUPS = 'bq021 bq060 bq072 bq127 bq134'.split()                         # sign-up boxes that opened after the first check
 NOT_SIGNUPS = 'bq023 bq157'.split()                                           # boxes with gift cards and holiday closing
-PLACE_BY_EYE = {'bq045': False, 'bq145': True}                                # a "Charlotte" who isn't the city; an address split in two
+# Every first phone screen was checked against its screenshot. bq045 is a "Charlotte" who isn't the city; the rest are words the script missed.
+PLACE_BY_EYE = {'bq045': False, **dict.fromkeys('bq004 bq071 bq094 bq109 bq140 bq145 bq157'.split(), True)}
 HOLIDAY = 'bq018 bq031 bq109 bq124 bq130 bq140 bq144 bq151 bq157'.split()    # read in context: shipping deadlines and sales don't count
 
 DAY = r'(?:mon|tue|wed|thu|fri|sat|sun)[a-z]*\.?'
@@ -45,7 +46,7 @@ for line in open(os.path.join(WORK, 'bq.jsonl')):
 
 def readable(r):
     return (r.get('status') == 200 and len(r.get('text', '')) > 60
-            and not re.search(r'Just a moment|Access denied|Attention Required|Verifying', r.get('title', '') + r['text'][:200]))
+            and not re.search(r'Just a moment|Access denied|Attention Required|Verifying', r.get('title', '') + r['text'][:200], re.I))
 
 
 ok = [s['slug'] for s in shops if s['slug'] not in SPAM + ERROR_PAGE + CLOSED + NOT_A_SHOP and readable(runs[s['slug']].get('phone', {}))]

@@ -6,10 +6,10 @@
  "pages_read": 5006,
  "publishes": {
   "timeline": 178,
-  "price_for_a_website": 177,
+  "price_for_a_website": 176,
   "client_owns_the_site": 129,
   "all_three": 46,
-  "none": 431
+  "none": 432
  },
  "timeline_weeks": {
   "median_short_end": 4,
@@ -65,5 +65,9 @@
   "only_after_a_minimum_term": 5,
   "firm_keeps_design_code_and_copy": 1,
   "settled_in_the_agreement": 3
+ },
+ "second_look": {
+  "firms_with_no_statement_checked_again": 40,
+  "had_one_we_missed": 3
  }
 }
