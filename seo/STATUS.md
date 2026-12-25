@@ -212,6 +212,8 @@ Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `pyt
 
 **Not sent to Brave yet (December 24):** `/hinsdale-web-design/`, `/`, `/website-redesign/` and `/guides/squarespace-vs-custom-website/`. The permission check stopped Claude after the first page, because Brave's form runs a "verifying you're a human being" step. Hashim said to hold these until he gives the word. `changed_urls.py` won't list the homepage: it went to Brave earlier the same day, before its title changed.
 
+**Also waiting from the original pages round (December 24):** Google's daily limit stopped after three requests, so `/guides/questions-to-ask-a-web-designer/`, `/car-show-websites/` and `/work/burdi-clothing/` still need one if their last crawl is older than December 25. For Brave, when Hashim gives the word: those three, plus `/guides/what-makes-a-website-look-high-end/`, `/boutique-websites/`, `/guides/how-long-does-a-website-take/`, `/guides/`, `/guides/website-cost-western-suburbs/` and `/guides/website-redesign-vs-refresh/`.
+
 ## Tools worth knowing
 
 DataForSEO (connected December 24, 2026) reads Google results, links, Google Ads volumes and ChatGPT answers without touching Hashim's IP address, so use it for bulk checks and keep the browser for a last look. **Its credit ran out on December 24** (every call answers "402"), and topping it up is Hashim's decision. Without it, judge the bets with Search Console's query filter and one look in the browser.
