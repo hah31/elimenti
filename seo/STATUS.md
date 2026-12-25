@@ -70,7 +70,7 @@ The two don't match exactly, so compare each with itself. The map pack for all o
 - **Elimenti was absent** from the top 30 for "squarespace web designer chicago", "squarespace designer near me", "squarespace expert chicago" and "squarespace help chicago".
 - **Few of the pages that rank are local.** Six of the "Chicago" pages belong to designers in Ontario, Texas, Minnesota, Ohio and Wyoming or to a national firm. Someone in the suburbs who can meet is the open spot. Google suggests "squarespace designer near hinsdale, il".
 - **Volume is small here and larger nationally:** in the Chicago metro "squarespace web designer" averages 20 a month (110 in November) and "squarespace help" 50. Across the US "squarespace web designer" gets 720 at $30 a click, "squarespace website redesign" 590, "squarespace expert" 210 at $42. "Squarespace support phone number" gets 2,400, but those people want Squarespace, which has no phone support.
-- **What the page has that the others don't:** counts from local Squarespace sites (`seo/data/squarespace-chicago-2026-summary.json`), what the 7.0 to 7.1 update changes, how to give access without a password, and a plain line that no Squarespace project is published yet.
+- **What the page has that the others don't:** counts from local Squarespace sites (`seo/data/squarespace-chicago-2026-summary.json`), what the 7.0 to 7.1 update changes, and how to give access without a password.
 - **In the one P68 answer, ChatGPT's first pick was a local designer whose Clutch reviews describe a Squarespace job.** A review that names the platform is worth asking for once there is such a job.
 
 ## Contractor license number study (December 24)
@@ -129,10 +129,10 @@ Each bet is judged on its date, not before.
 
 | Bet | Live since | Judge on | Pass if | Now |
 |---|---|---|---|---|
-| **Homepage for "web design hinsdale"** (title, opening paragraph, footer link) | Dec 24 | Jan 17–24 early look, Feb 8 | Page 1 in Hashim's browser and top 10 in DataForSEO from Hinsdale; the goal is #1. If the homepage hasn't passed the Hinsdale page's old #15 by Feb 8, put the old title back | Not on page 1; #15 |
-| **`/hinsdale-web-design/` for "wordpress web design hinsdale il"** | Dec 24 | Jan 17–24 early look, Feb 8 | #1 in Hashim's browser | #3; #7 in DataForSEO |
+| **Homepage for "web design hinsdale"** (title, opening paragraph, footer link) | Dec 24 | Jan 17–24 early look, Feb 8 | Page 1 in Hashim's browser, and the homepage averaging under 10 in Search Console for searches containing "web design hinsdale"; the goal is #1. If by Feb 8 it hasn't beaten 13.7, the Hinsdale page's last daily position before the change, put the old title back | Not on page 1; #15 in DataForSEO. Google re-read the page the same evening |
+| **`/hinsdale-web-design/` for "wordpress web design hinsdale il"** | Dec 24 | Jan 17–24 early look, Feb 8 | #1 in Hashim's browser | #3; #7 in DataForSEO. Google re-read the page the same evening |
 | **`/oak-brook-web-design/`, unchanged** (the comparison) | Ongoing | Feb 8 | Top 10 on average for "web design oak brook". If it climbs as much as Hinsdale, the December 24 change isn't what did it | 38.0 on average (7 days, December 20); #7 for "web design oak brook il" that day; #12 in DataForSEO |
-| **`/squarespace-designer-chicago/`** | Dec 24 | Jan 7 (indexed), then Jan 21–28 (positions) | Top 20 for "squarespace web designer chicago", "squarespace designer near me" or "squarespace help chicago"; ChatGPT names Elimenti for P68 | Absent from the top 30 on all; P68 and P69 absent |
+| **`/squarespace-designer-chicago/`** | Dec 24 | Jan 21–28 (positions) | Top 20 for "squarespace web designer chicago", "squarespace designer near me" or "squarespace help chicago"; ChatGPT names Elimenti for P68 | Indexed within four hours of going live. Before that, absent from the top 30 on all; P68 and P69 absent |
 | Contractor guide rebuilt to 25 firms with screenshots | Dec 15 | Dec 29 first look, then mid-January | Heading under 20; "best contractor websites" in the top 10 by Mar 15 | 43.3 overall (28 days); "best contractor websites" 21.2 (7 days, December 20) |
 | Car club pages | Ongoing | Dec 29 | All three under 8 by Mar 15 | 13.1, 16.1, 24.5 |
 | Landscaping and catering example guides | Dec 16 | Dec 30 (indexed, first impressions), then Jan 13–20 (positions) | Each guide becomes the page Google shows for its "best ... websites" search | Both indexed: 44.5 and 17.5 |
@@ -167,7 +167,7 @@ One thing did change on every page, frozen ones included: on December 24 the foo
 - **Sundays:** the weekly scorecard (a scheduled task, 3:33pm Chicago time).
 - **Dec 29–30:** contractor and car club first look; landscaping and catering guides.
 - **Jan 2–3:** whether `/move-to-wordpress/`, the salon service pages, `/financial-advisor-websites/` and `/elementor-developer/` are indexed.
-- **Jan 7:** whether the license study and `/squarespace-designer-chicago/` are indexed, whether Google shows the new Hinsdale titles, and whether any pitch has run.
+- **Jan 7:** whether the license study is indexed, whether Google shows the new Hinsdale titles, and whether any pitch has run.
 - **Jan 8:** town pages, and the suburb searches in `seo/archive/summary-2026-12-14-suburbs.md`.
 - **Jan 10:** the site name in Google results.
 - **Jan 13–20:** landscaping, catering, cost guide and home builder positions.
@@ -193,9 +193,11 @@ Questions Claude has put to him (check memory for an answer before asking again)
 
 Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `python3 seo/tools/changed_urls.py` to see what changed since its last submission, submit, then add one row per URL to `seo/ledger.csv`. New footer links touch every page, but `changed_urls.py` counts words, so they aren't a reason to resubmit anything.
 
+**Not sent to Brave yet (December 24):** `/hinsdale-web-design/`, `/`, `/website-redesign/` and `/guides/squarespace-vs-custom-website/`. The permission check stopped Claude after the first page, because Brave's form runs a "verifying you're a human being" step. Hashim said to hold these until he gives the word. `changed_urls.py` won't list the homepage: it went to Brave earlier the same day, before its title changed.
+
 ## Tools worth knowing
 
-DataForSEO (connected December 24, 2026) reads Google results, links, Google Ads volumes and ChatGPT answers without touching Hashim's IP address, so use it for bulk checks and keep the browser for a last look.
+DataForSEO (connected December 24, 2026) reads Google results, links, Google Ads volumes and ChatGPT answers without touching Hashim's IP address, so use it for bulk checks and keep the browser for a last look. **Its credit ran out on December 24** (every call answers "402"), and topping it up is Hashim's decision. Without it, judge the bets with Search Console's query filter and one look in the browser.
 
 - **Google results from Hinsdale:** `serp_organic_live_advanced` with location `Hinsdale,Illinois,United States`, depth 30, `max_crawl_pages` 3, `resolve_goto_urls` false, and `resolve_poisoned_results` left on. One call at a time; parallel calls drop the connection. Positions run lower than in Hashim's browser, so compare each source with itself.
 - **Local volumes:** `kw_data_google_ads_search_volume` with location `Chicago, IL,United States`. It returns ten keywords a call.
