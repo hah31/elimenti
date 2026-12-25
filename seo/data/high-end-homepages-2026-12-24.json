@@ -1,0 +1,122 @@
+{
+ "read": "2026-12-24",
+ "screen": "1440x900",
+ "groups": {
+  "ad100_designers": {
+   "homepages": 91,
+   "median": {
+    "typefaces": 2,
+    "type_sizes": 3,
+    "largest_text_px": 22,
+    "words_first_screen": 6,
+    "words_page": 38,
+    "photo_share_first_screen_pct": 80.0,
+    "menu_items": 3,
+    "first_load_mb": 4.7
+   },
+   "percent": {
+    "filled_button_first_screen": 5,
+    "exclamation_mark": 7,
+    "best_premier_quality_or_passion": 8,
+    "any_of_a_longer_list_of_praise_words": 14,
+    "says_luxury": 4,
+    "largest_text_bold": 10,
+    "phone_shown": 18,
+    "h1_with_text": 38,
+    "25_words_or_fewer": 47,
+    "dark_first_screen": 25
+   }
+  },
+  "other_designers_and_architects": {
+   "homepages": 88,
+   "median": {
+    "typefaces": 2.0,
+    "type_sizes": 6.0,
+    "largest_text_px": 45.0,
+    "words_first_screen": 16.0,
+    "words_page": 232.5,
+    "photo_share_first_screen_pct": 64.4,
+    "menu_items": 5.0,
+    "first_load_mb": 3.6
+   },
+   "percent": {
+    "filled_button_first_screen": 17,
+    "exclamation_mark": 28,
+    "best_premier_quality_or_passion": 45,
+    "any_of_a_longer_list_of_praise_words": 59,
+    "says_luxury": 12,
+    "largest_text_bold": 34,
+    "phone_shown": 59,
+    "h1_with_text": 55,
+    "25_words_or_fewer": 15,
+    "dark_first_screen": 18
+   }
+  },
+  "us_restaurants_two_or_three_michelin_stars": {
+   "homepages": 52,
+   "median": {
+    "typefaces": 2.0,
+    "type_sizes": 4.0,
+    "largest_text_px": 30.0,
+    "words_first_screen": 14.0,
+    "words_page": 88.5,
+    "photo_share_first_screen_pct": 73.2,
+    "menu_items": 2.0,
+    "first_load_mb": 2.6
+   },
+   "percent": {
+    "filled_button_first_screen": 19,
+    "exclamation_mark": 17,
+    "best_premier_quality_or_passion": 27,
+    "any_of_a_longer_list_of_praise_words": 42,
+    "says_luxury": 8,
+    "largest_text_bold": 12,
+    "phone_shown": 52,
+    "h1_with_text": 56,
+    "25_words_or_fewer": 21,
+    "dark_first_screen": 37
+   }
+  },
+  "other_restaurants": {
+   "homepages": 87,
+   "median": {
+    "typefaces": 2,
+    "type_sizes": 7,
+    "largest_text_px": 56,
+    "words_first_screen": 24,
+    "words_page": 271,
+    "photo_share_first_screen_pct": 76.9,
+    "menu_items": 6,
+    "first_load_mb": 2.8
+   },
+   "percent": {
+    "filled_button_first_screen": 40,
+    "exclamation_mark": 68,
+    "best_premier_quality_or_passion": 46,
+    "any_of_a_longer_list_of_praise_words": 63,
+    "says_luxury": 1,
+    "largest_text_bold": 46,
+    "phone_shown": 84,
+    "h1_with_text": 70,
+    "25_words_or_fewer": 2,
+    "dark_first_screen": 34
+   }
+  }
+ },
+ "tried": {
+  "ad100_designers": 100,
+  "other_designers_and_architects": 110,
+  "us_restaurants_two_or_three_michelin_stars": 57,
+  "other_restaurants": 110
+ },
+ "ad100_platforms": {
+  "Squarespace": 22,
+  "WordPress": 19,
+  "Shopify": 9,
+  "Wix": 3,
+  "Webflow": 2,
+  "Cargo": 2,
+  "GoDaddy": 1,
+  "none recognized": 33
+ }
+}

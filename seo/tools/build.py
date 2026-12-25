@@ -91,6 +91,10 @@ HEADINGS = '2026-12-24'
 # Squarespace sites, the homepage retitled for Hinsdale searches and the Hinsdale page pointed at WordPress searches.
 # The reasoning is in the pull request; the bets are in seo/STATUS.md.
 SQUARESPACE = '2026-12-24'
+# Original pages pass: the high-end guide, the boutique page and the two hiring guides rebuilt on new measurements
+# (seo/data/*-2026-12-24.json), photos and first-hand notes on the car show page, and "most projects launch" gone
+# from every page. The reasoning is in the pull request; the bets are in seo/STATUS.md.
+ORIGINAL = '2026-12-24'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -399,7 +403,7 @@ PAGES = [
          schema=[]),
 
     # Services
-    dict(path='/custom-websites/', file='custom-websites/index.html', lastmod=CONTRACTORS,
+    dict(path='/custom-websites/', file='custom-websites/index.html', lastmod=ORIGINAL,
          title='Custom Website Design for Independent Businesses | Elimenti',
          description='Custom-designed websites for independent businesses across the US, built on WordPress or custom-coded. Copywriting and a basic SEO setup are included.',
          crumbs=[('Custom websites', '/custom-websites/')],
@@ -649,9 +653,9 @@ PAGES = [
          schema=[service('/landscape-design-websites/', 'Landscaping and lawn care website design',
                          'Websites for landscapers, landscape design-build firms and lawn care companies, built on WordPress or custom-coded: project pages by problem solved, design-build kept separate from maintenance, lawn care programs with a price or a short path to one, service areas and license numbers.',
                          area=US, audience='Landscaping, landscape design-build and lawn care companies')]),
-    dict(path='/boutique-websites/', file='boutique-websites/index.html', lastmod=NEW,
+    dict(path='/boutique-websites/', file='boutique-websites/index.html', lastmod=ORIGINAL,
          title='Boutique Website Design for Independent Shops | Elimenti',
-         description='Websites for independent boutiques and showrooms in the Chicago suburbs: photo-led, fast on phones and linked to your store.',
+         description="Boutique website design that puts the shop first: hours, events and directions before the cart. With what we found on 107 independent shops' websites.",
          crumbs=[('Industries', IND), ('Boutique websites', '/boutique-websites/')],
          schema=[service('/boutique-websites/', 'Boutique website design',
                          'Websites for independent boutiques, showrooms and specialty shops, built on WordPress or custom-coded.', audience='Independent boutiques and showrooms')]),
@@ -672,14 +676,14 @@ PAGES = [
 
     # Niche cluster, added 2026-11-18. Google's results for these searches were templates and
     # galleries with no studios (checked that day); see seo/archive/summary-2026-11-18.md.
-    dict(path='/automotive-websites/', file='automotive-websites/index.html', lastmod=VOLUME,
+    dict(path='/automotive-websites/', file='automotive-websites/index.html', lastmod=ORIGINAL,
          title='Automotive Website Design for Clubs and Shops | Elimenti',
          description='Websites for car clubs, shows, storage, restoration shops, classic car dealers, exotic rentals, detailers and race teams. Hinsdale, IL, working US-wide.',
          crumbs=[('Industries', IND), ('Automotive websites', '/automotive-websites/')],
          schema=[service('/automotive-websites/', 'Automotive website design',
                          'Websites for car clubs, car shows and concours, collector car storage facilities, restoration and custom shops, classic and collector car dealers, exotic car rental companies, detailing and paint protection studios and race teams, built on WordPress or custom-coded. Not franchise dealership sites with inventory feeds.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Car clubs, car event organizers, collector car storage facilities, restoration shops, classic car dealers, exotic car rental companies, detailers and race teams')]),
-    dict(path='/car-show-websites/', file='car-show-websites/index.html', lastmod=LOCATIONS,
+    dict(path='/car-show-websites/', file='car-show-websites/index.html', lastmod=ORIGINAL,
          title='Car Show & Concours Website Design | Elimenti',
          description='Websites for car shows, concours and cars-and-coffee series: entry pages, spectator info, sponsors, results and an archive. Hinsdale, IL, working US-wide.',
          crumbs=[('Automotive websites', '/automotive-websites/'), ('Car show websites', '/car-show-websites/')],
@@ -843,7 +847,7 @@ PAGES = [
                          audience='Art galleries')]),
 
     # Guides
-    dict(path='/guides/', file='guides/index.html', lastmod=STUDY,
+    dict(path='/guides/', file='guides/index.html', lastmod=ORIGINAL,
          title='Website Guides for Business Owners | Elimenti',
          description='Plain-English website guides for independent business owners, grouped by question: cost, timing, platforms, hiring, redesigns and local search.',
          crumbs=[('Guides', '/guides/')],
@@ -858,7 +862,7 @@ PAGES = [
                       '/guides/car-club-website-builders/', '/guides/car-show-website-examples/', '/guides/construction-company-website-examples/',
                       '/guides/landscaping-website-examples/', '/guides/catering-website-examples/', '/guides/food-truck-website-examples/', '/guides/salon-website-examples/',
                       '/research/western-suburbs-website-report-2026/', LICENSE_PATH)]}]),
-    dict(path='/guides/website-cost-western-suburbs/', file='guides/website-cost-western-suburbs/index.html', lastmod=LANDSCAPERS, og_type='article',
+    dict(path='/guides/website-cost-western-suburbs/', file='guides/website-cost-western-suburbs/index.html', lastmod=ORIGINAL, og_type='article',
          title='Web Design Cost in Chicago: 2026 Website Prices | Elimenti',
          description='What web design costs in Chicago in 2026: builder plans, agency quotes and upkeep, each price with its source, and what to ask before you hire.',
          crumbs=[('Guides', '/guides/'), ('Website cost guide', '/guides/website-cost-western-suburbs/')],
@@ -872,13 +876,13 @@ PAGES = [
          schema=[article('/guides/squarespace-vs-custom-website/', 'Squarespace or a custom website: which one fits your business',
                          'An honest comparison for independent businesses: what Squarespace does well, where a custom site pulls ahead, three-year costs and how to choose.',
                          TODAY, CHANGED)]),
-    dict(path='/guides/what-makes-a-website-look-high-end/', file='guides/what-makes-a-website-look-high-end/index.html', lastmod=CHANGED, og_type='article',
-         title='What Makes a Website Look High-End | Elimenti',
-         description='The details that make a business website look high-end or cheap: type, photography, restraint, copy, speed and the small things customers notice first.',
+    dict(path='/guides/what-makes-a-website-look-high-end/', file='guides/what-makes-a-website-look-high-end/index.html', lastmod=ORIGINAL, og_type='article',
+         title='What Makes a Website Look High-End? 318 Sites Measured',
+         description='We measured 318 homepages, from AD100 designers to local restaurants, to see what makes a website look high-end. Then we changed one page, step by step.',
          crumbs=[('Guides', '/guides/'), ('What makes a site look high-end', '/guides/what-makes-a-website-look-high-end/')],
          schema=[article('/guides/what-makes-a-website-look-high-end/', 'What makes a website look high-end',
-                         'The details that make a business website look high-end or cheap: type, photography, restraint, copy, speed and the small things customers notice first.',
-                         TODAY, CHANGED)]),
+                         'We measured 318 homepages, from AD100 designers to local restaurants, to see what makes a website look high-end. Then we changed one page, step by step.',
+                         TODAY, ORIGINAL)]),
 
     dict(path='/guides/wix-squarespace-wordpress-or-custom/', file='guides/wix-squarespace-wordpress-or-custom/index.html', lastmod=WORDPRESS, og_type='article',
          title='Wix vs Squarespace vs WordPress vs Custom | Elimenti',
@@ -887,13 +891,13 @@ PAGES = [
          schema=[article('/guides/wix-squarespace-wordpress-or-custom/', 'Wix, Squarespace, WordPress or custom: which fits your business',
                          'Wix, Squarespace, WordPress or custom code for an independent business: cost, speed, editing and ownership compared, with data from 150 local sites.',
                          TODAY, CHANGED)]),
-    dict(path='/guides/questions-to-ask-a-web-designer/', file='guides/questions-to-ask-a-web-designer/index.html', lastmod=CHANGED, og_type='article',
+    dict(path='/guides/questions-to-ask-a-web-designer/', file='guides/questions-to-ask-a-web-designer/index.html', lastmod=ORIGINAL, og_type='article',
          title='Questions to Ask a Web Designer Before You Sign | Elimenti',
-         description='Fourteen questions to ask a web designer before you sign, what a good answer sounds like, the red flags, and how Elimenti answers each one.',
+         description="We read 731 web design firms' websites. Six in ten don't say who owns the site, what it costs or how long it takes. Ask these fourteen questions.",
          crumbs=[('Guides', '/guides/'), ('Questions to ask a web designer', '/guides/questions-to-ask-a-web-designer/')],
          schema=[article('/guides/questions-to-ask-a-web-designer/', 'Questions to ask a web designer before you sign',
-                         'Fourteen questions to ask a web designer before you sign, what a good answer sounds like, the red flags, and how Elimenti answers each one.',
-                         TODAY, CHANGED)]),
+                         "We read 731 web design firms' websites. Six in ten don't say who owns the site, what it costs or how long it takes. Ask these fourteen questions.",
+                         TODAY, ORIGINAL)]),
     dict(path='/guides/web-designer-disappeared/', file='guides/web-designer-disappeared/index.html', lastmod=LANDSCAPERS, og_type='article',
          title='What to Do If Your Web Designer Disappears | Elimenti',
          description='Web designer disappeared? Find who holds your domain, hosting and logins, get each one back, and keep the handoff list that stops it happening again.',
@@ -926,13 +930,13 @@ PAGES = [
          schema=[article('/guides/website-redesign-vs-refresh/', 'Website redesign or refresh: how to tell which you need',
                          'Redesign or refresh? A fifteen-minute scorecard for your own website, what each result means, and how each option is priced and how long it takes.',
                          TODAY, CHANGED)]),
-    dict(path='/guides/how-long-does-a-website-take/', file='guides/how-long-does-a-website-take/index.html', lastmod=AEO, og_type='article',
-         title='How Long Does a Custom Website Take? | Elimenti',
-         description='How long a custom website takes, what each stage waits on, what adds weeks and a checklist to get ready. Most of our projects launch in 4 to 6 weeks.',
+    dict(path='/guides/how-long-does-a-website-take/', file='guides/how-long-does-a-website-take/index.html', lastmod=ORIGINAL, og_type='article',
+         title='How Long Does It Take to Build a Website? 175 Firms Say',
+         description='Four to eight weeks is the middle answer from 175 US web design firms. See how price changes the wait, when the clock starts and what adds weeks.',
          crumbs=[('Guides', '/guides/'), ('How long a website takes', '/guides/how-long-does-a-website-take/')],
-         schema=[article('/guides/how-long-does-a-website-take/', 'How long a custom website takes',
-                         'How long a custom website takes, what each stage waits on, what adds weeks and a checklist to get ready.',
-                         TODAY, CHANGED)]),
+         schema=[article('/guides/how-long-does-a-website-take/', 'How long it takes to build a website',
+                         'Four to eight weeks is the middle answer from 175 US web design firms. See how price changes the wait, when the clock starts and what adds weeks.',
+                         TODAY, ORIGINAL)]),
     dict(path='/guides/med-spa-website-cost/', file='guides/med-spa-website-cost/index.html', lastmod=CHANGED, og_type='article',
          title='Med Spa Website Cost: Prices and an Example | Elimenti',
          description='What a med spa website costs: market prices, what drives the price, a first-year budget line by line and the patient-privacy items to plan for.',
@@ -940,7 +944,7 @@ PAGES = [
          schema=[article('/guides/med-spa-website-cost/', 'What a med spa website costs',
                          'What a med spa website costs: market prices, what drives the price, a first-year budget line by line and the patient-privacy items to plan for.',
                          TODAY, CHANGED)]),
-    dict(path='/guides/local-seo-for-boutiques/', file='guides/local-seo-for-boutiques/index.html', lastmod=TODAY, og_type='article',
+    dict(path='/guides/local-seo-for-boutiques/', file='guides/local-seo-for-boutiques/index.html', lastmod=ORIGINAL, og_type='article',
          title='Local SEO for Boutiques in the Suburbs | Elimenti',
          description='Local SEO for an independent boutique: your Google Business Profile, reviews, the pages worth having and the small website fixes that make the phone ring.',
          crumbs=[('Guides', '/guides/'), ('Local SEO for boutiques', '/guides/local-seo-for-boutiques/')],
@@ -1176,7 +1180,7 @@ PAGES = [
                             {'@type': 'GeneralContractor', 'name': 'ABN Construction Group', 'url': 'https://abnconstruction.com/',
                              'address': {'@type': 'PostalAddress', 'addressLocality': 'Lombard', 'addressRegion': 'IL', 'addressCountry': 'US'}},
                             ['/assets/img/work/abn-construction-group-desktop-1200.webp', '/assets/img/work/abn-construction-group-phone.webp'])]),
-    dict(path='/work/burdi-clothing/', file='work/burdi-clothing/index.html', lastmod=SUBURBS, nav='work',
+    dict(path='/work/burdi-clothing/', file='work/burdi-clothing/index.html', lastmod=ORIGINAL, nav='work',
          title='Burdi Clothing Website Edits Case Study, Hinsdale | Elimenti',
          description='Elimenti makes targeted edits to Burdi Clothing\'s WordPress site in Hinsdale, including the pages for its charity car shows and a book signing.',
          crumbs=[('Work', '/work/'), ('Burdi Clothing', '/work/burdi-clothing/')],

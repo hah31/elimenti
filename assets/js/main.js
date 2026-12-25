@@ -71,6 +71,56 @@
         });
     });
 
+    /* ---------- Step-by-step example ----------
+     * The steps are a list of pictures in the HTML. This shows one at a time in the
+     * same spot, so each change is easy to see. Arrow keys move between steps.
+     */
+
+    document.querySelectorAll('.makeover__steps').forEach(function (list) {
+        var steps = Array.prototype.slice.call(list.children);
+        var bar = document.createElement('div');
+        bar.className = 'makeover__bar';
+        bar.setAttribute('role', 'tablist');
+        bar.setAttribute('aria-label', list.getAttribute('aria-label') || 'Steps');
+        list.removeAttribute('aria-label');
+        list.setAttribute('role', 'presentation');
+        var tabs = steps.map(function (step, i) {
+            var tab = document.createElement('button');
+            tab.type = 'button';
+            tab.className = 'makeover__tab';
+            tab.id = 'makeover-tab-' + i;
+            tab.textContent = step.getAttribute('data-tab');
+            tab.setAttribute('role', 'tab');
+            tab.setAttribute('aria-controls', 'makeover-step-' + i);
+            step.id = 'makeover-step-' + i;
+            step.setAttribute('role', 'tabpanel');
+            step.setAttribute('aria-labelledby', tab.id);
+            tab.addEventListener('click', function () { show(i); });
+            bar.appendChild(tab);
+            return tab;
+        });
+        var show = function (n, focus) {
+            steps.forEach(function (step, i) {
+                step.hidden = i !== n;
+                tabs[i].setAttribute('aria-selected', i === n ? 'true' : 'false');
+                tabs[i].tabIndex = i === n ? 0 : -1;
+            });
+            // Fetch the next picture now, so the swap doesn't flash.
+            var next = steps[n + 1] && steps[n + 1].querySelector('img');
+            if (next) next.loading = 'eager';
+            if (focus) tabs[n].focus();
+        };
+        bar.addEventListener('keydown', function (event) {
+            var move = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[event.key];
+            if (!move) return;
+            event.preventDefault();
+            var now = tabs.indexOf(document.activeElement);
+            show((now + move + tabs.length) % tabs.length, true);
+        });
+        list.parentNode.insertBefore(bar, list);
+        show(0);
+    });
+
     /* ---------- Mobile menu ----------
      * The links live in the HTML. Below 768px the .js class (set in <head>)
      * turns the menu into an overlay that this button opens and closes.
