@@ -2,7 +2,7 @@
 
 The one live file for SEO work. Every SEO round and the weekly scorecard **rewrite** it; nobody appends to it. History lives in git and `seo/archive/`. Every number carries the date it was read: recheck anything older than 7 days before acting on it.
 
-**Last rewritten:** December 24, 2026, at the end of the Squarespace and Hinsdale round. Search Console was read that day; Bing numbers are from December 20.
+**Last rewritten:** December 24, 2026, at the end of the original pages round. Search Console was read that day; Bing numbers are from December 20.
 
 ## Scoreboard
 
@@ -72,6 +72,22 @@ The two don't match exactly, so compare each with itself. The map pack for all o
 - **Volume is small here and larger nationally:** in the Chicago metro "squarespace web designer" averages 20 a month (110 in November) and "squarespace help" 50. Across the US "squarespace web designer" gets 720 at $30 a click, "squarespace website redesign" 590, "squarespace expert" 210 at $42. "Squarespace support phone number" gets 2,400, but those people want Squarespace, which has no phone support.
 - **What the page has that the others don't:** counts from local Squarespace sites (`seo/data/squarespace-chicago-2026-summary.json`), what the 7.0 to 7.1 update changes, and how to give access without a password.
 - **In the one P68 answer, ChatGPT's first pick was a local designer whose Clutch reviews describe a Squarespace job.** A review that names the platform is worth asking for once there is such a job.
+
+## Pages rebuilt on our own counts (December 24)
+
+Hashim asked for pages a stranger would learn something from that ten other agency sites don't have. Five got one, each from data nobody else publishes or from first-hand experience:
+
+| Page | What's new | Last 28 days before the change |
+|---|---|---|
+| `/guides/what-makes-a-website-look-high-end/` | 315 homepages measured: AD100 designers and starred restaurants against ordinary firms in the same trades. One made-up homepage changed in seven steps | 10 impressions at 25.8 |
+| `/boutique-websites/` | 110 independent clothing shops opened on a phone, two drawn phone screens, Burdi's four event pages with the day each went live | 4 at 50.2 |
+| `/guides/how-long-does-a-website-take/` | Published timelines of 178 web design firms, with prices for 91 of them | None |
+| `/guides/questions-to-ask-a-web-designer/` | What 731 firms say in public about price, timeline and ownership | None |
+| `/car-show-websites/` | What running a 200-car meet taught Hashim, with a photo of it | None |
+
+- **Don't expect much traffic by itself.** Volumes: "luxury website design" 320, "how long does it take to build a website" 480, "boutique websites" 390, "high end website design" 50. The bigger use is as something worth linking to or quoting.
+- **The finding most likely to earn a mention:** 6 of 160 boutique web addresses, and 3 of 110 restaurant ones, now open gambling or sports streaming pages. Small samples, so say "in our sample".
+- **"Most projects launch in four to six weeks" is gone** from the last 14 pages that said it. Three of them were inside a freeze (`/wordpress-websites/`, `/move-to-wordpress/` and the Timeline line in the at-a-glance block on `/about/`). One sentence each was changed anyway, because it wasn't true.
 
 ## Contractor license number study (December 24)
 
@@ -145,6 +161,7 @@ Each bet is judged on its date, not before.
 | `/financial-advisor-websites/` (Marketing Rule, Form CRS, FINRA 2210, all linked) | Dec 20 | Jan 3 (indexed), then Jan 17–24 (positions) | Top 30 for "financial advisor website design" (170 a month) or "websites for financial advisors" (480); ChatGPT names Elimenti for P50 or P51 | Baseline: P50 and P51 absent |
 | `/elementor-developer/` (takeovers, updates, Pro license, version 4, ABN's page as the example) | Dec 20 | Jan 3 (indexed), then Jan 17–24 (positions) | Top 10 for "elementor developer chicago" and top 30 for "elementor website designer"; ChatGPT names Elimenti for P55 or P56 and keeps it first for P54 | Baseline: absent from page 1 of all five Google searches; P54 1st, P40, P55 and P56 absent |
 | At-a-glance block at the top of `/about/` | Dec 20 | Jan 17–24 | ChatGPT stops quoting old prices for P48 and P49; Copilot keeps citing `/about/` | P48, P49 and P70 quote old prices |
+| Five pages rebuilt on our own counts (table above) | Dec 24 | Jan 7 (re-read by Google), then Jan 21–28 (positions) | Top 30 for "luxury website design" or "how long does it take to build a website"; `/boutique-websites/` in the top 20 for "boutique website design"; by Mar 15, one site linking to any of them | See the table |
 | Contractor license number study | Dec 24 | Jan 7 (indexed), then Feb 12 (links and coverage) | 3 new sites linking to it, at least one a trade or business outlet; ChatGPT cites it for P64 | Live. P63 to P67 don't mention Elimenti |
 | Facts round: results and project facts on the homepage, results on `/work/`, Joomla on the homepage, `/faq/` and `/website-redesign/` | Dec 21 | Jan 18–25 | ChatGPT keeps Elimenti first for P58 and P61, names it for P59, and repeats a client result for P62 | P58 1st, P61 recommended first, P59 and P60 absent, P62 repeats no result |
 | Plain H1s on the homepage, `/work/`, `/areas/` and `/pricing/` (they were slogans or labels). The homepage and `/work/` changed inside the facts round's window, so read that bet with it in mind | Dec 24 | Jan 18–25 | No ranking bet on its own: Google reads the new H1s, and none of the four pages loses position | Live |
@@ -157,7 +174,7 @@ Links only, nothing else, so each check shows what its round did:
 - **Until December 29:** the contractor guide, `/construction-company-websites/` and the three car club pages.
 - **Until January 16–23:** `/wordpress-websites/`, `/move-to-wordpress/`, `/guides/food-truck-website-examples/`, `/food-truck-websites/`.
 - **Until January 17–24:** `/salon-websites/`, `/esthetician-websites/`, `/guides/salon-website-examples/`, `/financial-advisor-websites/`, `/elementor-developer/`, and the at-a-glance block on `/about/`.
-- **Until January 21–28:** `/squarespace-designer-chicago/`.
+- **Until January 21–28:** `/squarespace-designer-chicago/`, `/guides/what-makes-a-website-look-high-end/`, `/boutique-websites/`, `/guides/how-long-does-a-website-take/`, `/guides/questions-to-ask-a-web-designer/`, `/car-show-websites/`.
 - **Until February 8:** `/hinsdale-web-design/`, `/oak-brook-web-design/`, and the homepage's title, description, H1 and first paragraph. The rest of the homepage can change.
 
 One thing did change on every page, frozen ones included: on December 24 the footer gained a Squarespace link and its first line now links the homepage as "Web design in Hinsdale, IL". Keep it in mind when reading any of these checks.
@@ -167,14 +184,14 @@ One thing did change on every page, frozen ones included: on December 24 the foo
 - **Sundays:** the weekly scorecard (a scheduled task, 3:33pm Chicago time).
 - **Dec 29–30:** contractor and car club first look; landscaping and catering guides.
 - **Jan 2–3:** whether `/move-to-wordpress/`, the salon service pages, `/financial-advisor-websites/` and `/elementor-developer/` are indexed.
-- **Jan 7:** whether the license study is indexed, whether Google shows the new Hinsdale titles, and whether any pitch has run.
+- **Jan 7:** whether the license study is indexed, whether Google shows the new Hinsdale titles and has re-read the five rebuilt pages, and whether any pitch has run.
 - **Jan 8:** town pages, and the suburb searches in `seo/archive/summary-2026-12-14-suburbs.md`.
 - **Jan 10:** the site name in Google results.
 - **Jan 13–20:** landscaping, catering, cost guide and home builder positions.
 - **Jan 16–23:** WordPress pages and the food truck guide, with ChatGPT P39 to P42.
 - **Jan 17–24:** salon pages and guide, the financial advisor page, the Elementor page and the at-a-glance block, with ChatGPT P43 to P51 and P54 to P57; early look at both Hinsdale searches, with P70.
-- **Jan 18–25:** ChatGPT P58 to P62, and the three client Google positions quoted on the homepage, `/work/`, the ABN and Burdi case studies and `llms.txt`. If one has slipped from first, change the copy.
-- **Jan 21–28:** Squarespace positions, with ChatGPT P68 and P69.
+- **Jan 18–25:** ChatGPT P58 to P62, and the three client Google positions quoted on the homepage, `/work/`, the ABN and Burdi case studies and `llms.txt` (Burdi's two are also on `/boutique-websites/` and `/car-show-websites/`). If one has slipped from first, change the copy.
+- **Jan 21–28:** Squarespace positions, with ChatGPT P68 and P69; the five rebuilt pages.
 - **Feb 8:** results review, including the Hinsdale and Oak Brook bets. **Feb 12:** links and coverage from the study, with ChatGPT P63 to P67. **Mar 15:** 90-day review against the plan's targets.
 - **Monthly:** the AI answer check in `seo/ai-prompts.md`. The full check (every prompt on ChatGPT, Gemini, Perplexity and Google AI Mode) is still due.
 
@@ -221,6 +238,8 @@ Ideas, not orders. Each round adds its own, cuts stale ones and re-ranks by data
 12. **Next higher-paying examples guide:** luxury custom home builders or interior designers ("best interior designer websites" 480).
 13. **Joomla to WordPress page or a Joomla section on `/move-to-wordpress/`,** after that page's January 16–23 check.
 14. **Never measured yet:** Google Images for the guides' screenshots, starting with the salon guide.
+15. **"Your old web address may be a casino now."** Hijacked shop domains turned up by accident in the boutique count. A larger count (a few thousand small business addresses from OpenStreetMap, one region) could be a study local papers would run. Check first whether someone has already published one.
+16. **Pages still thin on anything original:** `/site-care/`, `/custom-websites/`, `/interior-designer-websites/`, `/med-spa-websites/` and its cost guide. The high-end data already holds 180 designers' homepages, so the interior designer page is the cheapest to lift.
 
 Checked and set aside: adding words, town mentions or "web design" to town pages (no effect across 16 suburbs, December 24); our own 50-state table of license advertising rules (LazerSEO published one December 22); a contractor speed or lead study (nine already on page 1, December 24); Ahrefs' free authority checker (blocked by a human check, December 20; DataForSEO gives link counts instead); restaurants and wineries (December 19); "salon booking website" and consumer-intent "nail salon website" and "barbershop websites" (December 20); "elementor developer", "hire elementor developer" and "elementor expert" (documentation, marketplaces and job boards, December 20); "joomla developer" (the same, December 21); building up Western Springs (near the top with almost no searches).
 
@@ -228,8 +247,8 @@ Checked and set aside: adding words, town mentions or "web design" to town pages
 
 Newest first, one line each. Keep five.
 
+- **Dec 24 (original pages round):** five pages rebuilt on our own counts or first-hand experience, two of Burdi's case study claims corrected, the "most projects launch" line removed everywhere, client photos added to two pages; 12 keyword rows.
 - **Dec 24 (Squarespace and Hinsdale round):** `/squarespace-designer-chicago/` with counts from local Squarespace sites, linked from the footer and thirteen pages; the homepage retitled for "web design hinsdale" and the Hinsdale page rewritten for WordPress searches, after a 16-suburb test of links against content; ChatGPT P68 to P70 as baselines; 32 keyword rows.
 - **Dec 24 (H1 check):** headings on all 91 sitemap pages read; four vague H1s made plain; a light H2/H3 suggestion added to `CLAUDE.md`. The H2 "How pricing works" is on 34 pages: name the trade when a page is next edited.
 - **Dec 24 (contractor study round):** `/research/contractor-license-number-study/` with a CSV and chart to reuse, linked from the footer, guides hub and four contractor pages; ten pitch drafts for Hashim; ChatGPT P63 to P67 and three Google searches as baselines; 34 keyword rows.
 - **Dec 21 (facts round):** homepage results and project facts, results on `/work/` and two case studies, Joomla builds and moves stated, "most projects launch" reworded as a plan on the core pages; nine homepages audited for facts; ChatGPT P58 to P62 and seven Google searches as baselines.
-- **Dec 20 (Elementor round):** `/elementor-developer/`, linked from the footer and eleven pages; 25 Elementor keyword lookups, five live Google searches, and ChatGPT P40 and P54 to P57 as baselines.
