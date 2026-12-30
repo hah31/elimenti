@@ -95,6 +95,10 @@ SQUARESPACE = '2026-12-24'
 # (seo/data/*-2026-12-24.json), photos and first-hand notes on the car show page, and "most projects launch" gone
 # from every page. The reasoning is in the pull request; the bets are in seo/STATUS.md.
 ORIGINAL = '2026-12-24'
+# One-time WordPress pass: a page for owners who need a fix or an update once, with no plan and no redesign, its own
+# short form, and Site Care, the contact page and the FAQ pointed at it. Counts: seo/data/one-time-wordpress-2026-12-30.json.
+# The reasoning is in the pull request; the bets are in seo/STATUS.md.
+ONETIME = '2026-12-30'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -186,6 +190,7 @@ BUSINESS = {
             {'@type': 'Offer', 'itemOffered': {'@id': f'{SITE}/custom-websites/#service'}},
             {'@type': 'Offer', 'itemOffered': {'@id': f'{SITE}/website-redesign/#service'}},
             {'@type': 'Offer', 'itemOffered': {'@id': f'{SITE}/squarespace-designer-chicago/#service'}},
+            {'@type': 'Offer', 'itemOffered': {'@id': f'{SITE}/one-time-wordpress-fixes/#service'}},
             {'@type': 'Offer', 'itemOffered': {'@id': f'{SITE}/site-care/#service'}},
         ],
     },
@@ -396,7 +401,7 @@ PAGES = [
     # Retitled 2026-12-24 for "web design hinsdale". Across 16 suburbs' searches, homepages that name the town in the title
     # ranked in the top 5 five times out of six; inner town pages with similar links did 19 times out of 68. The old title
     # had 57 impressions and no clicks in three months. Keep "Elimenti Web Studio" in it: it backs up the site name.
-    dict(path='/', file='index.html', lastmod=SQUARESPACE,
+    dict(path='/', file='index.html', lastmod=ONETIME,
          title='Web Design in Hinsdale, IL | Elimenti Web Studio',
          description='Elimenti is a web design studio in Hinsdale, IL. We design, write and build websites for independent businesses, on WordPress you can edit or custom-coded.',
          crumbs=None, cta=False,
@@ -450,14 +455,24 @@ PAGES = [
                          'Work on Squarespace websites for businesses in Chicago and the western suburbs: single fixes by the hour with an estimate first, unfinished sites taken to launch, redesigns, new sites, version 7.0 to 7.1 updates, and search basics such as page titles, descriptions and business details. The site stays in the client\'s own Squarespace account.',
                          area=[a for a in AREA_SERVED if a['@type'] != 'Country'], service_type='Squarespace website design and support',
                          audience='Businesses with a Squarespace website')]),
+    # Built 2026-12-30 for people with a WordPress site who want something fixed or updated once. Small sites with a page
+    # for exactly this own Google's first page for it, and ChatGPT called one "best match for one-time work" from another state.
+    dict(path='/one-time-wordpress-fixes/', file='one-time-wordpress-fixes/index.html', lastmod=ONETIME,
+         title='One-Time WordPress Fixes & Updates, No Monthly Plan',
+         description='One-time fixes and updates for the WordPress site you already have. One list, a price in writing, a backup first, and no redesign or monthly plan.',
+         crumbs=[('WordPress websites', '/wordpress-websites/'), ('One-time WordPress fixes', '/one-time-wordpress-fixes/')],
+         schema=[service('/one-time-wordpress-fixes/', 'One-time WordPress fixes and updates',
+                         'One-off work on an existing WordPress website, whoever built it, with no monthly plan and no redesign: repairs such as forms that don\'t send, slow pages, errors and problems after an update; new wording, staff changes, photos and pages; and overdue WordPress, theme and plugin updates. Priced in writing before any work starts, as a fixed price or an hourly estimate with a cap. Every job starts with a backup and ends with a test of each change and a list of what changed. Hosting, domain, design and logins stay with the client.',
+                         service_type='WordPress repair and website updates',
+                         audience='Businesses with an existing WordPress website')]),
     # Retitled 2026-11-25 for "WordPress maintenance" searches: ChatGPT left Elimenti out of a DuPage
     # County WordPress maintenance answer and Bing's results for that search were off-topic (seo/archive/baseline-2026-11-25.md).
-    dict(path='/site-care/', file='site-care/index.html', lastmod=CONTRACTORS,
+    dict(path='/site-care/', file='site-care/index.html', lastmod=ONETIME,
          title='WordPress & Website Maintenance Services | Elimenti',
-         description='WordPress maintenance and website care for businesses across the US: a monthly plan or hourly edits, updates and backups, five-business-day turnaround.',
+         description='WordPress maintenance and website care across the US: a monthly plan, hourly edits with no retainer or a one-time job. Five-business-day turnaround.',
          crumbs=[('Site Care', '/site-care/')],
          schema=[service('/site-care/', 'Site Care: WordPress maintenance and website care',
-                         'WordPress maintenance and website care: updates and changes to a live website, turned around in five business days. Covers WordPress and custom-coded sites built by Elimenti and existing WordPress sites built by other firms, including page-builder sites made with Elementor. On WordPress sites, the monthly plan also covers WordPress core, theme and plugin updates and backups.',
+                         'WordPress maintenance and website care: updates and changes to a live website, turned around in five business days. Covers WordPress and custom-coded sites built by Elimenti and existing WordPress sites built by other firms, including page-builder sites made with Elementor. On WordPress sites, the monthly plan also covers WordPress core, theme and plugin updates and backups. Hourly edits need no retainer, and one-time jobs need no plan.',
                          area=US, service_type='WordPress and website maintenance')]),
     dict(path='/pricing/', file='pricing/index.html', lastmod=HEADINGS, nav='pricing',
          title='How a Web Design Project Works | Elimenti',
@@ -916,13 +931,13 @@ PAGES = [
                          CARE)]),
     # Added 2026-11-25: answers the cost question for the WordPress-care cluster with sourced third-party
     # prices (no Elimenti prices). /site-care/ reached #7 for "wordpress maintenance dupage county" the same day.
-    dict(path='/guides/wordpress-maintenance-cost/', file='guides/wordpress-maintenance-cost/index.html', lastmod=CARE, og_type='article',
+    dict(path='/guides/wordpress-maintenance-cost/', file='guides/wordpress-maintenance-cost/index.html', lastmod=ONETIME, og_type='article',
          title='How Much Does WordPress Maintenance Cost? | Elimenti',
          description='What WordPress maintenance costs: published monthly plans and hourly rates with sources, what plans leave out, red flags and what to ask a provider.',
          crumbs=[('Guides', '/guides/'), ('WordPress maintenance cost', '/guides/wordpress-maintenance-cost/')],
          schema=[article('/guides/wordpress-maintenance-cost/', 'What WordPress maintenance costs, and what each price gets you',
-                         'Published WordPress maintenance plans and hourly rates with sources, what plans include and leave out, what drives the price and what to ask a provider.',
-                         CARE)]),
+                         'Published WordPress maintenance plans, hourly rates and one-time fix prices with sources, what plans include and leave out, what drives the price and what to ask a provider.',
+                         CARE, ONETIME)]),
     dict(path='/guides/website-redesign-vs-refresh/', file='guides/website-redesign-vs-refresh/index.html', lastmod=AEO, og_type='article',
          title='Website Redesign or Refresh? How to Tell | Elimenti',
          description='Redesign or refresh? A fifteen-minute scorecard for your own website, what each result means, and how each option is priced and how long it takes.',
@@ -1213,17 +1228,17 @@ PAGES = [
                   'affiliation': {'@type': 'CollegeOrUniversity', 'name': 'University of Illinois Urbana-Champaign',
                                   'sameAs': 'https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign'},
                   'knowsAbout': ['Web design', 'WordPress', 'Copywriting', 'Website performance']}]),
-    dict(path='/faq/', file='faq/index.html', lastmod=CONTRACTORS, nav='faq',
+    dict(path='/faq/', file='faq/index.html', lastmod=ONETIME, nav='faq',
          title='Web Design FAQ: Cost, Timing, Ownership | Elimenti',
          description='What drives a website\'s cost, WordPress or custom-coded, who owns it and how updates work. Straight answers from Elimenti, a Hinsdale web design studio.',
          crumbs=[('FAQ', '/faq/')], schema=[]),
-    dict(path='/contact/', file='contact/index.html', lastmod=CONTRACTORS, cta=False,
+    dict(path='/contact/', file='contact/index.html', lastmod=ONETIME, cta=False,
          title='Contact Elimenti | Get a Website Proposal',
          description='Tell Elimenti about your business in a few lines. Hashim replies within one business day, by email or a call, and the written proposal is free.',
          crumbs=[('Contact', '/contact/')],
          schema=[{'@type': 'ContactPage', '@id': f'{SITE}/contact/#webpage', 'url': f'{SITE}/contact/', 'name': 'Contact Elimenti',
                   'about': PROVIDER, 'isPartOf': {'@id': f'{SITE}/#website'}}]),
-    dict(path='/privacy/', file='privacy/index.html', cta=False, lastmod=CATCHUP,
+    dict(path='/privacy/', file='privacy/index.html', cta=False, lastmod=ONETIME,
          title='Privacy Policy | Elimenti',
          description='How Elimenti, a Hinsdale web design studio, handles information from elimenti.com: what we collect, how we use it, who we share it with and your choices.',
          crumbs=[('Privacy Policy', '/privacy/')],
@@ -1279,6 +1294,9 @@ CTA_OVERRIDES = {
                                   text='Send the site\'s address and what it needs. Hashim replies within one business day, and the proposal is free.'),
     '/squarespace-designer-chicago/': dict(title='Tell us about your Squarespace site.',
                                            text='Send the site\'s address and what\'s bothering you. Hashim replies within one business day, and the proposal is free.'),
+    '/one-time-wordpress-fixes/': dict(title='Send us the list.',
+                                       text='Page addresses, what should change and any date it\'s needed by. Hashim replies within one business day, and the quote is free.',
+                                       button='Send your list', href='#send'),
     '/about/': dict(title='Tell me about your business.',
                     text='A few lines is enough. I reply within one business day, and the proposal is free.'),
     '/site-care/': dict(title='Tell us about your site.',
@@ -1291,7 +1309,7 @@ CTA_OVERRIDES = {
 
 FOOTER_GROUPS = [
     ('Services', [('/wordpress-websites/', 'WordPress websites'), ('/elementor-developer/', 'Elementor sites'), ('/squarespace-designer-chicago/', 'Squarespace help'),
-                  ('/custom-websites/', 'Custom websites'), ('/website-redesign/', 'Redesigns'), ('/site-care/', 'Site Care'),
+                  ('/custom-websites/', 'Custom websites'), ('/website-redesign/', 'Redesigns'), ('/one-time-wordpress-fixes/', 'One-time WordPress fixes'), ('/site-care/', 'Site Care'),
                   ('/pricing/', 'Process'), ('/work/', 'Work')]),
     ('Industries', [('/med-spa-websites/', 'Med spas'), ('/salon-websites/', 'Salons'), ('/interior-designer-websites/', 'Interior designers'),
                     ('/custom-home-builder-websites/', 'Home builders'), ('/construction-company-websites/', 'Contractors'), ('/landscape-design-websites/', 'Landscape firms'),
@@ -1425,13 +1443,14 @@ def cta_band_html(p):
     title = o.get('title') or f"Tell us about {CTA_NOUN.get(p['path'], 'your business')}."
     text = o.get('text') or CTA_TEXT
     button = o.get('button') or CTA_LABEL
+    href = o.get('href') or '/contact/'     # a page with its own form points at that
     return f'''    <aside class="cta-band" aria-labelledby="cta-band-title">
         <div class="cta-band__inner">
             <h2 id="cta-band-title" class="cta-band__title">{esc(title)}</h2>
             <div class="cta-band__body">
                 <p>{esc(text)}</p>
                 <div class="actions">
-                    <a href="/contact/" class="btn btn--primary">{esc(button)}</a>
+                    <a href="{href}" class="btn btn--primary">{esc(button)}</a>
                     <span class="actions__alt">Call or text <a href="tel:{PHONE_TEL}">{PHONE_DISPLAY}</a></span>
                 </div>
             </div>

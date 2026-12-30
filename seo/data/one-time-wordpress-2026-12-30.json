@@ -1,0 +1,58 @@
+{
+ "read": "2026-12-30",
+ "help_requests": {
+  "source": "WordPress.org support forum, Fixing WordPress (https://wordpress.org/support/forum/how-to-and-troubleshooting/)",
+  "started_from": "2026-09-01",
+  "started_to": "2026-12-30",
+  "questions": 470,
+  "something_broken": 367,
+  "how_to_ideas_or_other": 103,
+  "broken_by_main_complaint": {
+   "editor_or_dashboard_wont_work_or_save": 76,
+   "site_down_or_error": 55,
+   "something_missing_or_out_of_place": 51,
+   "locked_out": 38,
+   "one_plugin_feature": 31,
+   "update_wont_run": 21,
+   "move_domain_hosting_or_backup": 20,
+   "uploads": 18,
+   "hacked_spam_or_warning": 14,
+   "slow_or_timing_out": 14,
+   "links_404_or_search_results": 11,
+   "forms_or_email": 7,
+   "other": 7,
+   "developer_question": 4
+  },
+  "broken_and_says_what_it_started_after": 80,
+  "started_after": {
+   "update": 47,
+   "own_edit": 12,
+   "new_plugin_or_theme": 7,
+   "move": 7,
+   "host_or_php": 7
+  },
+  "label_check": {
+   "sample": 50,
+   "same_broken_or_not": 49,
+   "same_category": 48,
+   "same_trigger": 49
+  }
+ },
+ "agencies": {
+  "source": "US agencies shown on WP Engine's partner directory (https://wpengine.com/agency-directory/)",
+  "listed_in_us": 292,
+  "budget_size_listed": 291,
+  "budget_size": {
+   "less_than_10000": 72,
+   "10000_to_50000": 153,
+   "50000_to_100000": 49,
+   "over_100000": 17
+  },
+  "websites_read": 255,
+  "pages_read": 1473,
+  "say_one_off_or_hourly_work_on_an_existing_site": 41,
+  "say_they_work_on_sites_someone_else_built": 35,
+  "say_both": 18,
+  "sell_a_monthly_or_yearly_plan": 94
+ }
+}
