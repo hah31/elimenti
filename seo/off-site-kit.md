@@ -13,7 +13,7 @@ Everything here is final copy. Your job is copy, paste, click.
 | Business name | Elimenti |
 | Phone | (630) 509-8822 |
 | Website | https://elimenti.com/ |
-| Email | hashim@elimenti.com |
+| Email | hello@elimenti.com |
 | Address | **Hidden.** Service-area business, no storefront. Never enter a street address that will be shown publicly. |
 | City on listings | **Oak Brook, IL 60523**, the mailing address (Bing, Yelp and Clutch use it as of November 25). The site says Hinsdale; keep listings matching each other. |
 | Images | `seo/off-site-assets/`: `elimenti-logo-square.png` (1080px on the site's off-white, sized to survive circle crops), three work photos (`work-*.jpg`, desktop and phone in one square) and separate desktop and phone screenshots (`portfolio-*.jpg`) for portfolio items. Yelp and Clutch use them as of November 25. `work-elimenti-site.jpg` was rebuilt on December 11 to show the current homepage (`node seo/tools/listing_images.js`); wherever the November copy is uploaded, replace it. |
@@ -187,7 +187,7 @@ Ranked by value. "Fields" means paste these exactly; anything not listed comes f
 
 ## 5. Ten backlink targets, with pitches
 
-Each pitch is under 100 words. Send from hashim@elimenti.com.
+Each pitch is under 100 words. Send from hello@elimenti.com.
 
 **1. 1 of 1 Car Club: site credit.** **Skip.** The domain, 1of1carclub.com, now carries a different site (a Fort Worth development), and the project is paused. Kept for the record.
 > Subject: Small favor on the 1 of 1 site

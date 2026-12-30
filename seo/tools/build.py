@@ -98,7 +98,7 @@ ORIGINAL = '2026-12-24'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
-EMAIL = 'hashim@elimenti.com'
+EMAIL = 'hello@elimenti.com'
 
 # ---------------------------------------------------------------------------
 # Shared structured data
