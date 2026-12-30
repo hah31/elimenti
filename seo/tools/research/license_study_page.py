@@ -438,7 +438,7 @@ main = f'''<main id="main">
             <section id="press">
                 <h2>Press and reuse</h2>
                 <p>Anyone can cite, quote or republish these findings and the chart, as long as they credit Elimenti and link to this page. They&#x27;re published under the <a class="text-link" href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0</a> license. Suggested credit: &quot;Elimenti, contractor license number study, 2026.&quot;</p>
-                <p>Writing about one state or one trade? Email <a class="text-link" href="mailto:hello@elimenti.com">hello@elimenti.com</a> and we&#x27;ll pull the numbers for it, with the method.</p>
+                <p>Writing about one state or one trade? Email <a class="text-link" href="mailto:hashim@elimenti.com">hashim@elimenti.com</a> and we&#x27;ll pull the numbers for it, with the method.</p>
             </section>
 
             <section id="your-site">
