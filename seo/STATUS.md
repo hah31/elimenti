@@ -177,7 +177,7 @@ Links only, nothing else, so each check shows what its round did:
 - **Until January 21–28:** `/squarespace-designer-chicago/`, `/guides/what-makes-a-website-look-high-end/`, `/boutique-websites/`, `/guides/how-long-does-a-website-take/`, `/guides/questions-to-ask-a-web-designer/`, `/car-show-websites/`.
 - **Until February 8:** `/hinsdale-web-design/`, `/oak-brook-web-design/`, and the homepage's title, description, H1 and first paragraph. The rest of the homepage can change.
 
-One thing did change on every page, frozen ones included: on December 24 the footer gained a Squarespace link and its first line now links the homepage as "Web design in Hinsdale, IL". Keep it in mind when reading any of these checks.
+One thing did change on every page, frozen ones included: on December 24 the footer gained a Squarespace link and its first line now links the homepage as "Web design in Hinsdale, IL". Keep it in mind when reading any of these checks. On December 30 the email address on every page (footer and schema) changed from the retired hello@ inbox to hashim@elimenti.com; no other copy changed.
 
 ## Measurement calendar
 
