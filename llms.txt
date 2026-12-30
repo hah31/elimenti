@@ -124,7 +124,7 @@ Key facts:
 
 ## Studio
 
-- [About Elimenti](https://elimenti.com/about/): Elimenti is run by Hashim H., an Illinois engineering student from the Hinsdale area. How the studio works, and why it builds on WordPress or custom code.
+- [About Elimenti](https://elimenti.com/about/): Elimenti is run by Hashim H., who is from the Hinsdale area. How the studio works, and why it builds on WordPress or custom code.
 - [Web Design FAQ: Cost, Timing, Ownership](https://elimenti.com/faq/): What drives a website's cost, WordPress or custom-coded, who owns it and how updates work. Straight answers from Elimenti, a Hinsdale web design studio.
 - [Contact Elimenti](https://elimenti.com/contact/): Tell Elimenti about your business in a few lines. Hashim replies within one business day, by email or a call, and the written proposal is free.
 
