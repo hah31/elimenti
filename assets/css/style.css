@@ -1663,6 +1663,18 @@ strong {
     border-bottom: 1px solid var(--color-border);
 }
 
+/* Only where a wide table really does run off a phone's screen */
+.prose .swipe {
+    font-size: 15px;
+    color: var(--color-muted);
+}
+
+@media (min-width: 700px) {
+    .prose .swipe {
+        display: none;
+    }
+}
+
 .table {
     width: 100%;
     border-collapse: collapse;
@@ -2774,5 +2786,722 @@ strong {
     .nav__wordmark {
         font-size: 16px;
         letter-spacing: 0.1em;
+    }
+}
+
+/* ---------- Home builder study and test ----------
+ * The house is one drawing in 16 pieces (seo/tools/research/home_builders/house.py). The study draws
+ * sixteen of them, each as finished as the share of websites that answer a question. The test on
+ * /custom-home-builder-websites/ adds a piece for every question a site answers.
+ */
+
+.house-sprite {
+    position: absolute;
+}
+
+.house {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.house__plan,
+.house__stud,
+.house__line,
+.house__smoke {
+    fill: none;
+}
+
+.house__plan {
+    stroke: #BDB2B7;
+    stroke-width: 1;
+    stroke-dasharray: 3 2.5;
+}
+
+.house__stone {
+    fill: #A89FA3;
+}
+
+.house__stud {
+    stroke: #8A6F5C;
+    stroke-width: 1.6;
+}
+
+.house__wall,
+.house__glass,
+.house__door {
+    stroke: var(--color-text);
+    stroke-width: 1.2;
+}
+
+.house__wall {
+    fill: #fff;
+}
+
+.house__wall--wing {
+    fill: var(--color-surface);
+}
+
+.house__roof,
+.house__door {
+    fill: var(--color-accent);
+}
+
+.house__door--wide {
+    fill: #fff;
+}
+
+.house__glass {
+    fill: #DCE3E6;
+}
+
+.house__line {
+    stroke: var(--color-text);
+    stroke-width: 1;
+}
+
+.house__lit {
+    fill: #F2C166;
+}
+
+.house__smoke {
+    stroke: #A89FA3;
+    stroke-width: 1.4;
+    stroke-linecap: round;
+}
+
+.house__tree {
+    fill: #5F6F58;
+}
+
+/* A section whose figure needs the full page width; its text keeps the usual line length */
+.prose > .wide {
+    max-width: none;
+}
+
+.prose > .wide > h2,
+.prose > .wide > h3,
+.prose > .wide > p,
+.prose > .wide > ul {
+    max-width: var(--prose-width);
+}
+
+.more {
+    margin-top: var(--space-md);
+}
+
+.more summary {
+    display: inline-block;
+    cursor: pointer;
+    font-size: 15px;
+    color: var(--color-text);
+    text-decoration: underline;
+    text-decoration-color: var(--color-border-strong);
+    text-underline-offset: 4px;
+}
+
+.more summary:hover {
+    text-decoration-color: var(--color-accent);
+}
+
+.more > .table-wrap,
+.more > ul {
+    margin-top: var(--space-md);
+}
+
+.houses {
+    margin: var(--space-lg) 0;
+    max-width: none;
+}
+
+.houses__row + .houses__row {
+    margin-top: var(--space-md);
+}
+
+.houses__cap {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    font-size: 15px;
+    color: var(--color-muted);
+}
+
+.houses__cap::after {
+    content: "";
+    flex: 1;
+    border-top: 1px solid var(--color-border);
+}
+
+.houses__set {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-md) var(--space-sm);
+    margin-top: 12px;
+    padding: 0;
+    list-style: none;
+}
+
+.houses__item {
+    display: flex;
+    flex-direction: column;
+}
+
+.houses__q {
+    margin-top: 10px;
+    font-size: 16px;
+    line-height: 1.35;
+    color: var(--color-text);
+}
+
+.houses__n {
+    margin-top: auto;
+    padding-top: 6px;
+    font-size: var(--size-label);
+    line-height: 1.4;
+    color: var(--color-muted);
+}
+
+.houses__n strong {
+    display: block;
+    font-weight: var(--weight-light);
+    font-size: 34px;
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    color: var(--color-text);
+}
+
+.houses__row + .houses__row .houses__cap {
+    padding-top: var(--space-sm);
+}
+
+@media (min-width: 760px) {
+    .houses__set {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: var(--space-lg);
+    }
+}
+
+/* The average builder's homepage, drawn from the counts, with numbered notes beside it */
+.avgsite {
+    display: grid;
+    gap: var(--space-md) var(--space-lg);
+    margin: var(--space-lg) 0 var(--space-md);
+    max-width: none;
+}
+
+.avgsite__win {
+    overflow: hidden;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-device);
+    background-color: #fff;
+    box-shadow: var(--shadow-device);
+    color: #2B2B2B;
+}
+
+.avgsite__bar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 12px;
+    background-color: #ECE7E9;
+    font-size: 12px;
+    color: var(--color-muted);
+}
+
+.avgsite__bar i {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #CFC6CA;
+}
+
+.avgsite__bar span {
+    margin-left: 8px;
+    padding: 2px 12px;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+.avgsite__nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 20px;
+    padding: 14px 18px;
+}
+
+.avgsite__logo {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 17px;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+}
+
+.avgsite__logo small {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.28em;
+}
+
+.avgsite__menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    font-size: 12px;
+}
+
+.avgsite__hero {
+    position: relative;
+    display: grid;
+    place-items: center;
+    text-align: center;
+    color: #fff;
+}
+
+.avgsite__hero > * {
+    grid-area: 1 / 1;
+}
+
+.avgsite__hero img {
+    width: 100%;
+    height: 100%;
+    min-height: 300px;
+    object-fit: cover;
+    filter: brightness(0.58);
+}
+
+.avgsite__copy {
+    position: relative;
+    padding: 24px 20px;
+}
+
+.avgsite__copy b {
+    display: block;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: clamp(26px, 4.4vw, 42px);
+    line-height: 1.15;
+}
+
+.avgsite__copy span {
+    display: block;
+    margin-top: 10px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.avgsite__copy em {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 9px 22px;
+    border: 1px solid #fff;
+    font-style: normal;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+}
+
+.avgsite__body {
+    padding: 24px 22px 26px;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.avgsite__body b {
+    display: block;
+    margin-bottom: 6px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: 400;
+    font-size: 21px;
+}
+
+.avgsite__empty {
+    margin: 0 22px 24px;
+    padding: 14px;
+    border: 1px dashed var(--color-border-strong);
+    border-radius: var(--radius-sm);
+    text-align: center;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--color-muted);
+}
+
+.avgsite__hero > .pin {
+    place-self: start end;
+    margin: 12px;
+    z-index: 1;
+}
+
+.avgsite b.pin,
+.pin {
+    display: inline-grid;
+    place-items: center;
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    background-color: var(--color-accent);
+    color: #fff;
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 1;
+    letter-spacing: 0;
+    vertical-align: 0.15em;
+}
+
+.avgsite__copy b.pin,
+.avgsite__body b.pin {
+    margin: 0;
+}
+
+.avgsite__notes {
+    display: grid;
+    align-content: start;
+    gap: 14px var(--space-md);
+    padding: 0;
+    list-style: none;
+}
+
+.avgsite__notes li {
+    display: grid;
+    grid-template-columns: 21px 1fr;
+    gap: 10px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.avgsite__notes .pin {
+    margin-top: 1px;
+}
+
+@media (min-width: 960px) {
+    .avgsite {
+        grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+    }
+}
+
+/* The kitchen table test. The score and the house need the script, so they stay hidden without it. */
+.ktest {
+    display: grid;
+    gap: var(--space-lg);
+    margin-top: var(--space-lg);
+}
+
+.ktest__list {
+    display: grid;
+    gap: var(--space-lg);
+}
+
+.ktest__group {
+    min-width: 0;
+    border: 0;
+}
+
+.ktest__group legend {
+    width: 100%;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--color-border-strong);
+    font-family: var(--font-display);
+    font-size: 26px;
+    line-height: 1.2;
+    color: var(--color-text);
+}
+
+.ktest__item {
+    display: grid;
+    grid-template-columns: 24px 1fr;
+    gap: 0 14px;
+    padding: 16px 0 14px;
+    border-bottom: 1px solid var(--color-border);
+    scroll-margin-top: calc(var(--nav-height) + var(--space-md));
+}
+
+.ktest__item input {
+    width: 22px;
+    height: 22px;
+    margin-top: 2px;
+    accent-color: var(--color-accent);
+    cursor: pointer;
+}
+
+.ktest__item label {
+    font-size: 19px;
+    line-height: 1.35;
+    color: var(--color-text);
+    cursor: pointer;
+}
+
+.ktest__item label small {
+    display: block;
+    margin-top: 2px;
+    font-size: var(--size-label);
+    color: var(--color-muted);
+}
+
+.ktest__item details {
+    grid-column: 2;
+    margin-top: 6px;
+}
+
+.ktest__item summary {
+    display: inline-block;
+    padding: 4px 0;
+    font-size: 15px;
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-decoration-color: #D9BFCA;
+    text-underline-offset: 4px;
+    cursor: pointer;
+}
+
+.ktest__item summary:hover {
+    text-decoration-color: currentColor;
+}
+
+.ktest__item details p {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.ktest__fill {
+    margin-top: 14px;
+    padding: 16px 18px;
+    border-left: 2px solid var(--color-accent);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    background-color: #fff;
+    font-size: 17px;
+    line-height: 1.65;
+    color: var(--color-text);
+}
+
+.blank {
+    padding: 0 3px 1px;
+    border-bottom: 1px dashed var(--color-accent);
+    font-weight: 400;
+    color: var(--color-accent);
+}
+
+.ktest__side,
+.ktest__copy {
+    display: none;
+}
+
+.ktest__source {
+    display: none;
+}
+
+.js .ktest__side {
+    display: contents;
+}
+
+.js .ktest__copy {
+    display: block;
+}
+
+.ktest button {
+    min-height: 40px;
+    padding: 8px 14px;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-sm);
+    background-color: transparent;
+    font: inherit;
+    font-size: 14px;
+    color: var(--color-text);
+    cursor: pointer;
+}
+
+.ktest button:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+}
+
+.ktest [role="status"]:not(.ktest__score) {
+    margin-left: 8px;
+    font-size: 14px;
+    color: var(--color-muted);
+}
+
+/* On a phone the house and the score ride along at the bottom of the screen until the list ends */
+.ktest__meter {
+    position: sticky;
+    bottom: 0;
+    z-index: 2;
+    display: grid;
+    grid-template-columns: 92px 1fr;
+    align-items: center;
+    gap: var(--space-sm);
+    margin: 0 calc(var(--gutter) * -1);
+    padding: 8px var(--gutter) 10px;
+    border-top: 1px solid var(--color-border-strong);
+    background-color: var(--color-bg);
+}
+
+.ktest__meter [data-piece] {
+    opacity: 0;
+    transform: translateY(-5px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.ktest__meter .is-up {
+    opacity: 1;
+    transform: none;
+}
+
+.ktest__score {
+    font-size: 15px;
+    line-height: 1.3;
+    color: var(--color-muted);
+}
+
+.ktest__score strong {
+    display: block;
+    font-weight: var(--weight-light);
+    font-size: 26px;
+    letter-spacing: -0.01em;
+    color: var(--color-text);
+}
+
+.ktest__compare {
+    font-size: 17px;
+    color: var(--color-text);
+}
+
+.ktest__next {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.ktest__tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: var(--space-sm);
+}
+
+@media (min-width: 960px) {
+    .ktest {
+        grid-template-columns: minmax(0, 1fr) 330px;
+        gap: 72px;
+    }
+
+    .js .ktest__side {
+        display: block;
+        position: sticky;
+        top: calc(var(--nav-height) + var(--space-md));
+        align-self: start;
+    }
+
+    .ktest__meter {
+        position: static;
+        display: block;
+        margin: 0;
+        padding: 0;
+        border: 0;
+    }
+
+    .ktest__score {
+        margin-top: var(--space-sm);
+        font-size: 17px;
+    }
+
+    .ktest__score strong {
+        font-size: 44px;
+        line-height: 1.1;
+    }
+
+    .ktest__result {
+        margin-top: var(--space-sm);
+        padding-top: var(--space-sm);
+        border-top: 1px solid var(--color-border);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ktest__meter [data-piece] {
+        transform: none;
+        transition: none;
+    }
+}
+
+@media print {
+    .print-ktest body > :not(main),
+    .print-ktest main > :not(.prose),
+    .print-ktest .prose > :not(#test),
+    .print-ktest .ktest__side,
+    .print-ktest .ktest__copy,
+    .print-ktest .ktest summary {
+        display: none !important;
+    }
+
+    .print-ktest .ktest {
+        display: block;
+    }
+
+    .print-ktest .ktest__item {
+        break-inside: avoid;
+    }
+
+    .print-ktest .ktest__group {
+        margin-top: 28px;
+    }
+
+    /* Printed above the list: below it, Chrome drew it over the last question */
+    .print-ktest .ktest__source {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 14px;
+    }
+
+    .print-ktest .ktest ~ p {
+        display: none;
+    }
+
+    .print-ktest .fade-in {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* Two homepages side by side: the average one, and the concept */
+.versus {
+    display: grid;
+    gap: var(--space-lg) var(--space-md);
+    margin: 0;
+}
+
+.versus img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--color-border-strong);
+    border-radius: var(--radius-md);
+}
+
+.versus figcaption {
+    margin-top: 12px;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--color-muted);
+}
+
+.versus figcaption strong {
+    display: block;
+    font-weight: 500;
+    color: var(--color-text);
+}
+
+.prose .steps + p {
+    margin-top: var(--space-md);
+}
+
+.versus + p,
+.ktest + p {
+    margin-top: var(--space-lg);
+}
+
+@media (min-width: 760px) {
+    .versus {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }

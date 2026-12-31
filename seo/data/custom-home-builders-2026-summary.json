@@ -1,0 +1,1093 @@
+{
+ "source": "Overture Maps Places, release 2026-12-16.0",
+ "read_on": "2026-12-31",
+ "funnel": {
+  "listings": 44475,
+  "listings_with_website": 35207,
+  "websites": 22172,
+  "opened": 21257,
+  "loaded": 16366,
+  "say_custom_homes": 6229,
+  "builders": 4880
+ },
+ "sweep": {
+  "refused": 1464,
+  "ok": 16366,
+  "error": 770,
+  "no answer": 2657
+ },
+ "pages_read": 42309,
+ "checklists": {
+  "lists": 40,
+  "questions": 469,
+  "by_type": {
+   "Builders' associations": 4,
+   "Consumer protection": 4,
+   "Newspapers and magazines": 12,
+   "Banks, agents and suppliers": 20
+  },
+  "sources": [
+   {
+    "publisher": "NAHB",
+    "type": "Builders' associations",
+    "title": "Questions to Ask Your Home Builder",
+    "url": "https://www.nahb.org/other/consumer-resources/questions-to-ask-your-home-builder"
+   },
+   {
+    "publisher": "Crossroads Builders Association",
+    "type": "Builders' associations",
+    "title": "15 Questions to Ask When Selecting a Home Builder",
+    "url": "https://www.crossroadsba.com/choosing-contractor"
+   },
+   {
+    "publisher": "Master Builders Association of King and Snohomish Counties",
+    "type": "Builders' associations",
+    "title": "Choosing a Builder",
+    "url": "https://www.mbaks.com/news/homeownersblog/2016/09/02/choosing-a-builder"
+   },
+   {
+    "publisher": "Texas Association of Builders",
+    "type": "Builders' associations",
+    "title": "Hiring a Qualified Contractor",
+    "url": "https://texasbuilders.org/?p=55751"
+   },
+   {
+    "publisher": "Better Business Bureau",
+    "type": "Consumer protection",
+    "title": "BBB Tip: Find the right home builder for you",
+    "url": "https://www.bbb.org/article/tips/14092-bbb-tip-home-builders"
+   },
+   {
+    "publisher": "Michigan Attorney General",
+    "type": "Consumer protection",
+    "title": "Building and Remodeling Advice for Homeowners",
+    "url": "https://www.michigan.gov/consumerprotection/protect-yourself/consumer-alerts/home-health/building-and-remodeling-advice-for-homeowners"
+   },
+   {
+    "publisher": "Oregon Construction Contractors Board",
+    "type": "Consumer protection",
+    "title": "Building and remodeling checklist",
+    "url": "https://www.oregon.gov/ccb/Documents/Building%20and%20remodeling%20checklist.pdf"
+   },
+   {
+    "publisher": "Illinois Attorney General",
+    "type": "Consumer protection",
+    "title": "Home Repair and Construction: How to Choose a Contractor",
+    "url": "https://www.illinoisattorneygeneral.gov/Page-Attachments/HomeRepairConstructionHowToChooseAContractor.pdf"
+   },
+   {
+    "publisher": "Green Building Advisor",
+    "type": "Newspapers and magazines",
+    "title": "Questions to Ask Your Prospective Builder",
+    "url": "https://www.greenbuildingadvisor.com/articles/dept/building-science/questions-ask-your-prospective-builder"
+   },
+   {
+    "publisher": "Boston.com",
+    "type": "Newspapers and magazines",
+    "title": "How to protect yourself when you are building a new home",
+    "url": "https://www.boston.com/new-developments/2020/07/15/how-to-protect-yourself-when-you-are-building-a-new-home/"
+   },
+   {
+    "publisher": "Log Home Living",
+    "type": "Newspapers and magazines",
+    "title": "What to Ask a Prospective Log Home Builder",
+    "url": "https://www.loghome.com/articles/what-to-ask-a-prospective-log-home-builder"
+   },
+   {
+    "publisher": "D Magazine (D Home)",
+    "type": "Newspapers and magazines",
+    "title": "D Home's guide to the best builders in Dallas",
+    "url": "https://www.dmagazine.com/publications/d-home/2021/may-june/d-homes-2021-guide-to-the-best-builders-in-dallas/"
+   },
+   {
+    "publisher": "KSL.com",
+    "type": "Newspapers and magazines",
+    "title": "7 questions to ask your homebuilder",
+    "url": "https://www.ksl.com/article/29825123"
+   },
+   {
+    "publisher": "citybiz",
+    "type": "Newspapers and magazines",
+    "title": "Six Questions To Ask When Looking To Build Your Dream Home",
+    "url": "https://www.citybiz.co/article/221518/six-questions-to-ask-when-looking-to-build-your-dream-home/"
+   },
+   {
+    "publisher": "Hunker",
+    "type": "Newspapers and magazines",
+    "title": "What You Need To Know Before You Hire A Builder For A Custom Home",
+    "url": "https://www.hunker.com/13768228/how-to-hire-a-builder-for-a-custom-home"
+   },
+   {
+    "publisher": "Honolulu Star-Advertiser",
+    "type": "Newspapers and magazines",
+    "title": "Here's Your Checklist for Hiring a Builder",
+    "url": "https://hawaiirenovation.staradvertiser.com/?p=5316"
+   },
+   {
+    "publisher": "Home & Design",
+    "type": "Newspapers and magazines",
+    "title": "Custom Homes: How to Select the Right Builder",
+    "url": "https://www.homeanddesign.com/?p=10559"
+   },
+   {
+    "publisher": "AARP",
+    "type": "Newspapers and magazines",
+    "title": "What You Need to Know Before Purchasing a Newly Built Home",
+    "url": "https://www.aarp.org/money/personal-finance/tips-before-purchasing-new-home.html"
+   },
+   {
+    "publisher": "AZ Big Media",
+    "type": "Newspapers and magazines",
+    "title": "Hiring a custom home builder: Essential questions to ask",
+    "url": "https://azbigmedia.com/real-estate/hiring-a-custom-home-builder-essential-questions-to-ask"
+   },
+   {
+    "publisher": "Fox News",
+    "type": "Newspapers and magazines",
+    "title": "Before you start writing big checks, here's how to choose a contractor",
+    "url": "https://www.foxnews.com/real-estate/before-you-start-writing-big-checks-heres-how-to-choose-a-contractor.print"
+   },
+   {
+    "publisher": "Andersen Windows",
+    "type": "Banks, agents and suppliers",
+    "title": "How to interview a builder: Advice from pros",
+    "url": "https://www.andersenwindows.com/ideas-and-inspiration/blog/tips/how-to-interview-a-builder"
+   },
+   {
+    "publisher": "Huber Engineered Woods",
+    "type": "Banks, agents and suppliers",
+    "title": "Interview Questions To Ask Before Choosing A Custom Homebuilder",
+    "url": "https://www.huberwood.com/uploads/images/blog/body/Interview-Questions.pdf"
+   },
+   {
+    "publisher": "Florida Realtors",
+    "type": "Banks, agents and suppliers",
+    "title": "23 Questions to Ask Your Homebuilder",
+    "url": "https://www.floridarealtors.org/sites/default/files/basic-page/attachments/2019-12/FLO_JANFEB20_ShareThis_0.pdf"
+   },
+   {
+    "publisher": "Raleigh Realty",
+    "type": "Banks, agents and suppliers",
+    "title": "Custom Home Builder Questions",
+    "url": "https://raleighrealty.com/blog/custom-home-builder-questions"
+   },
+   {
+    "publisher": "Redfin",
+    "type": "Banks, agents and suppliers",
+    "title": "Things to know before building a custom home",
+    "url": "https://www.redfin.com/blog/things-to-know-before-building-a-custom-home/"
+   },
+   {
+    "publisher": "HomeLight",
+    "type": "Banks, agents and suppliers",
+    "title": "23 Questions to Ask When Buying New Construction Home",
+    "url": "https://homelight.com/blog/buyer-questions-to-ask-when-buying-new-construction-home"
+   },
+   {
+    "publisher": "Orchard",
+    "type": "Banks, agents and suppliers",
+    "title": "10 questions to ask the home builder when buying a new construction",
+    "url": "https://orchard.com/blog/posts/questions-to-ask-builder-before-buying-a-new-home"
+   },
+   {
+    "publisher": "Ruoff Mortgage",
+    "type": "Banks, agents and suppliers",
+    "title": "How to Choose the Best Builder",
+    "url": "https://blog.ruoff.com/how-to-choose-the-best-builder"
+   },
+   {
+    "publisher": "Movement Mortgage",
+    "type": "Banks, agents and suppliers",
+    "title": "6 questions to ask when building your dream home",
+    "url": "https://movement.com/blog/2021/03/6-questions-ask-building-dream-home"
+   },
+   {
+    "publisher": "Goldenwest Credit Union",
+    "type": "Banks, agents and suppliers",
+    "title": "Choosing Your Builder",
+    "url": "https://www.gwcu.org/lotloans/builder"
+   },
+   {
+    "publisher": "DreamHomeSource",
+    "type": "Banks, agents and suppliers",
+    "title": "Planning to Build a Home? When and How to Find a Home Builder",
+    "url": "https://www.dreamhomesource.com/blog/planning-to-build-a-home-when-how-to-find-a-home-builder"
+   },
+   {
+    "publisher": "Max Real Estate Exposure",
+    "type": "Banks, agents and suppliers",
+    "title": "21 Questions to Ask a Home Builder When Buying New Construction",
+    "url": "https://www.maxrealestateexposure.com/questions-to-ask-buying-new-construction/"
+   },
+   {
+    "publisher": "Wood Group Mortgage",
+    "type": "Banks, agents and suppliers",
+    "title": "Questions to Ask a Home Builder",
+    "url": "https://woodgroupmortgage.com/articles/questions-home-builder"
+   },
+   {
+    "publisher": "Mascord (houseplans.co)",
+    "type": "Banks, agents and suppliers",
+    "title": "Questions To Ask A Potential Builder",
+    "url": "https://houseplans.co/articles/questions-ask-potential-builder/"
+   },
+   {
+    "publisher": "dotloop",
+    "type": "Banks, agents and suppliers",
+    "title": "New Construction Client Checklist",
+    "url": "https://hubspot.dotloop.com/hubfs/Downloads%20and%20Content/New-Construction-Client-Checklist-1.pdf"
+   },
+   {
+    "publisher": "CommunityAmerica Credit Union",
+    "type": "Banks, agents and suppliers",
+    "title": "Homebuilding 101",
+    "url": "https://www.communityamerica.com/blog/2023/02/21/homebuilding-101"
+   },
+   {
+    "publisher": "Houseplans.com",
+    "type": "Banks, agents and suppliers",
+    "title": "How to choose a home builder",
+    "url": "https://www.houseplans.com/blog/how-to-choose-a-home-builder"
+   },
+   {
+    "publisher": "Berkshire Hathaway HomeServices The Preferred Realty",
+    "type": "Banks, agents and suppliers",
+    "title": "10 Must-Ask Questions for Your Home Builder",
+    "url": "https://www.thepreferredrealty.com/blog/article/10-must-ask-questions-for-your-home-builder/"
+   },
+   {
+    "publisher": "The Jim Allen Group",
+    "type": "Banks, agents and suppliers",
+    "title": "Questions to Ask Before Building A Custom Home",
+    "url": "https://www.jimallen.com/?p=37754"
+   },
+   {
+    "publisher": "Caroline on Design",
+    "type": "Banks, agents and suppliers",
+    "title": "3 Critical Questions to Ask Home Builders Before You Sign",
+    "url": "https://carolineondesign.com/?p=13157"
+   }
+  ]
+ },
+ "questions": {
+  "REFERENCES": {
+   "checklists": 31,
+   "found": 2842,
+   "found_pct": 58.2,
+   "share_pct": 63,
+   "margin": 5,
+   "checked": {
+    "matches_right": 39,
+    "of": 40,
+    "missed": 6,
+    "of_no_match": 40
+   }
+  },
+  "WARRANTY": {
+   "checklists": 25,
+   "found": 1982,
+   "found_pct": 40.6,
+   "share_pct": 44,
+   "margin": 6,
+   "checked": {
+    "matches_right": 37,
+    "of": 40,
+    "missed": 4,
+    "of_no_match": 40
+   }
+  },
+  "TIMELINE": {
+   "checklists": 23,
+   "found": 1000,
+   "found_pct": 20.5,
+   "share_pct": 20,
+   "margin": null,
+   "checked": "every match read, then every unmatched site that mentions money or months read again"
+  },
+  "EXPERIENCE": {
+   "checklists": 23,
+   "found": 4083,
+   "found_pct": 83.7,
+   "share_pct": 79,
+   "margin": 8,
+   "checked": {
+    "matches_right": 36,
+    "of": 40,
+    "missed": 9,
+    "of_no_match": 40
+   }
+  },
+  "LICENSE": {
+   "checklists": 20,
+   "found": 1757,
+   "found_pct": 36.0,
+   "share_pct": 34,
+   "margin": 2,
+   "checked": {
+    "matches_right": 38,
+    "of": 40,
+    "missed": 0,
+    "of_no_match": 40
+   }
+  },
+  "PASTWORK": {
+   "checklists": 20,
+   "found": 4361,
+   "found_pct": 89.4,
+   "share_pct": 90,
+   "margin": 5,
+   "checked": {
+    "matches_right": 39,
+    "of": 40,
+    "missed": 12,
+    "of_no_match": 40
+   }
+  },
+  "COST": {
+   "checklists": 19,
+   "found": 627,
+   "found_pct": 12.8,
+   "share_pct": 13,
+   "margin": null,
+   "checked": "every match read, then every unmatched site that mentions money or months read again"
+  },
+  "INCLUDED": {
+   "checklists": 18,
+   "found": 1196,
+   "found_pct": 24.5,
+   "share_pct": 33,
+   "margin": 9,
+   "checked": {
+    "matches_right": 36,
+    "of": 40,
+    "missed": 6,
+    "of_no_match": 40
+   }
+  },
+  "DESIGN": {
+   "checklists": 17,
+   "found": 3669,
+   "found_pct": 75.2,
+   "share_pct": 88,
+   "margin": 5,
+   "checked": {
+    "matches_right": 39,
+    "of": 40,
+    "missed": 24,
+    "of_no_match": 40
+   }
+  },
+  "CHANGES": {
+   "checklists": 17,
+   "found": 1060,
+   "found_pct": 21.7,
+   "share_pct": 25,
+   "margin": 5,
+   "checked": {
+    "matches_right": 38,
+    "of": 40,
+    "missed": 2,
+    "of_no_match": 40
+   }
+  },
+  "PROCESS": {
+   "checklists": 17,
+   "found": 2418,
+   "found_pct": 49.5,
+   "share_pct": 52,
+   "margin": 7,
+   "checked": {
+    "matches_right": 36,
+    "of": 40,
+    "missed": 6,
+    "of_no_match": 40
+   }
+  },
+  "CONTRACT": {
+   "checklists": 16,
+   "found": 687,
+   "found_pct": 14.1,
+   "share_pct": 11,
+   "margin": 2,
+   "checked": {
+    "matches_right": 32,
+    "of": 40,
+    "missed": 0,
+    "of_no_match": 40
+   }
+  },
+  "ENERGY": {
+   "checklists": 15,
+   "found": 2125,
+   "found_pct": 43.5,
+   "share_pct": 46,
+   "margin": 5,
+   "checked": {
+    "matches_right": 38,
+    "of": 40,
+    "missed": 3,
+    "of_no_match": 40
+   }
+  },
+  "SUPERVISION": {
+   "checklists": 13,
+   "found": 2488,
+   "found_pct": 51.0,
+   "share_pct": 53,
+   "margin": 7,
+   "checked": {
+    "matches_right": 37,
+    "of": 40,
+    "missed": 5,
+    "of_no_match": 40
+   }
+  },
+  "COMMUNICATION": {
+   "checklists": 13,
+   "found": 1562,
+   "found_pct": 32.0,
+   "share_pct": 41,
+   "margin": 8,
+   "checked": {
+    "matches_right": 39,
+    "of": 40,
+    "missed": 6,
+    "of_no_match": 40
+   }
+  },
+  "VISITS": {
+   "checklists": 11,
+   "found": 2053,
+   "found_pct": 42.1,
+   "share_pct": 41,
+   "margin": 4,
+   "checked": {
+    "matches_right": 38,
+    "of": 40,
+    "missed": 1,
+    "of_no_match": 40
+   }
+  }
+ },
+ "second_pass": {
+  "prices_added": 83,
+  "build_times_added": 101
+ },
+ "extra": {
+  "fix_found_pct": 24.5,
+  "fix_share_pct": 37,
+  "fix_margin": 9,
+  "warranty_length_found_pct": 17.6,
+  "warranty_length_share_pct": 15,
+  "warranty_length_margin": 2
+ },
+ "score": {
+  "median": 6.0,
+  "mean": 6.95,
+  "counts": [
+   47,
+   135,
+   277,
+   454,
+   549,
+   554,
+   486,
+   448,
+   383,
+   314,
+   290,
+   251,
+   217,
+   180,
+   139,
+   96,
+   60
+  ],
+  "pct_below": [
+   0,
+   1,
+   4,
+   9,
+   19,
+   30,
+   41,
+   51,
+   60,
+   68,
+   75,
+   81,
+   86,
+   90,
+   94,
+   97,
+   99
+  ],
+  "mean_after_corrections": 7.35
+ },
+ "combined": {
+  "price_and_time": 393,
+  "neither_price_nor_time": 3646,
+  "neither_pct": 74.7,
+  "none_of_five_found_pct": 56.4,
+  "none_of_six_found_pct": 47.1,
+  "all_six_found": 112,
+  "all_six_confirmed": 66,
+  "one_short_that_qualify": 43,
+  "silent_sample": 100,
+  "silent_sample_with_something": 22
+ },
+ "price": {
+  "builders": 627,
+  "types": {
+   "sqft": 336,
+   "plan": 41,
+   "range": 132,
+   "start": 117,
+   "sample": 1
+  },
+  "per_sqft": {
+   "builders": 335,
+   "median_low": 250,
+   "median_high": 400,
+   "low_quartiles": [
+    195.0,
+    250.0,
+    350.0
+   ]
+  },
+  "starting": {
+   "builders": 117,
+   "median": 700000
+  },
+  "other_kinds": {
+   "only_homes_for_sale": 213,
+   "only_form_brackets": 147,
+   "only_national_average": 23
+  }
+ },
+ "time": {
+  "builders": 1000,
+  "all": {
+   "builders": 1000,
+   "median_low": 8,
+   "median_high": 12.0
+  },
+  "construction": {
+   "builders": 484,
+   "median_low": 8.0,
+   "median_high": 12
+  },
+  "first_meeting_to_move_in": {
+   "builders": 209,
+   "median_low": 10.0,
+   "median_high": 16.0
+  },
+  "a_year_or_less": 57,
+  "over_18": 11
+ },
+ "faq": {
+  "with_page": 1143,
+  "with_page_pct": 23.4,
+  "with": {
+   "mean_score": 10.4,
+   "cost_pct": 28,
+   "timeline_pct": 53,
+   "contract_pct": 29,
+   "changes_pct": 51,
+   "warranty_pct": 71
+  },
+  "without": {
+   "mean_score": 5.9,
+   "cost_pct": 8,
+   "timeline_pct": 10,
+   "contract_pct": 9,
+   "changes_pct": 13,
+   "warranty_pct": 31
+  }
+ },
+ "forum": {
+  "threads": 1665,
+  "years": "2024 to 2026",
+  "about_builder": 113,
+  "topics": {
+   "work": 57,
+   "choosing": 17,
+   "cost": 16,
+   "contract": 7,
+   "roles": 5,
+   "included": 5,
+   "warranty": 3,
+   "communication": 1,
+   "time": 1,
+   "changes": 1
+  }
+ },
+ "words_pct": {
+  "dream": 59.2,
+  "dream home": 44.6,
+  "quality": 70.5,
+  "passion": 14.5,
+  "exceptional": 29.8,
+  "one of a kind/unique": 35.0,
+  "award": 18.7,
+  "innovative": 13.6,
+  "vision": 45.0,
+  "craftsmanship": 48.3,
+  "attention to detail": 33.0,
+  "trust": 38.0,
+  "luxury": 34.3,
+  "timeless": 11.7,
+  "bring ... to life": 22.3,
+  "turn/make dream a reality": 29.2,
+  "concept to completion": 25.6,
+  "integrity": 23.2,
+  "family": 13.4,
+  "lifestyle": 28.4,
+  "seamless": 18.0,
+  "tailored": 17.3,
+  "excellence": 18.7,
+  "transparent": 19.2,
+  "honest": 19.3,
+  "exceed expectations": 18.7,
+  "unparalleled/unmatched": 14.0,
+  "elevate": 11.4,
+  "forever home": 4.7
+ },
+ "phrases_pct": {
+  "build your dream home": 19.5,
+  "award-winning": 10.2,
+  "premier": 15.3,
+  "bring your vision to life": 10.7,
+  "from concept to completion": 5.5,
+  "not just a house / more than a house": 5.2,
+  "years of experience": 18.6,
+  "stand the test of time": 5.8,
+  "every step of the way": 13.4,
+  "one home at a time": 1.1
+ },
+ "eight_words": {
+  "words": [
+   "dream",
+   "quality",
+   "craftsmanship",
+   "vision",
+   "trust",
+   "attention to detail",
+   "luxury",
+   "exceptional"
+  ],
+  "none_pct": 8.5,
+  "three_or_more_pct": 64.8,
+  "five_or_more_pct": 34.7,
+  "all_eight": 171
+ },
+ "project_pages": {
+  "pages": 3125,
+  "builders": 1293,
+  "size": 21.5,
+  "year": 6.5,
+  "arch": 16.1,
+  "none": 65.3,
+  "lt25": 34.4,
+  "median_images": 18,
+  "median_words": 62
+ },
+ "filler_text": {
+  "sites": 207,
+  "visitor_can_read_it": 153,
+  "in_the_code_only": 48,
+  "gone_when_rechecked": 6
+ },
+ "menu_pct": {
+  "About": 80,
+  "Contact": 80,
+  "Gallery": 75,
+  "Home": 60,
+  "Services": 51,
+  "Testimonials": 27,
+  "Blog": 26,
+  "Process": 26,
+  "FAQ": 14,
+  "Pricing": 3
+ },
+ "name_pct": {
+  "custom homes": 28,
+  "homes": 55,
+  "builders": 29,
+  "construction": 12
+ },
+ "main_heading": {
+  "none_pct": 24.8,
+  "names_place_pct": 27
+ },
+ "button_pct": {
+  "contact": 35,
+  "learn more": 22,
+  "consultation": 8
+ },
+ "first_screen": {
+  "homepages": 347,
+  "photo_pct": 66,
+  "video_pct": 12,
+  "slider_pct": 7,
+  "none_pct": 14
+ },
+ "platforms_pct": {
+  "WordPress": 46.2,
+  "other": 18.2,
+  "Wix": 12.3,
+  "Squarespace": 11.2,
+  "Duda": 4.3,
+  "GoDaddy builder": 3.2,
+  "Webflow": 2.4
+ },
+ "elementor_pct_of_wordpress": 37.4,
+ "copyright": {
+  "shown": 3296,
+  "2024_or_older_pct": 23.6
+ },
+ "gambling_spam": {
+  "homepages": 13,
+  "still_there_when_rechecked": 12,
+  "hidden_from_visitors": 9
+ },
+ "states_counted": 51,
+ "states": {
+  "TX": {
+   "builders": 759,
+   "median_score": 6,
+   "price_pct": 13.8,
+   "time_pct": 21.7,
+   "neither_pct": 73.6,
+   "margin": 3.1,
+   "warranty_pct": 44.4,
+   "contract_pct": 14.2,
+   "process_pct": 51.1,
+   "faq_page_pct": 21.5
+  },
+  "FL": {
+   "builders": 472,
+   "median_score": 7.0,
+   "price_pct": 12.7,
+   "time_pct": 19.1,
+   "neither_pct": 75.4,
+   "margin": 3.9,
+   "warranty_pct": 37.9,
+   "contract_pct": 10.6,
+   "process_pct": 42.8,
+   "faq_page_pct": 24.2
+  },
+  "NC": {
+   "builders": 276,
+   "median_score": 7.0,
+   "price_pct": 14.9,
+   "time_pct": 24.3,
+   "neither_pct": 71.4,
+   "margin": 5.3,
+   "warranty_pct": 39.9,
+   "contract_pct": 14.9,
+   "process_pct": 56.5,
+   "faq_page_pct": 27.5
+  },
+  "CA": {
+   "builders": 224,
+   "median_score": 6.0,
+   "price_pct": 10.3,
+   "time_pct": 17.0,
+   "neither_pct": 79.5,
+   "margin": 5.3,
+   "warranty_pct": 27.7,
+   "contract_pct": 18.8,
+   "process_pct": 47.8,
+   "faq_page_pct": 22.3
+  },
+  "MI": {
+   "builders": 165,
+   "median_score": 6,
+   "price_pct": 7.3,
+   "time_pct": 15.2,
+   "neither_pct": 81.8,
+   "margin": 5.9,
+   "warranty_pct": 33.3,
+   "contract_pct": 4.8,
+   "process_pct": 45.5,
+   "faq_page_pct": 15.8
+  },
+  "VA": {
+   "builders": 162,
+   "median_score": 7.0,
+   "price_pct": 16.7,
+   "time_pct": 25.3,
+   "neither_pct": 69.1,
+   "margin": 7.1,
+   "warranty_pct": 42.6,
+   "contract_pct": 15.4,
+   "process_pct": 55.6,
+   "faq_page_pct": 30.9
+  },
+  "SC": {
+   "builders": 152,
+   "median_score": 7.0,
+   "price_pct": 16.4,
+   "time_pct": 23.0,
+   "neither_pct": 71.1,
+   "margin": 7.2,
+   "warranty_pct": 46.1,
+   "contract_pct": 14.5,
+   "process_pct": 51.3,
+   "faq_page_pct": 23.0
+  },
+  "WI": {
+   "builders": 148,
+   "median_score": 6.0,
+   "price_pct": 6.1,
+   "time_pct": 15.5,
+   "neither_pct": 81.1,
+   "margin": 6.3,
+   "warranty_pct": 36.5,
+   "contract_pct": 13.5,
+   "process_pct": 49.3,
+   "faq_page_pct": 20.9
+  },
+  "CO": {
+   "builders": 147,
+   "median_score": 8,
+   "price_pct": 18.4,
+   "time_pct": 33.3,
+   "neither_pct": 64.6,
+   "margin": 7.7,
+   "warranty_pct": 49.0,
+   "contract_pct": 28.6,
+   "process_pct": 58.5,
+   "faq_page_pct": 30.6
+  },
+  "OH": {
+   "builders": 142,
+   "median_score": 6.0,
+   "price_pct": 19.0,
+   "time_pct": 21.8,
+   "neither_pct": 69.0,
+   "margin": 7.6,
+   "warranty_pct": 47.9,
+   "contract_pct": 12.7,
+   "process_pct": 54.9,
+   "faq_page_pct": 23.2
+  },
+  "GA": {
+   "builders": 131,
+   "median_score": 7,
+   "price_pct": 17.6,
+   "time_pct": 24.4,
+   "neither_pct": 67.9,
+   "margin": 8.0,
+   "warranty_pct": 40.5,
+   "contract_pct": 16.8,
+   "process_pct": 55.0,
+   "faq_page_pct": 21.4
+  },
+  "PA": {
+   "builders": 131,
+   "median_score": 7,
+   "price_pct": 13.0,
+   "time_pct": 19.8,
+   "neither_pct": 77.1,
+   "margin": 7.2,
+   "warranty_pct": 43.5,
+   "contract_pct": 8.4,
+   "process_pct": 55.0,
+   "faq_page_pct": 22.1
+  },
+  "MN": {
+   "builders": 121,
+   "median_score": 6,
+   "price_pct": 13.2,
+   "time_pct": 17.4,
+   "neither_pct": 76.0,
+   "margin": 7.6,
+   "warranty_pct": 41.3,
+   "contract_pct": 13.2,
+   "process_pct": 55.4,
+   "faq_page_pct": 17.4
+  },
+  "AZ": {
+   "builders": 118,
+   "median_score": 6.5,
+   "price_pct": 17.8,
+   "time_pct": 22.0,
+   "neither_pct": 69.5,
+   "margin": 8.3,
+   "warranty_pct": 31.4,
+   "contract_pct": 18.6,
+   "process_pct": 46.6,
+   "faq_page_pct": 28.0
+  },
+  "IL": {
+   "builders": 114,
+   "median_score": 5.0,
+   "price_pct": 4.4,
+   "time_pct": 10.5,
+   "neither_pct": 87.7,
+   "margin": 6.0,
+   "warranty_pct": 36.0,
+   "contract_pct": 7.9,
+   "process_pct": 35.1,
+   "faq_page_pct": 21.1
+  },
+  "TN": {
+   "builders": 113,
+   "median_score": 6,
+   "price_pct": 12.4,
+   "time_pct": 18.6,
+   "neither_pct": 74.3,
+   "margin": 8.1,
+   "warranty_pct": 43.4,
+   "contract_pct": 17.7,
+   "process_pct": 45.1,
+   "faq_page_pct": 23.9
+  },
+  "WA": {
+   "builders": 111,
+   "median_score": 6,
+   "price_pct": 7.2,
+   "time_pct": 16.2,
+   "neither_pct": 81.1,
+   "margin": 7.3,
+   "warranty_pct": 46.8,
+   "contract_pct": 14.4,
+   "process_pct": 45.0,
+   "faq_page_pct": 23.4
+  },
+  "MA": {
+   "builders": 92,
+   "median_score": 5.0,
+   "price_pct": 13.0,
+   "time_pct": 16.3,
+   "neither_pct": 79.3,
+   "margin": 8.3,
+   "warranty_pct": 32.6,
+   "contract_pct": 18.5,
+   "process_pct": 39.1,
+   "faq_page_pct": 18.5
+  },
+  "NJ": {
+   "builders": 88,
+   "median_score": 6.0,
+   "price_pct": 5.7,
+   "time_pct": 18.2,
+   "neither_pct": 81.8,
+   "margin": 8.1,
+   "warranty_pct": 35.2,
+   "contract_pct": 12.5,
+   "process_pct": 40.9,
+   "faq_page_pct": 22.7
+  },
+  "NY": {
+   "builders": 87,
+   "median_score": 5,
+   "price_pct": 9.2,
+   "time_pct": 11.5,
+   "neither_pct": 83.9,
+   "margin": 7.7,
+   "warranty_pct": 23.0,
+   "contract_pct": 8.0,
+   "process_pct": 33.3,
+   "faq_page_pct": 13.8
+  },
+  "IN": {
+   "builders": 87,
+   "median_score": 7,
+   "price_pct": 14.9,
+   "time_pct": 16.1,
+   "neither_pct": 73.6,
+   "margin": 9.3,
+   "warranty_pct": 47.1,
+   "contract_pct": 13.8,
+   "process_pct": 47.1,
+   "faq_page_pct": 26.4
+  },
+  "MD": {
+   "builders": 73,
+   "median_score": 5,
+   "price_pct": 6.8,
+   "time_pct": 21.9,
+   "neither_pct": 76.7,
+   "margin": 9.7,
+   "warranty_pct": 42.5,
+   "contract_pct": 13.7,
+   "process_pct": 46.6,
+   "faq_page_pct": 23.3
+  },
+  "MO": {
+   "builders": 73,
+   "median_score": 7,
+   "price_pct": 19.2,
+   "time_pct": 19.2,
+   "neither_pct": 71.2,
+   "margin": 10.4,
+   "warranty_pct": 45.2,
+   "contract_pct": 12.3,
+   "process_pct": 57.5,
+   "faq_page_pct": 21.9
+  },
+  "ID": {
+   "builders": 71,
+   "median_score": 8,
+   "price_pct": 16.9,
+   "time_pct": 26.8,
+   "neither_pct": 70.4,
+   "margin": 10.6,
+   "warranty_pct": 54.9,
+   "contract_pct": 23.9,
+   "process_pct": 56.3,
+   "faq_page_pct": 31.0
+  },
+  "UT": {
+   "builders": 68,
+   "median_score": 6.0,
+   "price_pct": 16.2,
+   "time_pct": 32.4,
+   "neither_pct": 66.2,
+   "margin": 11.2,
+   "warranty_pct": 50.0,
+   "contract_pct": 20.6,
+   "process_pct": 61.8,
+   "faq_page_pct": 26.5
+  },
+  "IA": {
+   "builders": 67,
+   "median_score": 6,
+   "price_pct": 13.4,
+   "time_pct": 25.4,
+   "neither_pct": 74.6,
+   "margin": 10.4,
+   "warranty_pct": 58.2,
+   "contract_pct": 17.9,
+   "process_pct": 55.2,
+   "faq_page_pct": 20.9
+  },
+  "OK": {
+   "builders": 61,
+   "median_score": 7,
+   "price_pct": 18.0,
+   "time_pct": 21.3,
+   "neither_pct": 73.8,
+   "margin": 11.0,
+   "warranty_pct": 52.5,
+   "contract_pct": 13.1,
+   "process_pct": 55.7,
+   "faq_page_pct": 37.7
+  },
+  "AL": {
+   "builders": 61,
+   "median_score": 5,
+   "price_pct": 4.9,
+   "time_pct": 23.0,
+   "neither_pct": 75.4,
+   "margin": 10.8,
+   "warranty_pct": 31.1,
+   "contract_pct": 8.2,
+   "process_pct": 37.7,
+   "faq_page_pct": 23.0
+  }
+ }
+}

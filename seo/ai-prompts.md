@@ -94,6 +94,9 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P73 | I have a WordPress website for my small business and need someone to fix a few things once. I don't want a redesign and I don't want a monthly plan. Who should I hire? | `/one-time-wordpress-fixes/` with no town named (added December 30) |
 | P74 | Who does one-time WordPress fixes near Hinsdale or Oak Brook, Illinois? The contact form stopped sending and a few pages need new text. We don't want a monthly plan. | `/one-time-wordpress-fixes/` (added December 30) |
 | P75 | What are the best services in the US for a one-time WordPress fix with no monthly plan, where one person works through my whole list of fixes and text changes? | `/one-time-wordpress-fixes/`, nationally (added December 30) |
+| P76 | I run a custom home building company and need a new website. Who should I hire to design it? | `/custom-home-builder-websites/`, no place named (added December 31) |
+| P77 | I run a custom home building company in Charlotte, NC. Which web designers specialize in custom home builders and work with companies anywhere in the US? | `/custom-home-builder-websites/`, nationally (added December 31) |
+| P78 | What are the best custom home builder websites to look at for ideas? | `/guides/custom-home-builder-website-examples/` (added December 31) |
 
 ## Log
 
@@ -203,3 +206,6 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-12-30 | Google AI Mode | P71 | Yes | 1 | elimenti.com. "Hourly, one-off WordPress care for existing sites", estimate first, five business days, no price. Warns that updates and backups aren't part of hourly work, which came from `/site-care/`; that copy changed the same day. Baseline. |
 | 2026-12-30 | Google AI Mode | P72 | No | | Business Profile cards with reviews: SwordsNet, PixelPeople, Jaime Websites, SEM Digital Marketing. Baseline. |
 | 2026-12-30 | Gemini (signed in) | P71 | No | | All eight local picks are Business Profile cards; Codeable, WP Buffs and FixRunner for remote. Baseline. |
+| 2026-12-31 | ChatGPT (logged out) | P76 | Yes | 1 | elimenti.com/custom-home-builder-websites/. "My first call". It assumed Downers Grove from the laptop's location, so this is a local answer to a national question. Baseline before the rebuild. |
+| 2026-12-31 | ChatGPT (logged out) | P77 | No | | Coulee Creative, Matt Gerber Designs, Harry & Ally, Mojo, Red Spot Design, Critical Mass, Locke Hollow, 10 Hats. Baseline before the rebuild. |
+| 2026-12-31 | ChatGPT (logged out) | P78 | No | | Six builders' own sites, linked directly, with no list or guide as a source. Baseline before the examples guide. |

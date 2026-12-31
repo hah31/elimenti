@@ -10,7 +10,7 @@
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231E2220'/%3E%3Cpath d='M6 24V12l10-6 10 6v12' fill='none' stroke='%23D08A55' stroke-width='2.5'/%3E%3C/svg%3E">
     <link rel="preload" href="/concepts/custom-home-builder/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/concepts/custom-home-builder/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" as="image" href="/concepts/custom-home-builder/img/hero-800.webp" imagesrcset="/concepts/custom-home-builder/img/hero-800.webp 800w, /concepts/custom-home-builder/img/hero-1600.webp 1600w" imagesizes="100vw" fetchpriority="high">
+    <link rel="preload" as="image" href="/concepts/custom-home-builder/img/pair-framing-360.webp" imagesrcset="/concepts/custom-home-builder/img/pair-framing-360.webp 360w, /concepts/custom-home-builder/img/pair-framing-720.webp 720w" imagesizes="(max-width: 960px) 48vw, 330px" fetchpriority="high">
     <link rel="stylesheet" href="/concepts/concept.css">
     <link rel="stylesheet" href="/concepts/custom-home-builder/style.css">
 </head>
@@ -29,7 +29,8 @@
                 <ul class="nav">
                     <li><a href="/concepts/custom-home-builder/homes/">Homes</a></li>
                     <li><a href="/concepts/custom-home-builder/process/">Process</a></li>
-                    <li><a href="/concepts/custom-home-builder/#towns">Where we build</a></li>
+                    <li><a href="/concepts/custom-home-builder/answers/">Answers</a></li>
+                    <li><a href="/concepts/custom-home-builder/#towns"><span class="lg">Where we build</span><span class="sm">Towns</span></a></li>
                 </ul>
             </nav>
             <a class="btn" href="/concepts/custom-home-builder/process/#start"><span class="lg">Start a conversation</span><span class="sm">Contact</span></a>
@@ -37,17 +38,34 @@
     </header>
 
     <main id="main">
-        <section class="hero">
-            <img class="hero__img" src="/concepts/custom-home-builder/img/hero-800.webp" srcset="/concepts/custom-home-builder/img/hero-800.webp 800w, /concepts/custom-home-builder/img/hero-1600.webp 1600w" sizes="100vw" width="1600" height="1169" alt="A stone house with a steep slate roof, lit warmly at dusk" fetchpriority="high">
-            <div class="wrap hero__content">
-                <p class="kicker">Custom homes · Western suburbs of Chicago</p>
-                <h1>Custom homes, built a few at a time.</h1>
-                <p class="hero__lede">Corbel &amp; Lane builds new custom homes and whole-house renovations in Clarendon Hills, Hinsdale, Western Springs and the towns around them. Three or four homes a year, each one run by a partner from the lot walk to the keys.</p>
-                <div class="hero__actions">
-                    <a class="btn" href="/concepts/custom-home-builder/homes/">See the homes</a>
-                    <a class="btn btn--ghost" href="/concepts/custom-home-builder/process/">How a build works</a>
+        <section class="hero on-dark">
+            <div class="wrap hero__grid">
+                <div class="hero__text">
+                    <p class="kicker">Clarendon Hills, Hinsdale and nearby</p>
+                    <h1>Custom homes, built a few at a time.</h1>
+                    <p class="hero__lede">Three or four a year, within twenty minutes of our office. A partner is on yours from the lot walk to the keys.</p>
+                    <div class="hero__actions">
+                        <a class="btn" href="/concepts/custom-home-builder/homes/">See the homes</a>
+                        <a class="btn btn--ghost" href="/concepts/custom-home-builder/answers/">What it costs</a>
+                    </div>
+                </div>
+                <div class="hero__pair">
+                    <figure>
+                        <img src="/concepts/custom-home-builder/img/pair-framing-360.webp" srcset="/concepts/custom-home-builder/img/pair-framing-360.webp 360w, /concepts/custom-home-builder/img/pair-framing-720.webp 720w" sizes="(max-width: 960px) 48vw, 330px" width="720" height="900" alt="Roof trusses going up, seen from inside the house" fetchpriority="high">
+                        <figcaption>Month four</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="/concepts/custom-home-builder/img/pair-kitchen-360.webp" srcset="/concepts/custom-home-builder/img/pair-kitchen-360.webp 360w, /concepts/custom-home-builder/img/pair-kitchen-720.webp 720w" sizes="(max-width: 960px) 48vw, 330px" width="720" height="900" alt="A finished white oak kitchen under a high ceiling, with a wide window over the counter">
+                        <figcaption>Month thirteen</figcaption>
+                    </figure>
                 </div>
             </div>
+            <dl class="wrap facts">
+                <div><dt>To build</dt><dd>$1.9 to $3.4 million, not counting the lot</dd></div>
+                <div><dt>Digging to keys</dt><dd>10 to 14 months</dd></div>
+                <div><dt>Contract</dt><dd>Cost plus a 14% fee, set before we start</dd></div>
+                <div><dt>Warranty</dt><dd>1, 2 and 10 years, in writing</dd></div>
+            </dl>
         </section>
 
         <section class="section">
@@ -105,11 +123,11 @@
                 <ol class="timeline">
                     <li><h3>Lot walk</h3><p>Before you buy, at no cost.</p></li>
                     <li><h3>Design</h3><p>Three to five months with the architect.</p></li>
-                    <li><h3>Pricing</h3><p>A line-item budget, not an allowance guess.</p></li>
+                    <li><h3>Pricing</h3><p>A line-item budget from real bids.</p></li>
                     <li><h3>Permits</h3><p>We handle village review.</p></li>
                     <li><h3>Build</h3><p>Weekly photos and a standing site meeting.</p></li>
                     <li><h3>Walkthrough</h3><p>A punch list, finished before you move in.</p></li>
-                    <li><h3>Warranty</h3><p>One year, and a visit at month eleven.</p></li>
+                    <li><h3>Warranty</h3><p>One, two and ten years, and a visit at month eleven.</p></li>
                 </ol>
             </div>
         </section>
@@ -181,13 +199,14 @@
                     <ul>
                         <li><a href="/concepts/custom-home-builder/homes/">Homes</a></li>
                         <li><a href="/concepts/custom-home-builder/process/">Process</a></li>
+                        <li><a href="/concepts/custom-home-builder/answers/">Straight answers</a></li>
                         <li><a href="/concepts/custom-home-builder/process/#start">Start a conversation</a></li>
                     </ul>
                 </div>
             </div>
             <div class="footer-small">
                 <p>A concept site designed and built by <a href="/">Elimenti</a>. Corbel &amp; Lane Builders is a fictional business, and its homes, figures and timelines are examples.</p>
-                <p>Photography on Unsplash by Eli Chamoun, Roger Starnes Sr, Phillip Flores, GoodLifeConstruction, Troy Mortier and Nate Johnston.</p>
+                <p>Photography on Unsplash by Roger Starnes Sr, Phillip Flores, GoodLifeConstruction, Troy Mortier and Nate Johnston.</p>
             </div>
         </div>
     </footer>
