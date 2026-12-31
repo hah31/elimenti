@@ -32,11 +32,16 @@ import difflib
 import hashlib
 import html as htmllib
 import re
+import os
 import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 BASE = "https://elimenti.com"
+
+
+# Commits are stamped in UTC, but the ledger uses Hashim's date (Chicago).
+os.environ["TZ"] = "America/Chicago"
 
 
 def git(*args):
@@ -88,7 +93,7 @@ def path_for(url):
 
 
 def last_meaningful_change(rel):
-    log = git("log", "--format=%H %cs", "--", rel).split("\n")
+    log = git("log", "--date=short-local", "--format=%H %cd", "--", rel).split("\n")
     commits = [line.split() for line in log if line.strip()]
     for sha, date in commits:
         new = signature(git("show", f"{sha}:{rel}"))
@@ -108,7 +113,7 @@ def main():
     args = ap.parse_args()
 
     if git("rev-parse", "--is-shallow-repository").strip() == "true":
-        oldest = git("log", "--reverse", "--format=%cs").split("\n")[0]
+        oldest = git("log", "--reverse", "--date=short-local", "--format=%cd").split("\n")[0]
         if oldest > "2026-12-01":
             raise SystemExit(
                 f"This clone is shallow (history starts {oldest}), so every page would look "

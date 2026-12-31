@@ -214,7 +214,7 @@ Questions Claude has put to him (check memory for an answer before asking again)
 
 Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `python3 seo/tools/changed_urls.py` to see what changed since its last submission, submit, then add one row per URL to `seo/ledger.csv`. New footer links touch every page, but `changed_urls.py` counts words, so they aren't a reason to resubmit anything.
 
-**Brave is on hold.** Its form runs a "verifying you're a human being" step, and Hashim said on December 24 to hold submissions until he gives the word. `changed_urls.py` lists what's waiting (27 pages on December 30); `/one-time-wordpress-fixes/` goes first, then `/site-care/`, `/hinsdale-web-design/` and the homepage, which the script doesn't list because it went to Brave on December 24 before its title changed.
+**Brave is caught up.** Hashim lifted the December 24 hold on December 30, and 27 pages went in that night, each confirmed with "Submitted Success" (`/privacy/` was left out on purpose). The form's "verifying you're a human being" step passed by itself in 15 to 40 seconds. If it ever shows something to click, stop and tell Hashim. Method, about one page a minute: load https://search.brave.com/submit-url fresh, put the cursor in the field with JavaScript, type the URL, wait 8 seconds, press Return, wait about 40 seconds, read the result. Clicking by position fails when the browser window changes size.
 
 **Google:** nothing waiting. Ten requests went through on December 30: this round's four pages, the three left from December 24 and the other three pages rebuilt that day. The daily limit stopped Claude after three on December 24, so it varies.
 
