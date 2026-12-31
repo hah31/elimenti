@@ -253,7 +253,7 @@
             "@id": "https://elimenti.com/#website"
           },
           "inLanguage": "en-US",
-          "dateModified": "2026-12-24",
+          "dateModified": "2026-12-30",
           "primaryImageOfPage": {
             "@type": "ImageObject",
             "url": "https://elimenti.com/assets/img/og/custom-websites.png",
@@ -378,6 +378,28 @@
                     <dd>The site rarely changes and needs to feel as sharp as possible.</dd>
                 </dl>
                 <p>On WordPress, we decide per project whether to use a page builder like <a class="text-link" href="/elementor-developer/">Elementor</a>. We already work in one: we maintain <a class="text-link" href="/work/abn-construction-group/">ABN Construction Group&#x27;s</a> WordPress site, built with Elementor, and add new sections to it. <a class="text-link" href="/guides/squarespace-vs-custom-website/">Squarespace or custom? Read the comparison →</a></p>
+            </section>
+
+            <section id="build-test">
+                <h2>The same website built three ways</h2>
+                <p>Is custom code really faster than WordPress? We tested it on December 30, 2026. We took the homepage of <a class="text-link" href="/concepts/interior-designer/">Harrow &amp; Finch</a>, our made-up interior design studio, and built it three times with the same words, photos and fonts. Then we ran each version through Google&#x27;s Lighthouse phone test nine times.</p>
+                <div class="table-wrap">
+                    <table class="table table--stack">
+                        <thead>
+                            <tr><th scope="col">How it was built</th><th scope="col">Speed score out of 100</th><th scope="col">Files loaded</th><th scope="col">Code to download</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Custom-coded</th><td data-label="Speed score out of 100">100</td><td data-label="Files loaded">12</td><td data-label="Code to download">8 KB</td></tr>
+                            <tr><th scope="row">WordPress, its own block editor</th><td data-label="Speed score out of 100">97</td><td data-label="Files loaded">18</td><td data-label="Code to download">37 KB</td></tr>
+                            <tr><th scope="row">WordPress with Elementor</th><td data-label="Speed score out of 100">90</td><td data-label="Files loaded">37</td><td data-label="Code to download">140 KB</td></tr>
+                            <tr><th scope="row">Elementor, with its default fonts and colors turned off</th><td data-label="Speed score out of 100">94</td><td data-label="Files loaded">36</td><td data-label="Code to download">138 KB</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="table-note">Middle result of nine runs, all from the same test server. Code means HTML, CSS and JavaScript, compressed, without photos or fonts. The layouts are close, not identical, and both WordPress tools loaded about 100 KB more in photos because they pick image sizes their own way. The last row also serves its fonts from the site itself.</p>
+                <p>Custom code won, but all of them landed in the range Lighthouse calls good, which starts at 90. A clean WordPress build is fast enough for almost any small business.</p>
+                <p>Real sites are another story. When we <a class="text-link" href="/research/western-suburbs-website-report-2026/">tested business websites across the western suburbs</a>, the 60 on WordPress had a middle score of 46. The 21 where we found no website builder at all had a middle score of 46 too. So going without WordPress didn&#x27;t make those sites fast. Our read is that the platform matters less than what piles up on it: oversized photos, sliders, tracking scripts and plugins nobody removed.</p>
+                <p>That&#x27;s why we start with who&#x27;ll edit the site, not with speed. One limit to keep in mind: this is one page on a test server, and your own hosting adds its own delay.</p>
             </section>
 
             <section>

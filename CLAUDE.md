@@ -82,6 +82,8 @@ Four pages lead with counts we made, all read on December 24, 2026. Take every n
 | `/boutique-websites/` | `seo/data/boutique-homepages-2026-12-24.json` | `seo/tools/research/boutiques/` |
 | `/guides/how-long-does-a-website-take/`, `/guides/questions-to-ask-a-web-designer/` | `seo/data/web-design-firms-2026-12-24.json` | `seo/tools/research/firms/` |
 
+Four more pages carry our own counts from December 30, 2026, all in `seo/data/original-pages-2026-12-30.json` (scripts in `seo/tools/research/original_pages/`): `/custom-websites/#build-test`, `/site-care/#update-count`, `/interior-designer-websites/#ad100` and `/guides/med-spa-website-cost/`. The med spa guide also names eight firms' published prices; recheck each one at its source whenever its date changes.
+
 - Totals only. The working folders name businesses, so they never go in the repo, and no page names a firm, shop or restaurant from the samples.
 - Harrow & Finch (the seven-step example, `demo.html`) and Fern & Thimble (the two phone screens, `phone_demo.html`) are made up, and the pages say so. Change the HTML and run the shots script again rather than editing the pictures.
 - Burdi's event pages: the dates each page went live come from its own site. Two of the four went up after the event (Toys for Tots 2025 and Father's Day 2025, both in March 2026), so never write that its events go up on time.

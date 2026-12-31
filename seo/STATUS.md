@@ -2,7 +2,7 @@
 
 The one live file for SEO work. Every SEO round and the weekly scorecard **rewrite** it; nobody appends to it. History lives in git and `seo/archive/`. Every number carries the date it was read: recheck anything older than 7 days before acting on it.
 
-**Last rewritten:** December 24, 2026, at the end of the original pages round. Search Console was read that day; Bing numbers are from December 20.
+**Last rewritten:** December 24, 2026; updated December 30 for the four-page originality fix. Search Console was read December 24; Bing numbers are from December 20.
 
 ## Scoreboard
 
@@ -166,6 +166,7 @@ Each bet is judged on its date, not before.
 | Facts round: results and project facts on the homepage, results on `/work/`, Joomla on the homepage, `/faq/` and `/website-redesign/` | Dec 21 | Jan 18–25 | ChatGPT keeps Elimenti first for P58 and P61, names it for P59, and repeats a client result for P62 | P58 1st, P61 recommended first, P59 and P60 absent, P62 repeats no result |
 | Plain H1s on the homepage, `/work/`, `/areas/` and `/pricing/` (they were slogans or labels). The homepage and `/work/` changed inside the facts round's window, so read that bet with it in mind | Dec 24 | Jan 18–25 | No ranking bet on its own: Google reads the new H1s, and none of the four pages loses position | Live |
 | "Elimenti Web Studio" site name (WebSite schema, homepage title, og:site_name) | Dec 20 | Jan 10 | Google shows "Elimenti Web Studio" above elimenti.com results, and the brand search stops mixing in Elementi | Shows "Elimenti". The name moved from the front of the homepage title to the end on December 24 |
+| Four thin pages rebuilt around our own counts: `/interior-designer-websites/`, `/guides/med-spa-website-cost/`, `/site-care/`, `/custom-websites/` | Dec 30 | Jan 13 (re-read by Google), then Jan 27–Feb 3 (positions) | `/guides/med-spa-website-cost/` shows for med spa cost searches; `/site-care/` holds or beats #7 for "wordpress maintenance dupage county"; one site links to any of the four | No position read beforehand, so take one from Search Console first |
 
 ## Frozen until their check
 
@@ -175,6 +176,7 @@ Links only, nothing else, so each check shows what its round did:
 - **Until January 16–23:** `/wordpress-websites/`, `/move-to-wordpress/`, `/guides/food-truck-website-examples/`, `/food-truck-websites/`.
 - **Until January 17–24:** `/salon-websites/`, `/esthetician-websites/`, `/guides/salon-website-examples/`, `/financial-advisor-websites/`, `/elementor-developer/`, and the at-a-glance block on `/about/`.
 - **Until January 21–28:** `/squarespace-designer-chicago/`, `/guides/what-makes-a-website-look-high-end/`, `/boutique-websites/`, `/guides/how-long-does-a-website-take/`, `/guides/questions-to-ask-a-web-designer/`, `/car-show-websites/`.
+- **Until January 27–February 3:** `/interior-designer-websites/`, `/guides/med-spa-website-cost/`, `/site-care/`, `/custom-websites/`.
 - **Until February 8:** `/hinsdale-web-design/`, `/oak-brook-web-design/`, and the homepage's title, description, H1 and first paragraph. The rest of the homepage can change.
 
 One thing did change on every page, frozen ones included: on December 24 the footer gained a Squarespace link and its first line now links the homepage as "Web design in Hinsdale, IL". Keep it in mind when reading any of these checks. On December 30 the email address on every page (footer and schema) changed to hashim@elimenti.com for part of the day, then back to hello@elimenti.com, which Hashim is setting up as an alias of hashim@; no other copy changed.
@@ -192,6 +194,7 @@ One thing did change on every page, frozen ones included: on December 24 the foo
 - **Jan 17–24:** salon pages and guide, the financial advisor page, the Elementor page and the at-a-glance block, with ChatGPT P43 to P51 and P54 to P57; early look at both Hinsdale searches, with P70.
 - **Jan 18–25:** ChatGPT P58 to P62, and the three client Google positions quoted on the homepage, `/work/`, the ABN and Burdi case studies and `llms.txt` (Burdi's two are also on `/boutique-websites/` and `/car-show-websites/`). If one has slipped from first, change the copy.
 - **Jan 21–28:** Squarespace positions, with ChatGPT P68 and P69; the five rebuilt pages.
+- **Jan 27–Feb 3:** the four pages rebuilt December 30.
 - **Feb 8:** results review, including the Hinsdale and Oak Brook bets. **Feb 12:** links and coverage from the study, with ChatGPT P63 to P67. **Mar 15:** 90-day review against the plan's targets.
 - **Monthly:** the AI answer check in `seo/ai-prompts.md`. The full check (every prompt on ChatGPT, Gemini, Perplexity and Google AI Mode) is still due.
 
@@ -241,7 +244,7 @@ Ideas, not orders. Each round adds its own, cuts stale ones and re-ranks by data
 13. **Joomla to WordPress page or a Joomla section on `/move-to-wordpress/`,** after that page's January 16–23 check.
 14. **Never measured yet:** Google Images for the guides' screenshots, starting with the salon guide.
 15. **"Your old web address may be a casino now."** Hijacked shop domains turned up by accident in the boutique count. A larger count (a few thousand small business addresses from OpenStreetMap, one region) could be a study local papers would run. Check first whether someone has already published one.
-16. **Pages still thin on anything original:** `/site-care/`, `/custom-websites/`, `/interior-designer-websites/`, `/med-spa-websites/` and its cost guide. The high-end data already holds 180 designers' homepages, so the interior designer page is the cheapest to lift.
+16. **Pages still thin on anything original:** `/med-spa-websites/` (the 231-site page count in `original-pages-2026-12-30.json` is the cheapest lift) and `/esthetician-websites/` after its January check. The other four were rebuilt December 30.
 
 Checked and set aside: adding words, town mentions or "web design" to town pages (no effect across 16 suburbs, December 24); our own 50-state table of license advertising rules (LazerSEO published one December 22); a contractor speed or lead study (nine already on page 1, December 24); Ahrefs' free authority checker (blocked by a human check, December 20; DataForSEO gives link counts instead); restaurants and wineries (December 19); "salon booking website" and consumer-intent "nail salon website" and "barbershop websites" (December 20); "elementor developer", "hire elementor developer" and "elementor expert" (documentation, marketplaces and job boards, December 20); "joomla developer" (the same, December 21); building up Western Springs (near the top with almost no searches).
 
@@ -249,8 +252,8 @@ Checked and set aside: adding words, town mentions or "web design" to town pages
 
 Newest first, one line each. Keep five.
 
+- **Dec 30 (originality fix):** four thin pages rebuilt on new counts: AD100 inquiry habits, 231 med spa sites, 2026 plugin updates with a DuPage County version check, and one homepage built three ways. Not a full round: no keyword, ChatGPT or Search Console pulls.
 - **Dec 24 (original pages round):** five pages rebuilt on our own counts or first-hand experience, two of Burdi's case study claims corrected, the "most projects launch" line removed everywhere, client photos added to two pages; 12 keyword rows.
 - **Dec 24 (Squarespace and Hinsdale round):** `/squarespace-designer-chicago/` with counts from local Squarespace sites, linked from the footer and thirteen pages; the homepage retitled for "web design hinsdale" and the Hinsdale page rewritten for WordPress searches, after a 16-suburb test of links against content; ChatGPT P68 to P70 as baselines; 32 keyword rows.
 - **Dec 24 (H1 check):** headings on all 91 sitemap pages read; four vague H1s made plain; a light H2/H3 suggestion added to `CLAUDE.md`. The H2 "How pricing works" is on 34 pages: name the trade when a page is next edited.
 - **Dec 24 (contractor study round):** `/research/contractor-license-number-study/` with a CSV and chart to reuse, linked from the footer, guides hub and four contractor pages; ten pitch drafts for Hashim; ChatGPT P63 to P67 and three Google searches as baselines; 34 keyword rows.
-- **Dec 21 (facts round):** homepage results and project facts, results on `/work/` and two case studies, Joomla builds and moves stated, "most projects launch" reworded as a plan on the core pages; nine homepages audited for facts; ChatGPT P58 to P62 and seven Google searches as baselines.
