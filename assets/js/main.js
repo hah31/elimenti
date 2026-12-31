@@ -71,6 +71,20 @@
         });
     });
 
+    /* ---------- A job list carried over from /construction-company-websites/ ----------
+     * "Send it to us" on the job finder leaves the list in this tab. The visitor sees it
+     * in the message box and can change it. It's gone once the form is sent.
+     */
+
+    var message = location.pathname === '/contact/' && document.getElementById('f-message');
+    if (message && !message.value) {
+        try {
+            message.value = sessionStorage.getItem('elimenti-list') || '';
+            if (message.value) message.rows = 14;
+            message.form.addEventListener('submit', function () { sessionStorage.removeItem('elimenti-list'); });
+        } catch (e) { /* storage is off, so the box starts empty as usual */ }
+    }
+
     /* ---------- Step-by-step example ----------
      * The steps are a list of pictures in the HTML. This shows one at a time in the
      * same spot, so each change is easy to see. Arrow keys move between steps.

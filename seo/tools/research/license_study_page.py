@@ -444,7 +444,7 @@ main = f'''<main id="main">
             <section id="your-site">
                 <h2>Want to know how your site did?</h2>
                 <p>If you hold a license in one of these states, <a class="text-link" href="/contact/">ask us</a> and we&#x27;ll tell you, privately, whether your site was in the sample and what we found. No pitch attached unless you want one.</p>
-                <p>If you&#x27;re planning a new site, see <a class="text-link" href="/construction-company-websites/">how we approach contractor websites</a> or <a class="text-link" href="/guides/construction-company-website-examples/">25 contractor websites worth learning from</a>. If you build homes, start with <a class="text-link" href="/research/custom-home-builder-website-study/">what 4,880 custom home builders' websites say</a>.</p>
+                <p>We also looked at <a class="text-link" href="/research/contractor-website-study/">how old the newest job is on 38,918 contractors&#x27; websites</a>. If you&#x27;re planning a new site, or finishing the one you have, start with <a class="text-link" href="/construction-company-websites/">construction company and contractor website design</a> or <a class="text-link" href="/guides/construction-company-website-examples/">25 contractor websites worth learning from</a>. If you build homes, start with <a class="text-link" href="/research/custom-home-builder-website-study/">what 4,880 custom home builders' websites say</a>.</p>
             </section>
         </div>
     </main>'''
