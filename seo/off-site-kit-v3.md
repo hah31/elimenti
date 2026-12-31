@@ -63,3 +63,18 @@ Google shows a July 31, 2026 post in the public Facebook group "All Things: Oak 
 - **Bing Places:** no Elimenti listing on Bing Maps on December 20.
 - **DesignRush:** no Elimenti profile found. Chris Depa cites a DesignRush list on its own site.
 - **Name and city:** Yelp, Clutch, The Manifest, Yahoo Local and MapQuest all list Oak Brook, IL 60523; the site says Hinsdale. Changing either one is Hashim's decision (`CLAUDE.md`).
+
+## 5. One-time WordPress jobs: text for the listings (December 30, 2026)
+
+Why: for "who can do a one-time fix on our WordPress site", ChatGPT cited `/site-care/`, WP Engine's agency directory, Yelp and the Hinsdale Chamber's member list. Gemini answered only with Business Profile cards, and so did Google AI Mode for Naperville. Those engines repeat what a listing says it does, and on December 30 Yelp listed web design, website development and website maintenance, with nothing about fixing a WordPress site once.
+
+**Service name** (Business Profile, Yelp, Clutch): One-time WordPress fixes and updates
+
+**Service description** (under 300 characters, the Business Profile's limit):
+
+> Repairs and updates for the WordPress site you already have, done once, with no monthly plan and no redesign. Broken forms, slow pages, text and staff changes, overdue updates. You get a price in writing first. We work on sites other people built.
+
+**One line for an "about" text:** We also take one-time jobs on WordPress sites other people built: one list of fixes and updates, a price in writing, no monthly plan.
+
+**WP Engine's agency directory** put a small western suburbs firm into both of ChatGPT's answers when no town was named. Joining the program is free and freelancers can apply, but on December 30 its comparison table gave the directory listing from the Preferred tier, which takes three referral submissions: https://wpengine.com/agency-partner-program/
+

@@ -150,3 +150,11 @@ Behind `/custom-websites/`, `/site-care/`, `/interior-designer-websites/` and `/
 - **WordPress updates:** stable versions first tagged in 2026 on plugins.svn.wordpress.org, leaving out betas and patches to old branches. Checked against the published changelogs of two plugins (both matched).
 - **Local WordPress sites:** random draw, one homepage each. Versions come from the generator tag or the site feed. The median of 79 covers only free plugins whose files load on the homepage, so it's a floor.
 - **Build test:** the concept homepage rebuilt in the block editor and in Elementor (`build_test_*`), all served through one small local server that compresses text the same way. Same photos and fonts; layouts are close, not identical.
+
+## One-time WordPress jobs, December 30, 2026 (`one-time-wordpress-2026-12-30.json`)
+
+Totals behind `/one-time-wordpress-fixes/`. Totals only: the work folders hold forum usernames and agency names, so they stay out of the repo.
+
+**`help_requests`.** Every question started from September 1 to December 30, 2026 in WordPress.org's "Fixing WordPress" forum. `one_time/forum_list.py` lists them and `one_time/forum_posts.py` saves the first post of each. Each post was read and given one main complaint. `label_check` is a second, separate reading of 50 of them. `started_after` covers only the 80 posts that say what happened just before. People who ask there looked for free help themselves, so it shows what they get stuck on, not how often each thing breaks across all WordPress sites. Another firm published a similar count (419 requests) on December 24, 2026, so don't call this one the first.
+
+**`agencies`.** US agencies on WP Engine's public partner directory. `one_time/agencies.py` reads the directory, then each agency's homepage and up to eight pages about support, fixes, prices or services; 37 of the 292 sites refused or couldn't be read. The four `say_`/`sell_` counts were made by reading those pages, and a passing mention was enough. They're floors, because a firm may take one-off work and not say so. `say_both` is the overlap of the two counts above it. `budget_size` is the size the directory shows for each agency; one shows none.
