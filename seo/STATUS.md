@@ -2,11 +2,11 @@
 
 The one live file for SEO work. Every SEO round and the weekly scorecard **rewrite** it; nobody appends to it. History lives in git and `seo/archive/`. Every number carries the date it was read: recheck anything older than 7 days before acting on it.
 
-**Last rewritten:** December 31, 2026, at the end of the custom home builder round. **Nothing is frozen:** Hashim lifted every freeze that day, so any page can change. An edit still restarts a page's clock, so log it. Search Console totals were read December 31, Bing's on December 30.
+**Last rewritten:** December 31, 2026, at the end of the contractor round, the second round that day. **Nothing is frozen:** Hashim lifted every freeze that day, so any page can change. An edit still restarts a page's clock, so log it. Search Console totals were read December 31, Bing's on December 30.
 
 ## Scoreboard
 
-Search Console for `sc-domain:elimenti.com`, read December 31, 2026, before the new home builder pages had any data (it runs about two days behind).
+Search Console for `sc-domain:elimenti.com`, read December 31, 2026, before the new home builder and contractor pages had any data (it runs about two days behind).
 
 | | Last 7 days | Last 28 days | Last 3 months |
 |---|---|---|---|
@@ -27,7 +27,8 @@ Search Console for `sc-domain:elimenti.com`, read December 31, 2026, before the 
 
 | Page | Impressions | Clicks | Position |
 |---|---|---|---|
-| `/guides/construction-company-website-examples/` | 2,237 | 1 | 44.9 |
+| `/guides/construction-company-website-examples/` (December 31) | 2,410 | 1 | 45.0 |
+| `/construction-company-websites/` (December 31) | 36 | 0 | 27.6 |
 | `/custom-home-builder-websites/` | 650 | 0 | 38.8 |
 | `/oak-brook-web-design/`, `/hinsdale-web-design/` | 561, 251 | 0 | 49.5, 45.6 |
 | `/guides/catering-website-examples/` | 372 | 0 | 15.7 |
@@ -50,19 +51,31 @@ Search Console for `sc-domain:elimenti.com`, read December 31, 2026, before the 
 **Three things to look at on Sunday:**
 
 - **Whether Google swaps in the new home builder pages.** `/guides/custom-home-builder-website-examples/` should take over "best home builder websites" from the service page. If both show up and split it, retitle one.
-- **"best contractor websites" slipped** to 41.7 (25 impressions, 7 days) from 21.2 on December 20.
+- **Whether the contractor guide comes back** now that it has its old title wording. "best contractor websites" was at 15.6 the day before the December 15 rewrite and 57 two days after.
 - **Google hasn't moved "web design hinsdale" to the homepage yet.** In the last 7 days it showed the Hinsdale page 25 times at 18.3, the Oak Brook page 13 times at 49.6 and the homepage once at 16. The daily average swings between 17 and 47 because the Oak Brook page gets mixed in, so read this search by page.
+
+## Contractors (December 31)
+
+Hashim asked for the best thing on the internet for a contractor who needs a website or needs the one they have fixed up, and for his numbers to be questioned first, links included.
+
+- **Links aren't what's holding the pages back.** Small sites on page 1 for these searches have as few linking domains as we do (Common Crawl, October to December 2026): bestcontractorwebsites.com 1, contractorwebsitedesign.net 2, elevenmarketingco.com 3, getsourci.com 4, whitelam.media 19. More links still help; they aren't the gate.
+- **The December 15 rewrite knocked our own guide down.** "best contractor websites" had climbed from 43 to 15.6 by December 15, then fell to 57 on December 17. "best construction company websites" went from 16.8 to 60. The links didn't change, and the Oak Brook page went up over the same days. The rewrite had dropped "Construction Company Websites" from the title and the text table from the page. Google's December core update ran December 2 to 18, so the two can't be fully separated. The old wording and the table are back.
+- **The big searches want galleries.** For "construction company website design" (1,600 a month at $29) page 1 is Dribbble, Pinterest, 99designs, Houzz and a map. The service page had no impressions at all for it in three months: Google shows the guide for this whole family. So the guide is the page that can rank there, and the service page goes after fix-up work and AI answers.
+- **ChatGPT already picks Elimenti for fix-up work, even nationally.** P81 (a Dallas general contractor, clients anywhere in the US) and P80 put it first, because of ABN's eight pages. P79, the general version, leaves it out. One run each.
+- **Remodeler searches are mostly homeowners** looking at kitchens (Houzz, HGTV), so remodelers got a section, not a page.
+- **What was built:** `/construction-company-websites/` rewritten around finishing the site a contractor already has, with a check that reads their website and 20 cities' permit files, a job card and a punch list; `/research/contractor-website-study/`; the guide's old wording back, plus which of its firms still add jobs; the story behind ABN's eight pages in the case study.
+- **The numbers to quote:** the newest job on a contractor's website is usually 18 months old; 43% have added none in two years; one in three put every job up in one go; 101 stale ones had pulled permits at a median of 14 more addresses since; 1 in 17 job lists is nothing but the theme's sample jobs; five US contractors have a page for the London Velodrome.
+- **The weak spot:** ABN is still the only contractor client, and it's upkeep of a site another firm built. The pages say so.
 
 ## Custom home builders (December 31)
 
 Hashim asked for the best thing on the internet for a custom home builder who needs a website, and for the December 22 jump to be checked first.
 
 - **The jump held.** `/custom-home-builder-websites/` got 20, 72, 124, 86, 94, 115, 96 and 97 impressions on December 22 to 29, from about one a day before. In 7 days: 684 impressions, no clicks, position 38.6, 60 searches, all but one from the US. Two cautions: "custom homes online" is 166 of them and isn't our searcher, and some of the rest arrive at midnight and 3am, which looks like rank-tracking software.
-- **The searches are few.** The whole cluster is about 1,500 a month in the US at most: "websites for home builders" 480, "home builder websites" 320, "home builder website design" 260, "website design for home builders" 210 at $30.52 a click, "best home builder website" 110. Ranking alone won't bring many builders, so the round went into something people can link to and AI answers can cite.
-- **Page 1 is weak:** Pinterest, Dribbble, Reddit and list posts. The one to beat is skillmammoth.com, a small Minnesota firm on page 1 for four of these searches with seven graded sites and a scorecard. Nobody had looked at builders' websites in any number.
-- **ChatGPT already puts Elimenti first** for a builder who names no place (P76), because it assumes the laptop's town. For a Charlotte builder asking nationally (P77) Elimenti is absent and eight builder specialists are named. P78 links straight to builders' sites, with no guide in between.
-- **What was built:** a study of 4,880 custom home builders' websites (`/research/custom-home-builder-website-study/`), the service page rebuilt around a test a builder can take, a 16-site examples guide, and a Corbel & Lane concept that answers all 16 questions.
-- **The numbers to quote:** 13% of builders' sites say what a house costs to build, 20% how long one takes, 11% fixed price or cost plus. Three in four give neither price nor time. The typical site answers 6 of the 16 questions buyers are told to ask.
+- **The searches are few** (about 1,500 a month for the whole cluster), so the round went into something people can link to and AI answers can cite. Page 1 is weak; the one to beat is skillmammoth.com, with seven graded sites and a scorecard.
+- **ChatGPT puts Elimenti first** for a builder who names no place (P76), because it assumes the laptop's town, and leaves it out for a Charlotte builder asking nationally (P77). P78 links straight to builders' sites.
+- **What was built:** a study of 4,880 builders' websites, the service page rebuilt around a test a builder can take, a 16-site examples guide, and a Corbel & Lane concept that answers all 16 questions.
+- **The numbers to quote:** 13% of builders' sites say what a house costs to build, 20% how long one takes, 11% fixed price or cost plus. The typical site answers 6 of the 16 questions buyers are told to ask.
 - **The weak spot hasn't moved:** no custom home builder is a client. The pages say so by showing ABN as commercial work. One real builder would do more than another page.
 
 ## One-time WordPress jobs (December 30)
@@ -154,6 +167,9 @@ Each bet is judged on its date, not before. "Now" is Search Console over 28 days
 
 | Bet | Live since | Judge on | Pass if | Now |
 |---|---|---|---|---|
+| **`/guides/construction-company-website-examples/` back on its old title wording and text table** | Dec 31 | Jan 14 (re-read by Google), then Jan 28–Feb 4 | "best contractor websites" and "best construction company websites" both back under 20, where they were on December 15; top 10 by Mar 15. If neither moves, the core update did it, not the rewrite | 45.0 over 28 days; the two searches between 37 and 57 since December 17 |
+| **`/construction-company-websites/` rewritten** (the check, the job card, the punch list) | Dec 31 | Jan 28–Feb 4 | ChatGPT keeps Elimenti first for P80 and P81 in 2 of 3 runs and names it for P79 in 1 of 3; first Google clicks; an inquiry that arrives with a job list in it | 36 impressions, 27.6; P80 and P81 1st, P79 absent, one run each |
+| **`/research/contractor-website-study/`** | Dec 31 | Feb 12 (links), Mar 15 | 3 new sites linking to it, one of them a trade outlet; an AI answer cites it for how out of date contractors' websites are | New |
 | **`/custom-home-builder-websites/` rebuilt** (national first, with the kitchen table test) | Dec 31 | Jan 28–Feb 4 | Under 20 on average for searches containing "home builder website design", and its first clicks; ChatGPT names Elimenti in 1 of 3 runs for P77 and keeps it first for P76 | "home builder website design" 39.4, "custom home builder website design" 29.8; P76 1st, P77 absent |
 | **`/guides/custom-home-builder-website-examples/`** (16 builders) | Dec 31 | Jan 28–Feb 4 | It's the page Google shows for "best home builder websites", in the top 10; ChatGPT cites it for P78 in 1 of 3 runs | The service page is at 11.0 for it on 11 impressions |
 | **`/research/custom-home-builder-website-study/`** | Dec 31 | Feb 12 (links), Mar 15 | 3 new sites linking to it, one of them a trade outlet or a builders' association; an AI answer cites it for how many builders publish prices | New |
@@ -163,7 +179,6 @@ Each bet is judged on its date, not before. "Now" is Search Console over 28 days
 | **`/hinsdale-web-design/` for "wordpress web design hinsdale il"** | Dec 24 | Jan 17–24 early look, Feb 8 | #1 in Hashim's browser | #3 on December 24 |
 | **`/oak-brook-web-design/`, unchanged** (the comparison) | Ongoing | Feb 8 | Top 10 on average for "web design oak brook". If it climbs as much as Hinsdale, the December 24 change isn't what did it | 32.9 over 7 days, from 38.0 on December 20 |
 | **`/squarespace-designer-chicago/`** | Dec 24 | Jan 21–28 | Top 20 for "squarespace web designer chicago", "squarespace designer near me" or "squarespace help chicago"; ChatGPT names Elimenti for P68 | 12 impressions at 41.8 |
-| Contractor guide rebuilt to 25 firms with screenshots | Dec 15 | Mid-January | Heading under 20; "best contractor websites" in the top 10 by Mar 15 | First look December 30: more impressions (2,237), no climb (44.9); "best contractor websites" fell to 41.7 |
 | Car club pages | Ongoing | Jan 13–20 | All three under 8 by Mar 15 | First look December 30: flat at 15.7, 16.2 and 27.2 |
 | Landscaping and catering example guides | Dec 16 | Jan 13–20 | Each guide becomes the page Google shows for its "best ... websites" search | First look December 30: both indexed, 39.7 and 15.7; "catering websites" 11.2 over 7 days |
 | Cost guide retitled for "web design cost chicago" | Dec 16 | Jan 13–20 | Top 20 for its three cost searches | 20.5; "website cost chicago" 14.1 over 7 days |
@@ -181,7 +196,7 @@ Each bet is judged on its date, not before. "Now" is Search Console over 28 days
 | Plain H1s on the homepage, `/work/`, `/areas/` and `/pricing/` | Dec 24 | Jan 18–25 | None of the four pages loses position | Live |
 | "Elimenti Web Studio" site name | Dec 20 | Jan 10 | Google shows "Elimenti Web Studio" above elimenti.com results, and the brand search stops mixing in Elementi | Still shows "elimenti.com" and corrects the search to "elementi", but the site is first and the AI Overview names Elimenti Web Studio |
 
-**Changes to keep in mind when reading a check.** December 24: a Squarespace link in the footer, and its first line links the homepage as "Web design in Hinsdale, IL". December 30: a "One-time WordPress fixes" link in the footer; the email address changed to hashim@elimenti.com for part of the day, then back to hello@elimenti.com (an alias that was receiving mail that day); and the student line came off `/about/`. `/wordpress-websites/`, `/elementor-developer/` and `/naperville-web-design/` gained one sentence each linking to the new page. December 31: a "Home builder study" link in the footer, and one or two sentences linking the new pages on the homepage, `/industries/`, `/guides/`, `/custom-websites/`, `/construction-company-websites/`, the contractor guide, the license study and `/one-time-wordpress-fixes/`.
+**Changes to keep in mind when reading a check.** December 24: a Squarespace link in the footer, and its first line links the homepage as "Web design in Hinsdale, IL". December 30: a "One-time WordPress fixes" link in the footer; the email address changed to hashim@elimenti.com for part of the day, then back to hello@elimenti.com (an alias that was receiving mail that day); and the student line came off `/about/`. `/wordpress-websites/`, `/elementor-developer/` and `/naperville-web-design/` gained one sentence each linking to the new page. December 31: "Home builder study" and "Contractor website study" links in the footer; the contractor round changed one or two sentences on the homepage, `/industries/`, `/guides/`, `/site-care/`, `/one-time-wordpress-fixes/`, `/privacy/` and the license study; and the home builder round put one or two sentences linking its pages on the homepage, `/industries/`, `/guides/`, `/custom-websites/`, `/construction-company-websites/`, the contractor guide, the license study and `/one-time-wordpress-fixes/`.
 
 Hashim unfroze every page on December 31, 2026. If a future test needs a page left alone, list it here with an end date.
 
@@ -197,8 +212,8 @@ Hashim unfroze every page on December 31, 2026. If a future test needs a page le
 - **Jan 18–25:** ChatGPT P58 to P62, and the three client Google positions quoted on the homepage, `/work/`, the ABN and Burdi case studies and `llms.txt` (Burdi's two are also on `/boutique-websites/` and `/car-show-websites/`). If one has slipped from first, change the copy.
 - **Jan 21–28:** Squarespace positions, with ChatGPT P68 and P69; the five rebuilt pages.
 - **Jan 27–Feb 3:** the four pages rebuilt December 30; ChatGPT P71 to P75, three runs each, because single runs swung from first to absent.
-- **Jan 28–Feb 4:** the home builder page and guide, with ChatGPT P76 to P78, three runs each.
-- **Feb 8:** results review, including the Hinsdale and Oak Brook bets. **Feb 12:** links and coverage from both studies, with ChatGPT P63 to P67. **Mar 15:** 90-day review against the plan's targets.
+- **Jan 28–Feb 4:** the home builder page and guide, with ChatGPT P76 to P78, and the contractor page and guide, with P79 to P81, three runs each.
+- **Feb 8:** results review, including the Hinsdale and Oak Brook bets. **Feb 12:** links and coverage from the three studies, with ChatGPT P63 to P67. **Mar 15:** 90-day review against the plan's targets.
 - **Monthly:** Search Console's Generative AI report, and the AI answer check in `seo/ai-prompts.md`. The full check (every prompt on ChatGPT, Gemini, Perplexity and Google AI Mode) is still due.
 
 ## Hashim's side
@@ -218,7 +233,7 @@ Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `pyt
 
 **Brave is caught up.** Hashim lifted the December 24 hold on December 30, and 27 pages went in that night, each confirmed with "Submitted Success" (`/privacy/` was left out on purpose). The form's "verifying you're a human being" step passed by itself in 15 to 40 seconds. If it ever shows something to click, stop and tell Hashim. Method, about one page a minute: load https://search.brave.com/submit-url fresh, put the cursor in the field with JavaScript, type the URL, wait 8 seconds, press Return, wait about 40 seconds, read the result. Clicking by position fails when the browser window changes size.
 
-On December 31, six more went in: the three home builder pages, `/industries/`, `/guides/` and the contractor guide.
+On December 31, six more went in: the three home builder pages, `/industries/`, `/guides/` and the contractor guide. The contractor round changed the last three again that evening and added its own; they went to ChatGPT as a paste-ready prompt (`handed-off` in the ledger).
 
 **Google:** it read all three home builder pages by itself within about six hours of going live on December 31, so check URL Inspection before spending a request. `/industries/` was requested. `/guides/` is the one page left: it hit the daily limit (ten requests the day before, one that morning), and Google reads it every few days anyway.
 
@@ -236,37 +251,38 @@ DataForSEO (connected December 24, 2026) reads Google results, links, Google Ads
 
 Ideas, not orders. Each round adds its own, cuts stale ones and re-ranks by data.
 
-1. **Get the home builder study in front of people who can link to it (Claude drafts, Hashim sends).** NAHB lists 576 state and local builders' associations, and 28 states have their own row in the study. Start with the state associations that publish a magazine or newsletter, each with its own state's numbers, and the national trade outlets. Its two pictures are free to reprint with a link.
-2. **The first custom home builder client.** It would do more for these pages than another page would. Leads aren't tracked in this repo.
-3. **Architects, the next trade to try this on.** "website for architects" 2,400 a month at $6 a click, "architect website design" 720, "best architecture firm websites" 140. The same method fits: what people are told to ask an architect, and what architects' sites answer.
-4. **Home remodelers.** "home remodeling websites" 880 at $11 a click. The study's scripts would run on them almost unchanged.
-5. **The Hinsdale Chamber listing (Hashim's side).** The #1 site for "web design hinsdale" has a followed link from it, and ChatGPT cites it for Hinsdale web design and for one-time WordPress help. Membership costs money, so it's his call.
-6. **"web designer near me" (1,600 a month in the metro).** From Hinsdale it shows the map and homepages. The Business Profile and its reviews come first; then check what the ranking homepages have that ours doesn't.
-7. **WP Engine's agency directory (Hashim's side).** ChatGPT cited it in both P73 answers. Joining the program is free and freelancers can apply, but on December 30 its comparison table gave the directory listing from the Preferred tier, which takes three referral submissions. This file used to say the free tier included it. ABN's site runs on WP Engine.
-8. **A one-time WordPress section on `/naperville-web-design/`,** after its January 8 check, if P72 still leaves Elimenti out.
-9. **"Website repair" for any platform** ("website repair" 390 a month, "fix website" 210, "fix my website" 140, "website update services" 110 at $45 a click), only if the one-time WordPress page moves.
-10. **Credentials, the homepage's empty category (Hashim's side, then a small build).** Google's free Analytics certification is within reach. Add only what's been earned, in text.
-11. **Show real Google reviews on the site once they exist.** Verbatim, dated, no Review schema. Waits on the Business Profile.
-12. **A national Squarespace study or 7.0 to 7.1 guide,** only if the January check shows the Chicago page moving.
-13. **Accountants and CPAs, or law firms, the next professional-firm page.** "cpa website design" 210 a month at $45 a click, "accountants website design" 320. Wait for the advisor page's January check.
-14. **Directories that AI answers cite (Hashim's side).** Clutch, Yelp, a Crocoblock listing and WP Engine's directory have all put a small firm into an answer. Check what each requires before suggesting it.
-15. **Second wave for the study.** Once one outlet has run it, pitch the ones left (Plumbing & Mechanical, PHCPPros, ACHR News, Professional Roofing, For Construction Pros) with that article as proof. The Chicago Roofing Contractors Association's trade show is January 20 to 22, 2027 in Oakbrook Terrace (crca.org).
-16. **California's "insured" rule on `/construction-company-websites/`:** section 7027.4 makes it a cause for discipline to advertise as "insured" without naming the type, or as "bonded" for the license bond. The page only covers the number.
-17. **Local pitches and "you're featured" notes.** Town papers and chambers, each with its own town's numbers; and notes, with no link request, to the firms in the seven example guides.
-18. **Beauty follow-ups, only if the January 17–24 check shows the salon pages moving.** Nail salons, stylists in salon suites, a skincare studio cost guide.
-19. **Joomla to WordPress page or a Joomla section on `/move-to-wordpress/`,** after that page's January 16–23 check.
-20. **Never measured yet:** Google Images for the guides' screenshots, starting with the salon guide.
-21. **"Your old web address may be a casino now."** Six of 160 boutique web addresses and 3 of 110 restaurant ones now open gambling or streaming pages, and 13 of 4,880 builders' homepages carried gambling links on December 31, nine of them hidden from visitors. Counting it across trades could be a study local papers would run. Check first whether someone has already published one.
-22. **Pages still thin on anything original:** `/med-spa-websites/` (the 231-site page count in `original-pages-2026-12-30.json` is the cheapest lift) and `/esthetician-websites/` after its January check. The other four were rebuilt December 30.
+1. **Get the contractor study and the home builder study in front of people who can link to them (Claude drafts, Hashim sends).** Give each outlet its own trade's number: electricians 30 months since the newest job, heating and cooling 29, concrete and masonry 32, roofers 14, remodelers 7. "Five US contractors' websites have a page for the London Velodrome" is the opening line for a general construction outlet. NAHB lists 576 state and local builders' associations, and 28 states have their own row in the home builder study. The pictures in both are free to reprint with a link.
+2. **More cities in the job finder.** Any city whose open permit file prints the contractor's name and lets a web page read it can go in (`PLACES` in `assets/js/job-finder.js`, then `finder_check.mjs` and `finder_places.mjs`). Each one makes the check useful to that city's contractors and is a reason to write to their builders' association. San Francisco has the data but doesn't let other websites read it.
+3. **A second contractor client, even a small catch-up job.** Every contractor page leans on ABN alone.
+4. **The first custom home builder client.** It would do more for these pages than another page would. Leads aren't tracked in this repo.
+5. **Architects, the next trade to try this on.** "website for architects" 2,400 a month at $6 a click, "architect website design" 720, "best architecture firm websites" 140. The same method fits: what people are told to ask an architect, and what architects' sites answer.
+6. **The Hinsdale Chamber listing (Hashim's side).** The #1 site for "web design hinsdale" has a followed link from it, and ChatGPT cites it for Hinsdale web design and for one-time WordPress help. Membership costs money, so it's his call.
+7. **"web designer near me" (1,600 a month in the metro).** From Hinsdale it shows the map and homepages. The Business Profile and its reviews come first; then check what the ranking homepages have that ours doesn't.
+8. **WP Engine's agency directory (Hashim's side).** ChatGPT cited it in both P73 answers. Joining the program is free and freelancers can apply, but on December 30 its comparison table gave the directory listing from the Preferred tier, which takes three referral submissions. This file used to say the free tier included it. ABN's site runs on WP Engine.
+9. **A one-time WordPress section on `/naperville-web-design/`,** after its January 8 check, if P72 still leaves Elimenti out.
+10. **"Website repair" for any platform** ("website repair" 390 a month, "fix website" 210, "fix my website" 140, "website update services" 110 at $45 a click), only if the one-time WordPress page moves.
+11. **Credentials, the homepage's empty category (Hashim's side, then a small build).** Google's free Analytics certification is within reach. Add only what's been earned, in text.
+12. **Show real Google reviews on the site once they exist.** Verbatim, dated, no Review schema. Waits on the Business Profile.
+13. **A national Squarespace study or 7.0 to 7.1 guide,** only if the January check shows the Chicago page moving.
+14. **Accountants and CPAs, or law firms, the next professional-firm page.** "cpa website design" 210 a month at $45 a click, "accountants website design" 320. Wait for the advisor page's January check.
+15. **Directories that AI answers cite (Hashim's side).** Clutch, Yelp, a Crocoblock listing and WP Engine's directory have all put a small firm into an answer. Check what each requires before suggesting it.
+16. **Second wave for the license number study.** Once one outlet has run it, pitch the ones left (Plumbing & Mechanical, PHCPPros, ACHR News, Professional Roofing, For Construction Pros) with that article as proof. The Chicago Roofing Contractors Association's trade show is January 20 to 22, 2027 in Oakbrook Terrace (crca.org).
+17. **California's "insured" rule on `/construction-company-websites/`:** section 7027.4 makes it a cause for discipline to advertise as "insured" without naming the type, or as "bonded" for the license bond. The page only covers the number.
+18. **Local pitches and "you're featured" notes.** Town papers and chambers, each with its own town's numbers; and notes, with no link request, to the firms in the seven example guides.
+19. **Beauty follow-ups, only if the January 17–24 check shows the salon pages moving.** Nail salons, stylists in salon suites, a skincare studio cost guide.
+20. **Joomla to WordPress page or a Joomla section on `/move-to-wordpress/`,** after that page's January 16–23 check.
+21. **Never measured yet:** Google Images for the guides' screenshots, starting with the salon guide.
+22. **"Your old web address may be a casino now."** Six of 160 boutique web addresses and 3 of 110 restaurant ones now open gambling or streaming pages, and 13 of 4,880 builders' homepages carried gambling links on December 31, nine of them hidden from visitors. Counting it across trades could be a study local papers would run. Check first whether someone has already published one.
+23. **Pages still thin on anything original:** `/med-spa-websites/` (the 231-site page count in `original-pages-2026-12-30.json` is the cheapest lift) and `/esthetician-websites/` after its January check. The other four were rebuilt December 30.
 
-Checked and set aside: adding words, town mentions or "web design" to town pages (no effect across 16 suburbs, December 24); our own 50-state table of license advertising rules (LazerSEO published one December 22); a contractor speed or lead study (nine already on page 1, December 24); Ahrefs' free authority checker (blocked by a human check, December 20); restaurants and wineries (December 19); "salon booking website" and consumer-intent "nail salon website" and "barbershop websites" (December 20); "elementor developer", "hire elementor developer" and "elementor expert" (documentation, marketplaces and job boards, December 20); "joomla developer" (the same, December 21); building up Western Springs (near the top with almost no searches); a count of WordPress help requests as a study of its own (another firm published one on December 24).
+Checked and set aside: a page of its own for remodelers ("home remodeling websites" is mostly homeowners looking at kitchens, December 31); spotting copied stock photos by fingerprint (too many false matches, December 31); adding words, town mentions or "web design" to town pages (no effect across 16 suburbs, December 24); our own 50-state table of license advertising rules (LazerSEO published one December 22); a contractor speed or lead study (nine already on page 1, December 24); Ahrefs' free authority checker (blocked by a human check, December 20); restaurants and wineries (December 19); "salon booking website" and consumer-intent "nail salon website" and "barbershop websites" (December 20); "elementor developer", "hire elementor developer" and "elementor expert" (documentation, marketplaces and job boards, December 20); "joomla developer" (the same, December 21); building up Western Springs (near the top with almost no searches); a count of WordPress help requests as a study of its own (another firm published one on December 24).
 
 ## Last rounds
 
 Newest first, one line each. Keep five.
 
+- **Dec 31 (contractor round):** a study of 38,918 contractors' websites matched to 4.5 million building permits, `/construction-company-websites/` rewritten around a check that finds the jobs a site is missing (20 cities), a job card and a punch list, the contractor guide back on the wording that ranked, the story behind ABN's eight pages; ChatGPT P79 to P81 as baselines; 8 keyword rows.
 - **Dec 31 (custom home builder round):** a study of 4,880 builders' websites with two free pictures and a CSV, `/custom-home-builder-websites/` rebuilt around the kitchen table test, a 16-site examples guide, the Corbel & Lane concept answering all 16 questions, every freeze lifted; ChatGPT P76 to P78 as baselines; 20 keyword rows.
 - **Dec 30 (one-time WordPress round):** `/one-time-wordpress-fixes/` with its own short form, a sample quote and two counts of our own (470 help requests, 255 agencies' sites); `/site-care/` reworded; prices for single fixes added to the maintenance cost guide; 15 AI answers as baselines (P71 to P75, two of them Hashim's own runs); 25 keyword rows.
 - **Dec 30 (originality fix):** four thin pages rebuilt on new counts: AD100 inquiry habits, 231 med spa sites, 2026 plugin updates with a DuPage County version check, and one homepage built three ways. Not a full round: no keyword, ChatGPT or Search Console pulls.
 - **Dec 24 (original pages round):** five pages rebuilt on our own counts or first-hand experience, two of Burdi's case study claims corrected, the "most projects launch" line removed everywhere, client photos added to two pages; 12 keyword rows.
-- **Dec 24 (Squarespace and Hinsdale round):** `/squarespace-designer-chicago/` with counts from local Squarespace sites, linked from the footer and thirteen pages; the homepage retitled for "web design hinsdale" and the Hinsdale page rewritten for WordPress searches, after a 16-suburb test of links against content; ChatGPT P68 to P70 as baselines; 32 keyword rows.

@@ -112,7 +112,7 @@ MAIN = f'''<main id="main">
             <section id="one-delivery">
                 <h2>Most of the jobs arrive in one delivery</h2>
                 <p>Take the websites whose first job went up more than a year ago. On {OD['all_within_60_days']}% of them, every job was added within 60 days of the first one, and that was that. On the usual one, two thirds of all the jobs on the site today went up in those first 60 days.</p>
-                <p>It's how websites get built. Somebody gathers up the best photos for the launch, everyone's proud of it, and no one's name is on the job of adding the next one. On a construction job the owner holds money back until the punch list is finished. Nobody does that with a website.</p>
+                <p>It's how websites get built. Somebody gathers up the best photos for the launch, everyone's proud of it, and no one's name is on the job of adding the next one. On a construction job the owner holds money back until the punch list is finished. Once a website is live and paid for, nobody's holding anything back.</p>
             </section>
 
             <section id="permits">

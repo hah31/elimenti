@@ -443,7 +443,7 @@ CLOSEOUT_STUDY_SCHEMA = [
         'isAccessibleForFree': True,
         'datePublished': CLOSEOUT,
         'temporalCoverage': '2026-12-31',
-        'spatialCoverage': {'@type': 'Country', 'name': 'United States'},
+        'spatialCoverage': {'@type': 'Place', 'name': 'United States'},
         'keywords': ['contractor websites', 'construction company websites', 'project portfolio', 'building permits', 'construction marketing'],
         'measurementTechnique': 'A random 80,000 of 385,126 contractor web addresses in open map listings; public WordPress dates; exact name matching to open building permit files within 60 km; samples checked by hand and in a phone browser',
         'variableMeasured': ['Months since the newest job was added', 'Months since the newest photo was added', 'Share of jobs added in the first 60 days',
