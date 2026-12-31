@@ -1,8 +1,8 @@
 """The street: one drawn building per job. Solid buildings are on the website, dashed ones aren't.
 
 Writes the drawing between its comments on the service page. study_page.py uses the same block, and street_png.js
-makes a PNG for anyone who wants to reprint it. The counts come from the medians for the 101 contractors whose
-newest job online is over two years old (seo/data/contractor-websites-2026-summary.json).
+makes a PNG for anyone who wants to reprint it. The counts are the medians for the 135 contractors whose
+newest job online is over two years old and whose city publishes its permits (seo/data/contractor-websites-2026-summary.json).
 
     python3 seo/tools/research/contractors/street.py            # the page
     node seo/tools/research/contractors/street_png.js           # the PNG
@@ -24,8 +24,8 @@ SHAPES = {
     'flat': (52, 'M3 0V-46H49V0ZM1 -46H51V-50H1ZM9 -40H16V-32H9ZM22.5 -40H29.5V-32H22.5ZM36 -40H43V-32H36ZM9 -26H16V-18H9ZM36 -26H43V-18H36ZM9 -12H16V-4H9ZM36 -12H43V-4H36ZM21 0V-15H31V0M21 -18H31V-24H21Z'),
     'school': (78, 'M2 0V-24H76V0ZM28 -24V-36H50V-24M25 -36L39 -46L53 -36ZM39 -46V-56H47V-51H39M8 -17H15V-9H8ZM18 -17H25V-9H18ZM53 -17H60V-9H53ZM63 -17H70V-9H63ZM33 0V-14H45V0M39 0V-14M36 -31H42V-27H36Z'),
 }
-ON = 'shop house office flat warehouse house shop tower dealer office school house shop'.split()
-OFF = 'office warehouse shop flat house tower dealer shop office house flat school tower shop'.split()
+ON = 'shop house office flat warehouse house shop tower dealer office school house shop flat office house'.split()
+OFF = 'office warehouse shop tower house dealer shop flat school'.split()
 GAP = 7
 
 
@@ -44,13 +44,13 @@ def row(kinds, cls):
 
 
 def block():
-    n, since = DATA['permits']['over_2_years']['median_jobs_on_site'], DATA['permits']['over_2_years']['median_addresses_since']
+    n, since = DATA['permits']['stale']['median_jobs_on_site'], DATA['permits']['stale']['median_addresses_since']
     assert (n, since) == (len(ON), len(OFF)), 'the drawing and the data disagree'
     a, b = row(ON, 'is-in'), row(OFF, '')
     return f'''{sprite()}
         <figure class="street-pic" role="group" aria-label="{n} buildings drawn solid, then {since} drawn as dashed outlines">
             <div class="street-pic__half" style="--w:{a[0]}">{a[1]}<p><strong>{n} jobs</strong> on the website</p></div>
-            <div class="street-pic__half" style="--w:{b[0]}">{b[1]}<p><strong>{since} more</strong> since the newest one went up</p></div>
+            <div class="street-pic__half" style="--w:{b[0]}">{b[1]}<p><strong>{since} more addresses</strong> with a permit since</p></div>
         </figure>'''
 
 

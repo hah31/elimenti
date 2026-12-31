@@ -432,9 +432,9 @@ CLOSEOUT_STUDY_SCHEMA = [
         '@id': f'{SITE}{CLOSEOUT_STUDY}#dataset',
         'name': 'How current contractors\' websites are, 2026',
         'description': ('Aggregate results from reading the websites of 38,918 contractors in the United States on December 31, 2026. For websites '
-                        'on WordPress, the public dates of the newest photo and of every listed job were read, and 5,431 job pages were checked for '
-                        'what they say. Contractors were matched by name to building permits from 21 cities and counties to count the addresses '
-                        'permitted since the newest job on the website. The download gives the age of the newest job and newest photo by trade, the '
+                        'on WordPress, the public dates of the newest photo and of every listed job were read, and 5,108 job pages were checked for '
+                        'what they say. Contractors who hadn\'t added a job in over two years were matched by name to building permits from 21 cities '
+                        'and counties, to count the addresses permitted since. The download gives the age of the newest job and newest photo by trade, the '
                         'permits issued since, sample jobs left on websites, and homepage checks. Businesses are not named; the download contains totals only.'),
         'url': f'{SITE}{CLOSEOUT_STUDY}',
         'creator': DATASET_ORG,
@@ -1275,7 +1275,7 @@ PAGES = [
          schema=BUILDER_STUDY_SCHEMA),
     dict(path=CLOSEOUT_STUDY, file='research/contractor-website-study/index.html', lastmod=CLOSEOUT, og_type='article',
          title='Contractor Website Study: 38,918 Sites Checked | Elimenti',
-         description='The newest job on a contractor\'s website is usually 18 months old, and 1 in 17 job lists is made up. What 38,918 sites and city permits show.',
+         description='The newest job in a contractor\'s online portfolio is usually 17 months old, and 1 in 17 job lists is made up. What 38,918 sites and city permits show.',
          crumbs=[('Contractor website study', CLOSEOUT_STUDY)],
          schema=CLOSEOUT_STUDY_SCHEMA),
 

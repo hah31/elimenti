@@ -3587,7 +3587,7 @@ strong {
     display: flex;
     flex-wrap: wrap;
     gap: 22px 26px;
-    margin: 0 0 var(--space-md);
+    margin: 28px 0 var(--space-md);
     padding: 0;
     list-style: none;
 }
@@ -3718,6 +3718,10 @@ strong {
 .finder__go button[disabled] {
     opacity: 0.6;
     cursor: progress;
+}
+
+.finder [hidden] {
+    display: none !important;
 }
 
 .finder__out {
@@ -4028,8 +4032,31 @@ strong {
     display: grid;
     gap: 4px var(--space-lg);
     margin: 8px 0 0;
-    padding-left: 20px;
+    padding: 0;
+    list-style: none;
     color: var(--color-muted);
+}
+
+.prose .base {
+    color: var(--color-muted);
+    white-space: nowrap;
+}
+
+.prose .jobcard__photos li {
+    display: grid;
+    grid-template-columns: 13px 1fr;
+    gap: 10px;
+    padding: 0;
+}
+
+.prose .jobcard__photos li::before {
+    content: "";
+    position: static;
+    width: 13px;
+    height: 13px;
+    margin-top: 5px;
+    border: 1px solid var(--color-border-input);
+    background: none;
 }
 
 .jobcard__tools,
@@ -4146,7 +4173,7 @@ strong {
 
 @media (min-width: 860px) {
     .prose .punch li {
-        grid-template-columns: 20px minmax(0, 1fr) 250px;
+        grid-template: auto 1fr / 20px minmax(0, 1fr) 250px;
         gap: 0 18px;
     }
 
@@ -4178,6 +4205,7 @@ strong {
     [class*="print-part-"] .prose > section > *,
     [class*="print-part-"] .punch__tools,
     [class*="print-part-"] .jobcard__tools,
+    .print-part-punch .punch a[href^="#"],
     .print-part-punch .punch .punch__found {
         display: none !important;
     }

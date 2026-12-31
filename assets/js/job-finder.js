@@ -41,7 +41,7 @@
         batonrouge: { t: 'Baton Rouge', since: 2012, u: 'data.brla.gov/resource/7fq7-8j7r', page: 'https://data.brla.gov/Housing-and-Development/EBR-Building-Permits/7fq7-8j7r', n: 'contractorname', a: ['streetaddress'], d: 'issueddate', w: 'permittype', s: 'projectdescription', v: 'projectvalue', r: 'designation' },
         mesa: { t: 'Mesa, Arizona', since: 2003, u: 'citydata.mesaaz.gov/resource/dzpk-hxfb', page: 'https://citydata.mesaaz.gov/Development-Services/Building-Permits/dzpk-hxfb', n: 'contractor_name', a: ['property_address'], d: 'issued_date', w: 'type_of_work', s: 'description_of_work', v: 'total_valuation', r: 'permit_type' },
         honolulu: { t: 'Honolulu', since: 2005, until: 'June 2025', u: 'data.honolulu.gov/resource/4vab-c87q', page: 'https://data.honolulu.gov/City-Services/Building-Permits-January-1-2005-through-June-30-20/4vab-c87q', n: 'contractor', a: ['address'], d: 'issuedate', w: 'proposeduse', v: 'acceptedvalue', r: 'commercialresidential' },
-        detroit: { t: 'Detroit', since: 2019, arc: ['services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_trades_permits/FeatureServer/0'], page: 'https://data.detroitmi.gov/datasets/trades-permits', n: 'contact_business_name', a: ['address'], d: 'issued_date', w: 'permit_type', s: 'work_description' }
+        detroit: { t: 'Detroit', since: 2019, rows: 125488, arc: ['services2.arcgis.com/qvkbeam7Wirps6zC/arcgis/rest/services/bseed_trades_permits/FeatureServer/0'], page: 'https://data.detroitmi.gov/datasets/trades-permits', n: 'contact_business_name', a: ['address'], d: 'issued_date', w: 'permit_type', s: 'work_description' }
     };
 
     /* ---------- Asking a city ---------- */
@@ -54,6 +54,11 @@
         return (kept.length ? kept : all).map(function (t) {
             return /^CONST/.test(t) ? 'CONST' : /^(BROS|BROTHERS)$/.test(t) ? 'BRO' : t;
         });
+    }
+
+    // Enough of a name to search for, once "The", "Co" and "Inc" are gone?
+    function searchable(name) {
+        return tokens(name).filter(function (t) { return !DROP.test(t); }).join('').length > 2;
     }
 
     function query(parts) {
@@ -71,9 +76,18 @@
             return ['https://phl.carto.com/api/v2/sql' + query({ q: "SELECT contractorname n, address a, permitissuedate d, permitdescription w, typeofwork w2, approvedscopeofwork s, commercialorresidential r FROM permits WHERE contractorname ILIKE '" + like + "' AND permitissuedate IS NOT NULL ORDER BY permitissuedate DESC LIMIT 3000" })];
         }
         if (place.arc) {
-            return place.arc.map(function (layer) {
-                return 'https://' + layer + '/query' + query({ where: 'UPPER(' + place.n + ") LIKE '" + like + "'", outFields: fields([place.n]), orderByFields: place.d + ' DESC', resultRecordCount: 2000, returnGeometry: 'false', f: 'json' });
+            // Detroit's file has no index on names, and one search of all of it takes about a minute. Its row numbers
+            // are indexed, so it's searched in eight pieces at once. The last piece is open-ended, for new rows.
+            var pieces = [''];
+            if (place.rows) pieces = [0, 1, 2, 3, 4, 5, 6, 7].map(function (i) {
+                var step = Math.ceil(place.rows / 8);
+                return ' AND ObjectId > ' + step * i + (i < 7 ? ' AND ObjectId <= ' + step * (i + 1) : '');
             });
+            return [].concat.apply([], place.arc.map(function (layer) {
+                return pieces.map(function (piece) {
+                    return 'https://' + layer + '/query' + query({ where: 'UPPER(' + place.n + ") LIKE '" + like + "'" + piece, outFields: fields([place.n]), orderByFields: place.d + ' DESC', resultRecordCount: 2000, returnGeometry: 'false', f: 'json' });
+                });
+            }));
         }
         var names = [];
         var where = 'upper(' + place.n + ") like '" + like + "'";
@@ -175,7 +189,8 @@
             if (!j) j = found[key] = { addr: x.addr, area: x.area, date: x.date, kinds: [], note: '', value: 0, home: true, permits: 0 };
             j.permits++;
             if (x.date > j.date) j.date = x.date;
-            if (x.kind && j.kinds.indexOf(x.kind) < 0) j.kinds.push(x.kind);
+            var kind = (x.kind || '').replace(/,\s*(existing|new)$/i, '');
+            if (kind && j.kinds.indexOf(kind) < 0) j.kinds.push(kind);
             if (x.note.length > j.note.length) j.note = x.note;
             if (x.value > j.value) j.value = x.value;
             if (!x.home) j.home = false;
@@ -285,7 +300,12 @@
                 throw e;
             });
         };
-        return read(host).catch(function () { return read(other); }).catch(function () { return { host: host, photo: '', jobs: [] }; });
+        return read(host).catch(function () { return read(other); }).catch(function () {
+            // A site that's there but won't answer us is different from one that isn't there.
+            return fetch('https://' + host + '/', { mode: 'no-cors', credentials: 'omit' }).then(function () { return false; }, function () {
+                return fetch('https://' + other + '/', { mode: 'no-cors', credentials: 'omit' }).then(function () { return false; }, function () { return true; });
+            }).then(function (missing) { return { host: host, photo: '', jobs: [], missing: missing }; });
+        });
     }
 
     /* ---------- The page ---------- */
@@ -358,11 +378,13 @@
         var place = PLACES[placeField.value];
         var name = nameField.value.trim();
         var site = siteField.value.trim();
-        var lookUp = place && tokens(name).join('').length > 2;
+        var lookUp = place && searchable(name);
         hint.textContent = '';
         if (!site && !lookUp) {
-            hint.textContent = place ? "Type your company's name too, the way it's printed on a permit." : 'Type your web address, or your company and where you pull permits.';
-            (place ? nameField : siteField).focus();
+            hint.textContent = place ? (name ? "That name's too short to search. Type a bit more of it." : "Type your company's name too, the way it's printed on a permit.")
+                : name && !placeField.value ? 'Pick where you pull permits too, or type your web address.'
+                : 'Type your web address, or your company and where you pull permits.';
+            (place ? nameField : name && !placeField.value ? placeField : siteField).focus();
             return;
         }
         var mine = ++turn;
@@ -370,7 +392,7 @@
         out.textContent = '';
         var wait = el('p', { class: 'finder__wait', text: lookUp ? 'Asking ' + place.t + '\u2026' : 'Reading ' + site + '\u2026' });
         out.appendChild(wait);
-        var slow = setTimeout(function () { wait.textContent = 'Still asking. Some of these files are big, and some city computers are old.'; }, 7000);
+        var slow = setTimeout(function () { wait.textContent = 'Still asking. Some of these files are big.'; }, 7000);
 
         var permits = lookUp ? Promise.all(urls(place, name).map(function (u, i) {
             return ask(u, 60).then(function (a) { return rows(place, a, name, i); });
@@ -403,9 +425,12 @@
         } else if (site.photo) {
             part.appendChild(el('h3', { text: 'The newest photo on your website went up ' + ago(site.photo) }));
             line("That was " + month(site.photo) + (fake.length ? '. Your list of jobs has nothing of yours in it.' : ". The site doesn't keep a dated list of jobs, so the photo is the best clue we have."));
+        } else if (site.missing) {
+            part.appendChild(el('h3', { text: "We couldn't reach " + site.host }));
+            line('Check the spelling. If the address is right, the site may be down, and that goes to the top of the list.');
         } else if (!fake.length) {
-            part.appendChild(el('h3', { text: site.host + " didn't tell us anything" }));
-            line("Fewer than half of contractors' websites are on WordPress, and those are the ones that publish their dates. Yours isn't one, or it keeps them to itself. Open your newest job page and see how old it is.");
+            part.appendChild(el('h3', { text: site.host + " wouldn't tell us its dates" }));
+            line("We can read them on most WordPress sites. Yours isn't on WordPress, or it keeps them to itself. Open your newest job page and see how old it is.");
         }
         if (fake.length) {
             var names = fake.slice(0, 5).map(function (j) { return '\u201c' + j.t + '\u201d'; });
@@ -419,7 +444,8 @@
         var days = function (a, b) { return (new Date(b) - new Date(a)) / 864e5; };
         var early = real.filter(function (j) { return days(first, j.d) <= 60; }).length;
         if (real.length > 99) return 'There are at least 100 jobs on the site.';
-        if (days(first, newest) <= 60 && days(newest, today) > 365) return 'All ' + num(real.length) + ' of your jobs went up within two months, and nothing\u2019s been added since. That\u2019s how one site in three does it.';
+        if (days(first, newest) <= 60 && days(newest, today) > 365) return 'All ' + num(real.length) + ' of your jobs went up within two months, and nothing\u2019s been added since.';
+        if (real.length > 5 && early / real.length >= 0.7 && days(first, today) <= 365) return 'Nearly all ' + num(real.length) + ' of your jobs carry dates from the same few weeks. That usually means the site was moved or rebuilt, so some of them may be older than they look.';
         if (early / real.length >= 0.5 && days(first, newest) > 365) return capital(num(early)) + ' of your ' + num(real.length) + ' jobs went up in the first two months.';
         return 'There are ' + num(real.length) + ' jobs on the site.';
     }
@@ -445,7 +471,6 @@
             names[key].n++;
         });
         var keys = Object.keys(names).sort(function (a, b) { return names[b].n - names[a].n; });
-        if (!keys.some(function (k) { return names[k].on; })) names[keys[0]].on = true;
 
         var picked = {};
         var recent = (today.getFullYear() - 3) + '-' + ('0' + (today.getMonth() + 1)).slice(-2) + '-01';
@@ -474,18 +499,20 @@
                 var tick = el('input', { type: 'checkbox', id: id });
                 tick.checked = names[k].on;
                 tick.addEventListener('change', function () { names[k].on = tick.checked; draw(); });
-                return el('span', {}, [tick, el('label', { for: id, text: titleCase(names[k].label) + ' (' + names[k].n + ')' })]);
+                return el('span', {}, [tick, el('label', { for: id, text: titleCase(names[k].label) + ' (' + count(names[k].n, 'permit', 'permits') + ')' })]);
             }))));
         }
         out.appendChild(street);
-        out.appendChild(el('p', { class: 'finder__ask', text: "Tick the ones you'd show an owner." }));
+        var ask3 = el('p', { class: 'finder__ask', text: "Tick the ones you'd show an owner." });
+        out.appendChild(ask3);
         out.appendChild(rowsBox);
         out.appendChild(more);
-        out.appendChild(el('div', { class: 'finder__tools' }, [
+        var tools = el('div', { class: 'finder__tools' }, [
             el('button', { type: 'button', text: 'Copy my list', on: ['click', copy] }),
             el('button', { type: 'button', text: 'Download it', on: ['click', download] }),
             el('button', { type: 'button', text: 'Send it to us', on: ['click', send] })
-        ]));
+        ]);
+        out.appendChild(tools);
         out.appendChild(status);
         out.appendChild(el('p', { class: 'table-note' }, ['Straight from ', el('a', { class: 'text-link', href: place.page, text: place.t + "'s permit file" }), ', which ' + (place.until ? 'runs from ' + place.since + ' to ' + place.until : 'goes back to ' + place.since) + '. A permit isn\'t always a finished job, and plenty of jobs never needed one, so treat it as a start. Homes show the block, not the house number.']));
 
@@ -499,10 +526,20 @@
         function draw() {
             var all = current();
             var since = sinceCut(all);
-            head.textContent = cut === '1900-01-01' ? capital(count(all.length, 'job', 'jobs')) + ' nobody can look up'
-                : !since.length ? 'Nothing new in ' + place.t + ' since then'
-                : capital(count(since.length, 'address', 'addresses')) + (cut === recent && !siteDate ? ' in the last three years' : ' since then');
-            line.textContent = place.t + ' has issued permits in this name at ' + count(all.length, 'address', 'addresses') + ' in all.' + (since.length ? '' : all.length ? ' None of them came after that, so your website is as current as this file. Here are the newest anyway.' : '');
+            var when = siteDate || cut !== recent ? 'since then' : 'in the last three years';
+            [street, ask3, rowsBox, tools].forEach(function (e) { e.hidden = !all.length; });
+            if (!all.length) {
+                head.textContent = 'Is one of these you?';
+                line.textContent = 'Nothing in ' + place.t + ' starts with the name you typed, but these come close. Tick yours, or try the name again.';
+                rowsBox.textContent = '';
+                street.textContent = '';
+                more.hidden = true;
+                return;
+            }
+            head.textContent = cut === '1900-01-01' ? capital(count(all.length, 'address', 'addresses')) + ' in all'
+                : since.length ? capital(count(since.length, 'address', 'addresses')) + ' ' + when
+                : 'Nothing in ' + place.t + ' ' + when;
+            line.textContent = place.t + ' has issued permits in this name at ' + count(all.length, 'address', 'addresses') + ' in all.' + (since.length ? '' : ' Here are the newest ones anyway.');
             var shown = since.length ? since : all;
 
             street.textContent = '';
@@ -520,7 +557,7 @@
                 tick.addEventListener('change', function () {
                     if (tick.checked) picked[j.addr] = j; else delete picked[j.addr];
                     if (j.b) j.b.classList.toggle('is-in', tick.checked);
-                    var n = Object.keys(picked).length;
+                    var n = current().filter(function (x) { return picked[x.addr]; }).length;
                     status.textContent = n ? capital(count(n, 'job', 'jobs')) + ' on your list.' : '';
                 });
                 rowsBox.appendChild(el('li', {}, [tick, el('label', { for: id }, [
@@ -532,21 +569,30 @@
             more.hidden = shown.length <= limit;
             more.textContent = 'Show ' + Math.min(24, shown.length - limit) + ' more of ' + shown.length.toLocaleString('en-US');
         }
+        // The ticked ones that still belong to a ticked name, or everything on the list if nothing's ticked.
         function chosen() {
-            var p = Object.keys(picked).map(function (k) { return picked[k]; });
-            if (p.length) return p;
             var all = current();
+            var p = all.filter(function (j) { return picked[j.addr]; });
+            if (p.length) return p;
             var since = sinceCut(all);
-            return (since.length ? since : all).slice(0, 12);
+            return since.length ? since : all;
         }
-        function asText() {
-            return 'Jobs to add to our website' + (site ? ' (' + site.host + ')' : '') + '\nFrom ' + place.t + "'s permit file, " + month(today.toISOString().slice(0, 10)) + '\n\n' + chosen().map(function (j, i) {
-                return (i + 1) + '. ' + where(j) + '. Permit: ' + month(j.date) + (j.kinds[0] ? ', ' + j.kinds[0].toLowerCase() : '') + '.\n   What we call it:\n   What we did:\n   Size:\n   How long it took:\n   The date it had to be ready by:\n   What was hard:\n   Who has the photos:';
-            }).join('\n\n');
+        function forText() { return chosen().slice(0, 40); }
+        function howMany() {
+            var all = chosen().length, sent = forText().length;
+            return sent < all ? 'the newest 40 of ' + all.toLocaleString('en-US') : sent === 1 ? 'one job' : 'all ' + num(sent);
+        }
+        // With the blanks to fill in for a copy, without them in a message to us.
+        function asText(blanks) {
+            return 'Jobs to add to our website' + (site ? ' (' + site.host + ')' : '') + '\nFrom ' + place.t + "'s permit file, " + month(today.toISOString().slice(0, 10)) + '\n\n' + forText().map(function (j, i) {
+                var kind = j.kinds[0] || '';
+                if (kind !== kind.toUpperCase()) kind = kind.toLowerCase();
+                return (i + 1) + '. ' + where(j) + '. Permit: ' + month(j.date) + (kind ? ', ' + kind : '') + '.' + (blanks ? '\n   What we call it:\n   What we did:\n   Size:\n   How long it took:\n   The date it had to be ready by:\n   What was hard:\n   Who has the photos:' : '');
+            }).join(blanks ? '\n\n' : '\n');
         }
         function copy() {
-            var text = asText();
-            var done = function () { status.textContent = 'Copied, with blanks to fill in. Paste it in an email to whoever has the photos.'; };
+            var text = asText(true);
+            var done = function () { status.textContent = 'Copied ' + howMany() + ', with blanks to fill in. Paste it in an email to whoever has the photos.'; };
             if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
             function fallback() {
                 var t = el('textarea', { 'aria-hidden': 'true' });
@@ -563,10 +609,10 @@
             })).map(function (r) { return r.map(q).join(','); }).join('\r\n');
             var a = el('a', { href: URL.createObjectURL(new Blob(['\ufeff' + csv], { type: 'text/csv' })), download: 'jobs-for-our-website.csv' });
             document.body.appendChild(a); a.click(); a.remove();
-            status.textContent = 'Downloaded. It opens in Excel, with a column for each blank.';
+            status.textContent = 'Downloaded ' + (chosen().length === 1 ? 'one job' : 'all ' + num(chosen().length)) + '. It opens in Excel, with a column for each blank.';
         }
         function send() {
-            try { sessionStorage.setItem('elimenti-list', asText()); } catch (e) { /* the form still works without it */ }
+            try { sessionStorage.setItem('elimenti-list', asText(false)); } catch (e) { /* the form still works without it */ }
             location.href = '/contact/';
         }
     }

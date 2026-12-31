@@ -64,7 +64,7 @@ Hashim asked for the best thing on the internet for a contractor who needs a web
 - **ChatGPT already picks Elimenti for fix-up work, even nationally.** P81 (a Dallas general contractor, clients anywhere in the US) and P80 put it first, because of ABN's eight pages. P79, the general version, leaves it out. One run each.
 - **Remodeler searches are mostly homeowners** looking at kitchens (Houzz, HGTV), so remodelers got a section, not a page.
 - **What was built:** `/construction-company-websites/` rewritten around finishing the site a contractor already has, with a check that reads their website and 20 cities' permit files, a job card and a punch list; `/research/contractor-website-study/`; the guide's old wording back, plus which of its firms still add jobs; the story behind ABN's eight pages in the case study.
-- **The numbers to quote:** the newest job on a contractor's website is usually 18 months old; 43% have added none in two years; one in three put every job up in one go; 101 stale ones had pulled permits at a median of 14 more addresses since; 1 in 17 job lists is nothing but the theme's sample jobs; five US contractors have a page for the London Velodrome.
+- **The numbers to quote:** among contractors who list their jobs online, the newest one is usually 17 months old and 41% have added none in two years; on three in ten lists over a year old, every job went up in one go; of 135 contractors whose list had stopped, 88% had pulled a permit since, at a median of nine more addresses; 1 in 17 job lists is nothing but the theme's sample jobs; five US contractors have a page for the London Velodrome.
 - **The weak spot:** ABN is still the only contractor client, and it's upkeep of a site another firm built. The pages say so.
 
 ## Custom home builders (December 31)
@@ -129,7 +129,7 @@ Full table and the paste-ready off-site work: `seo/off-site-kit-v3.md`.
 
 ## Old prices in AI answers
 
-No Elimenti price on the site, llms.txt, schema, OG cards or repo; `check.py` checks for the old ones by hash. ChatGPT still quotes them: P48 and P49 on December 20, P70 on December 24, and an old hourly rate in three of four P71 runs and at least one P72 run on December 30. P74 and AI Mode quoted none. Recheck January 17 to 24. Gemini repeats the contact form's budget brackets, which Hashim decided to keep. The one-time page carries no dollar amounts at all, not even other firms'.
+No Elimenti price on the site, llms.txt, schema, OG cards or repo; `check.py` checks for the old ones by hash. ChatGPT still quotes them: P48 and P49 on December 20, P70 on December 24, an old hourly rate in three of four P71 runs and at least one P72 run on December 30, and old hourly and monthly prices in P80 on December 31. P74 and AI Mode quoted none. Recheck January 17 to 24. Gemini repeats the contact form's budget brackets, which Hashim decided to keep. The one-time page carries no dollar amounts at all, not even other firms'.
 
 ## What AI answers go by
 
@@ -251,7 +251,7 @@ DataForSEO (connected December 24, 2026) reads Google results, links, Google Ads
 
 Ideas, not orders. Each round adds its own, cuts stale ones and re-ranks by data.
 
-1. **Get the contractor study and the home builder study in front of people who can link to them (Claude drafts, Hashim sends).** Give each outlet its own trade's number: electricians 30 months since the newest job, heating and cooling 29, concrete and masonry 32, roofers 14, remodelers 7. "Five US contractors' websites have a page for the London Velodrome" is the opening line for a general construction outlet. NAHB lists 576 state and local builders' associations, and 28 states have their own row in the home builder study. The pictures in both are free to reprint with a link.
+1. **Get the contractor study and the home builder study in front of people who can link to them (Claude drafts, Hashim sends).** Give each outlet its own trade's number: heating and cooling 29 months since the newest job, concrete and masonry 28, electricians 25, roofers 13, remodelers 6. "Five US contractors' websites have a page for the London Velodrome" is the opening line for a general construction outlet. NAHB lists 576 state and local builders' associations, and 28 states have their own row in the home builder study. The pictures in both are free to reprint with a link.
 2. **More cities in the job finder.** Any city whose open permit file prints the contractor's name and lets a web page read it can go in (`PLACES` in `assets/js/job-finder.js`, then `finder_check.mjs` and `finder_places.mjs`). Each one makes the check useful to that city's contractors and is a reason to write to their builders' association. San Francisco has the data but doesn't let other websites read it.
 3. **A second contractor client, even a small catch-up job.** Every contractor page leans on ABN alone.
 4. **The first custom home builder client.** It would do more for these pages than another page would. Leads aren't tracked in this repo.

@@ -195,19 +195,20 @@ How current 38,918 contractors' websites are, and how many addresses they've pul
 |---|---|
 | `sample` | 80,000 random addresses out of 385,126 (Overture Maps, chains, directories and closed firms left out), how many loaded, how many are a contractor's own website (`contractor.py`), how many run WordPress, and how many of those share dates. |
 | `newest_job` | Age of the newest entry in the website's job list. Only sites with three or more real dated jobs. Months are counted back from December 31, 2026. |
+| `job_lists_left_out` | Lists of three or more dated entries that weren't jobs: kinds of work ("Kitchens", "Commercial") or placeholders. `realjobs.py` has the rules. Lists of numbered jobs ("Project 1", "Project 2") do count: they're real jobs nobody named. Leaving them out moves no published share by more than a point, and takes the newest-job median from 16.6 months to 15.9 and the permit median from nine addresses to eight. |
 | `newest_job_years_pct` | Share of those sites by age in whole years; 10 means ten or more. |
 | `newest_photo` | Age of the newest picture in the media library, for every WordPress site that shares it. |
 | `one_delivery` | Of sites whose first job is over a year old and that list 100 jobs or fewer: how many added every job within 60 days of the first. |
 | `made_up_jobs` | A job counts as made up if the same name with the same date is on three or more unrelated websites, or the name is filler Latin. `only_made_up_jobs` was then read by eye and each page opened. |
 | `job_pages` | Up to four of the newest real jobs per site. `says_how_long_pct` is corrected for wrong matches found by reading; `names_the_date_it_had_to_be_ready_for` was counted by reading. |
-| `permits` | Contractors with a dated job list and a 2026 permit, matched by exact name in the same state within 60 km. Counts are different addresses permitted after the newest job. The 101 in `over_2_years` were read one by one. |
-| `permit_match` | How many permits and places, and how often the phone or ZIP on a permit agrees with the website's listing where the permits carry one. |
+| `permits` | Contractors matched by exact name to a permit file, in the same state within 60 km, from all 385,126 addresses and not only the sample. `stale` is everyone whose newest job is over two years old, still pulling permits or not. Counts are different addresses permitted after the newest job. Files that stop in 2025 (Honolulu, Kansas City) are left out. `stale_and_permit_in_2026` is for reference only: its zero under `none` is true by definition, so don't quote it. |
+| `permit_match` | How many permits and places, and how often the phone or ZIP on a permit agrees with the website's listing where the permits carry one. The matches with a stale list were read one by one; the ones taken out are counted here and named only in the private folder. |
 | `punch_list` | Homepage checks. The main block comes from the page code of all 38,918; `browser` comes from a phone browser on 532 random ones, because scripts add phone links the code doesn't show. |
 | `by_trade` | Same measures by map category. Job ages are left out below 30 sites. |
 
 **Scripts**, in `seo/tools/research/contractors/`:
 
-- `pipeline/`: `listings.py`, `frame.py`, `crawl2.py`, `clean.py`, `permits_a.py` to `permits_c.py`, `match.py`, `near.py`, `gap3.py`, `pick2.py`, `projpages.py`, `facts2.py`, `punch.py`, `browse.js`, `final.py`, in that order. They expect a private working folder.
+- `pipeline/`: `listings.py`, `frame.py`, `crawl2.py`, `clean.py`, `permits_a.py` to `permits_c.py`, `match.py`, `near.py`, `gap3.py`, `pick2.py`, `projpages.py`, `facts2.py`, `realjobs.py`, `pagefacts.py`, `punch.py`, `browse.js`, `final.py`, in that order. They expect a private working folder.
 - `study_page.py` writes the study's page and CSV. `street.py` draws the street on the service page, and `street_png.js` makes the reprintable picture.
-- `finder_places.mjs` writes the place list and source links on `/construction-company-websites/` from `PLACES` in `assets/js/job-finder.js`. `finder_check.mjs` looks a well-known builder up in all 20 permit files; run it if a lookup is reported broken, and about twice a year.
+- `finder_places.mjs` writes the place list and source links on `/construction-company-websites/` from `PLACES` in `assets/js/job-finder.js`. `finder_check.mjs` searches all 20 permit files for a common word; run it if a lookup is reported broken, and about twice a year.
 - `job_page_shot.js` retakes the numbered picture of ABN's Nutella Café page.

@@ -50,7 +50,7 @@
     function left() { return ticks.filter(function (t) { return !t.checked; }); }
     function say() {
         var n = left().length;
-        status.textContent = n === ticks.length ? '' : n ? n + ' of ' + ticks.length + ' left.' : 'All ' + ticks.length + ' done. Send yourself the final invoice.';
+        status.textContent = n === ticks.length ? '' : n ? n + ' of ' + ticks.length + ' left.' : 'All ' + ticks.length + ' done. That one\u2019s closed out.';
     }
     ticks.forEach(function (t) {
         t.checked = saved.indexOf(t.id) > -1;
