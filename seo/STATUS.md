@@ -2,7 +2,7 @@
 
 The one live file for SEO work. Every SEO round and the weekly scorecard **rewrite** it; nobody appends to it. History lives in git and `seo/archive/`. Every number carries the date it was read: recheck anything older than 7 days before acting on it.
 
-**Last rewritten:** December 30, 2026, at the end of the one-time WordPress round. Search Console and Bing were read that day.
+**Last rewritten:** December 30, 2026, at the end of the one-time WordPress round, with the four-page originality fix merged the same evening folded in. Search Console and Bing were read that day, before either went live.
 
 ## Scoreboard
 
@@ -140,6 +140,7 @@ Each bet is judged on its date, not before. "Now" is Search Console over 28 days
 | Bet | Live since | Judge on | Pass if | Now |
 |---|---|---|---|---|
 | **`/one-time-wordpress-fixes/`, and `/site-care/` reworded for the same job** | Dec 30 | Jan 6 (indexed), Jan 13–20 (Google), Jan 27–Feb 3 (AI answers, 3 runs each) | Page 1 for "one time wordpress fix no monthly plan"; `/site-care/` or the new page still in the top 3 for "wordpress website updates by the hour no contract oak brook il"; ChatGPT names Elimenti in every P71 run, in 2 of 3 for P72, and at least once for P73 or P75 | Baseline in the table above |
+| **Four thin pages rebuilt around our own counts:** `/interior-designer-websites/`, `/guides/med-spa-website-cost/`, `/site-care/`, `/custom-websites/` | Dec 30 | Jan 13 (re-read by Google), then Jan 27–Feb 3 | `/guides/med-spa-website-cost/` shows for med spa cost searches; `/site-care/` holds or beats #7 for "wordpress maintenance dupage county"; one site links to any of the four | Before: 27.0 on 6 impressions, not among the 60 most shown pages, 54.0 on 65 and 43.1 on 29. The one-time round changed `/site-care/` the same day, so read that page as one change |
 | **Homepage for "web design hinsdale"** (title, opening paragraph, footer link) | Dec 24 | Jan 17–24 early look, Feb 8 | Page 1 in Hashim's browser, and the homepage averaging under 10 in Search Console for searches containing "web design hinsdale"; the goal is #1. If by Feb 8 it hasn't beaten 13.7, the Hinsdale page's last daily position before the change, put the old title back | Google still shows the Hinsdale page (18.3 over 7 days); the homepage once, at 16 |
 | **`/hinsdale-web-design/` for "wordpress web design hinsdale il"** | Dec 24 | Jan 17–24 early look, Feb 8 | #1 in Hashim's browser | #3 on December 24 |
 | **`/oak-brook-web-design/`, unchanged** (the comparison) | Ongoing | Feb 8 | Top 10 on average for "web design oak brook". If it climbs as much as Hinsdale, the December 24 change isn't what did it | 32.9 over 7 days, from 38.0 on December 20 |
@@ -166,10 +167,11 @@ Each bet is judged on its date, not before. "Now" is Search Console over 28 days
 
 Links only, nothing else, so each check shows what its round did:
 
-- **Until January 13–20:** `/one-time-wordpress-fixes/` and `/site-care/`.
+- **Until January 13–20:** `/one-time-wordpress-fixes/`.
 - **Until January 16–23:** `/wordpress-websites/`, `/move-to-wordpress/`, `/guides/food-truck-website-examples/`, `/food-truck-websites/`.
 - **Until January 17–24:** `/salon-websites/`, `/esthetician-websites/`, `/guides/salon-website-examples/`, `/financial-advisor-websites/`, `/elementor-developer/`, and the at-a-glance block on `/about/`.
 - **Until January 21–28:** `/squarespace-designer-chicago/`, `/guides/what-makes-a-website-look-high-end/`, `/boutique-websites/`, `/guides/how-long-does-a-website-take/`, `/guides/questions-to-ask-a-web-designer/`, `/car-show-websites/`.
+- **Until January 27–February 3:** `/interior-designer-websites/`, `/guides/med-spa-website-cost/`, `/site-care/`, `/custom-websites/`.
 - **Until February 8:** `/hinsdale-web-design/`, `/oak-brook-web-design/`, and the homepage's title, description, H1 and first paragraph. The rest of the homepage can change.
 
 The contractor and car club pages came out of their freeze on December 29.
@@ -182,12 +184,12 @@ The contractor and car club pages came out of their freeze on December 29.
 - **Jan 6–7:** whether `/one-time-wordpress-fixes/` is indexed, whether Google shows the new Hinsdale titles and has re-read the five rebuilt pages, and whether any study pitch has run.
 - **Jan 8:** town pages, and the suburb searches in `seo/archive/summary-2026-12-14-suburbs.md`.
 - **Jan 10:** the site name in Google results.
-- **Jan 13–20:** one-time WordPress searches; contractor, car club, landscaping, catering, cost guide and home builder positions.
+- **Jan 13–20:** whether Google has re-read the four pages rebuilt December 30; one-time WordPress searches; contractor, car club, landscaping, catering, cost guide and home builder positions.
 - **Jan 16–23:** WordPress pages and the food truck guide, with ChatGPT P39 to P42.
 - **Jan 17–24:** salon pages and guide, the financial advisor page, the Elementor page and the at-a-glance block, with ChatGPT P43 to P51 and P54 to P57; early look at both Hinsdale searches, with P70.
 - **Jan 18–25:** ChatGPT P58 to P62, and the three client Google positions quoted on the homepage, `/work/`, the ABN and Burdi case studies and `llms.txt` (Burdi's two are also on `/boutique-websites/` and `/car-show-websites/`). If one has slipped from first, change the copy.
 - **Jan 21–28:** Squarespace positions, with ChatGPT P68 and P69; the five rebuilt pages.
-- **Jan 27–Feb 3:** ChatGPT P71 to P75, three runs each, because single runs swung from first to absent.
+- **Jan 27–Feb 3:** the four pages rebuilt December 30; ChatGPT P71 to P75, three runs each, because single runs swung from first to absent.
 - **Feb 8:** results review, including the Hinsdale and Oak Brook bets. **Feb 12:** links and coverage from the study, with ChatGPT P63 to P67. **Mar 15:** 90-day review against the plan's targets.
 - **Monthly:** the AI answer check in `seo/ai-prompts.md`. The full check (every prompt on ChatGPT, Gemini, Perplexity and Google AI Mode) is still due.
 
@@ -244,7 +246,7 @@ Ideas, not orders. Each round adds its own, cuts stale ones and re-ranks by data
 16. **Joomla to WordPress page or a Joomla section on `/move-to-wordpress/`,** after that page's January 16–23 check.
 17. **Never measured yet:** Google Images for the guides' screenshots, starting with the salon guide.
 18. **"Your old web address may be a casino now."** Six of 160 boutique web addresses and 3 of 110 restaurant ones now open gambling or streaming pages. A larger count could be a study local papers would run. Check first whether someone has already published one.
-19. **Pages still thin on anything original:** `/custom-websites/`, `/interior-designer-websites/`, `/med-spa-websites/` and its cost guide. The high-end data already holds 180 designers' homepages, so the interior designer page ("best interior designer websites" 480) is the cheapest to lift.
+19. **Pages still thin on anything original:** `/med-spa-websites/` (the 231-site page count in `original-pages-2026-12-30.json` is the cheapest lift) and `/esthetician-websites/` after its January check. The other four were rebuilt December 30.
 
 Checked and set aside: adding words, town mentions or "web design" to town pages (no effect across 16 suburbs, December 24); our own 50-state table of license advertising rules (LazerSEO published one December 22); a contractor speed or lead study (nine already on page 1, December 24); Ahrefs' free authority checker (blocked by a human check, December 20); restaurants and wineries (December 19); "salon booking website" and consumer-intent "nail salon website" and "barbershop websites" (December 20); "elementor developer", "hire elementor developer" and "elementor expert" (documentation, marketplaces and job boards, December 20); "joomla developer" (the same, December 21); building up Western Springs (near the top with almost no searches); a count of WordPress help requests as a study of its own (another firm published one on December 24).
 
@@ -253,7 +255,7 @@ Checked and set aside: adding words, town mentions or "web design" to town pages
 Newest first, one line each. Keep five.
 
 - **Dec 30 (one-time WordPress round):** `/one-time-wordpress-fixes/` with its own short form, a sample quote and two counts of our own (470 help requests, 255 agencies' sites); `/site-care/` reworded; prices for single fixes added to the maintenance cost guide; 15 AI answers as baselines (P71 to P75, two of them Hashim's own runs); 25 keyword rows.
+- **Dec 30 (originality fix):** four thin pages rebuilt on new counts: AD100 inquiry habits, 231 med spa sites, 2026 plugin updates with a DuPage County version check, and one homepage built three ways. Not a full round: no keyword, ChatGPT or Search Console pulls.
 - **Dec 24 (original pages round):** five pages rebuilt on our own counts or first-hand experience, two of Burdi's case study claims corrected, the "most projects launch" line removed everywhere, client photos added to two pages; 12 keyword rows.
 - **Dec 24 (Squarespace and Hinsdale round):** `/squarespace-designer-chicago/` with counts from local Squarespace sites, linked from the footer and thirteen pages; the homepage retitled for "web design hinsdale" and the Hinsdale page rewritten for WordPress searches, after a 16-suburb test of links against content; ChatGPT P68 to P70 as baselines; 32 keyword rows.
 - **Dec 24 (H1 check):** headings on all 91 sitemap pages read; four vague H1s made plain; a light H2/H3 suggestion added to `CLAUDE.md`. The H2 "How pricing works" is on 34 pages: name the trade when a page is next edited.
-- **Dec 24 (contractor study round):** `/research/contractor-license-number-study/` with a CSV and chart to reuse, linked from the footer, guides hub and four contractor pages; ten pitch drafts for Hashim; ChatGPT P63 to P67 and three Google searches as baselines; 34 keyword rows.

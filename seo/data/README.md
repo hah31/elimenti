@@ -141,6 +141,16 @@ Three sets of totals behind the high-end guide, the boutique page and the two hi
 
 The pictures: `high_end/demo.html` and `demo_shots.js` make the seven-step example, `boutiques/phone_demo.html` the two phone screens. Both businesses are fictional.
 
+## `original-pages-2026-12-30.json`: four pages rebuilt on our own counts
+
+Behind `/custom-websites/`, `/site-care/`, `/interior-designer-websites/` and `/guides/med-spa-website-cost/`. Scripts: `seo/tools/research/original_pages/`. Totals only; the working folder names businesses and is never committed.
+
+- **Designers:** each AD100 studio's homepage, portfolio page, up to three project pages and up to seven contact or about pages, in a real browser (`designers.js`, `designers.py`). A form counts when it asks for an email and has a message or project box; every form was checked by hand and one false match was taken out. Studios with no email and no form found (11) are left out of the contact counts, because the page may not have loaded. "Page per project" is a floor for the same reason. A random sample of other designers was drawn too and thrown away: the directory category was too mixed.
+- **Med spas:** random draw (seed 20261230) from Overture Maps. Pages come from each site's own sitemap, leaving out posts, tags, products, events, policies, gallery entries, translated copies and slugs of eight words or more. Some non-pages still slip through, so copy says "about 30". A site counts only if its homepage uses med spa words. Sites with no sitemap are left out, so very small sites may be undercounted.
+- **WordPress updates:** stable versions first tagged in 2026 on plugins.svn.wordpress.org, leaving out betas and patches to old branches. Checked against the published changelogs of two plugins (both matched).
+- **Local WordPress sites:** random draw, one homepage each. Versions come from the generator tag or the site feed. The median of 79 covers only free plugins whose files load on the homepage, so it's a floor.
+- **Build test:** the concept homepage rebuilt in the block editor and in Elementor (`build_test_*`), all served through one small local server that compresses text the same way. Same photos and fonts; layouts are close, not identical.
+
 ## One-time WordPress jobs, December 30, 2026 (`one-time-wordpress-2026-12-30.json`)
 
 Totals behind `/one-time-wordpress-fixes/`. Totals only: the work folders hold forum usernames and agency names, so they stay out of the repo.
