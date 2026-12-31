@@ -139,7 +139,7 @@ Each bet is judged on its date, not before. "Now" is Search Console over 28 days
 
 | Bet | Live since | Judge on | Pass if | Now |
 |---|---|---|---|---|
-| **`/one-time-wordpress-fixes/`, and `/site-care/` reworded for the same job** | Dec 30 | Jan 6 (indexed), Jan 13–20 (Google), Jan 27–Feb 3 (AI answers, 3 runs each) | Page 1 for "one time wordpress fix no monthly plan"; `/site-care/` or the new page still in the top 3 for "wordpress website updates by the hour no contract oak brook il"; ChatGPT names Elimenti in every P71 run, in 2 of 3 for P72, and at least once for P73 or P75 | Baseline in the table above |
+| **`/one-time-wordpress-fixes/`, and `/site-care/` reworded for the same job** | Dec 30 | Jan 13–20 (Google), Jan 27–Feb 3 (AI answers, 3 runs each) | Page 1 for "one time wordpress fix no monthly plan"; `/site-care/` or the new page still in the top 3 for "wordpress website updates by the hour no contract oak brook il"; ChatGPT names Elimenti in every P71 run, in 2 of 3 for P72, and at least once for P73 or P75 | Indexed about 15 minutes after going live. Baseline in the table above |
 | **Four thin pages rebuilt around our own counts:** `/interior-designer-websites/`, `/guides/med-spa-website-cost/`, `/site-care/`, `/custom-websites/` | Dec 30 | Jan 13 (re-read by Google), then Jan 27–Feb 3 | `/guides/med-spa-website-cost/` shows for med spa cost searches; `/site-care/` holds or beats #7 for "wordpress maintenance dupage county"; one site links to any of the four | Before: 27.0 on 6 impressions, not among the 60 most shown pages, 54.0 on 65 and 43.1 on 29. The one-time round changed `/site-care/` the same day, so read that page as one change |
 | **Homepage for "web design hinsdale"** (title, opening paragraph, footer link) | Dec 24 | Jan 17–24 early look, Feb 8 | Page 1 in Hashim's browser, and the homepage averaging under 10 in Search Console for searches containing "web design hinsdale"; the goal is #1. If by Feb 8 it hasn't beaten 13.7, the Hinsdale page's last daily position before the change, put the old title back | Google still shows the Hinsdale page (18.3 over 7 days); the homepage once, at 16 |
 | **`/hinsdale-web-design/` for "wordpress web design hinsdale il"** | Dec 24 | Jan 17–24 early look, Feb 8 | #1 in Hashim's browser | #3 on December 24 |
@@ -181,7 +181,7 @@ The contractor and car club pages came out of their freeze on December 29.
 ## Measurement calendar
 
 - **Sundays:** the weekly scorecard (a scheduled task, 3:33pm Chicago time).
-- **Jan 6–7:** whether `/one-time-wordpress-fixes/` is indexed, whether Google shows the new Hinsdale titles and has re-read the five rebuilt pages, and whether any study pitch has run.
+- **Jan 7:** whether Google shows the new Hinsdale titles and has re-read the five pages rebuilt December 24, and whether any study pitch has run.
 - **Jan 8:** town pages, and the suburb searches in `seo/archive/summary-2026-12-14-suburbs.md`.
 - **Jan 10:** the site name in Google results.
 - **Jan 13–20:** whether Google has re-read the four pages rebuilt December 30; one-time WordPress searches; contractor, car club, landscaping, catering, cost guide and home builder positions.
@@ -210,9 +210,9 @@ Questions Claude has put to him (check memory for an answer before asking again)
 
 Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `python3 seo/tools/changed_urls.py` to see what changed since its last submission, submit, then add one row per URL to `seo/ledger.csv`. New footer links touch every page, but `changed_urls.py` counts words, so they aren't a reason to resubmit anything.
 
-**Brave is on hold.** Its form runs a "verifying you're a human being" step, and Hashim said on December 24 to hold submissions until he gives the word. `changed_urls.py` lists what's waiting (24 pages on December 30); `/one-time-wordpress-fixes/` goes first, then `/site-care/`, `/hinsdale-web-design/` and the homepage, which the script doesn't list because it went to Brave on December 24 before its title changed.
+**Brave is on hold.** Its form runs a "verifying you're a human being" step, and Hashim said on December 24 to hold submissions until he gives the word. `changed_urls.py` lists what's waiting (27 pages on December 30); `/one-time-wordpress-fixes/` goes first, then `/site-care/`, `/hinsdale-web-design/` and the homepage, which the script doesn't list because it went to Brave on December 24 before its title changed.
 
-**Google:** still waiting from December 24, if their last crawl is older than December 25: `/guides/questions-to-ask-a-web-designer/`, `/car-show-websites/` and `/work/burdi-clothing/`.
+**Google:** nothing waiting. Ten requests went through on December 30: this round's four pages, the three left from December 24 and the other three pages rebuilt that day. The daily limit stopped Claude after three on December 24, so it varies.
 
 ## Tools worth knowing
 
