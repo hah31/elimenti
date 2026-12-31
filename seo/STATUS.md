@@ -2,22 +2,24 @@
 
 The one live file for SEO work. Every SEO round and the weekly scorecard **rewrite** it; nobody appends to it. History lives in git and `seo/archive/`. Every number carries the date it was read: recheck anything older than 7 days before acting on it.
 
-**Last rewritten:** December 31, 2026, at the end of the custom home builder round. **Nothing is frozen:** Hashim lifted every freeze that day, so any page can change. An edit still restarts a page's clock, so log it. Search Console and Bing totals were read December 30.
+**Last rewritten:** December 31, 2026, at the end of the custom home builder round. **Nothing is frozen:** Hashim lifted every freeze that day, so any page can change. An edit still restarts a page's clock, so log it. Search Console totals were read December 31, Bing's on December 30.
 
 ## Scoreboard
 
-Search Console for `sc-domain:elimenti.com`, read December 30, 2026 (its data runs about two days behind).
+Search Console for `sc-domain:elimenti.com`, read December 31, 2026, before the new home builder pages had any data (it runs about two days behind).
 
 | | Last 7 days | Last 28 days | Last 3 months |
 |---|---|---|---|
-| Clicks | 2 | 7 | 11 |
-| Impressions | 3,230 | 6,780 | 7,760 |
-| Average position | 37.3 | 39.8 | 40.8 |
+| Clicks | 5 | 10 | 14 |
+| Impressions | 3,420 | 7,280 | 8,330 |
+| Average position | 37.9 | 39.6 | 40.6 |
+
+**All five clicks of the last 7 days went to example guides:** salons 2, car clubs 2, catering 1. The guides are also what Google's AI answers show most. Of everything on the site, they're what earns visits.
 
 - **Sites linking in:** 5 in Google's Links report: aamineez.art, hashim-hassan.com, realconstructionusa.com, and new since December 20, mapquest.com and mustat.com (a site-statistics page, worth nothing). The plan's goal is 15 by March 15, 2027.
 - **Clutch reviews:** 0 (live profile, December 20).
 - **Bing:** 5 clicks from 56 impressions over 3 months. **Copilot citations: 30**, up from 14 on December 20: car club examples 13, `/about/` 7, `/faq/` 4, landscaping examples 4, homepage 2.
-- **Google's AI answers** (Search Console's new Generative AI report, read December 30: Performance, then Search generative AI): 182 impressions and 4 clicks in 3 months, out of 11 clicks in all. The example guides carry it: `/guides/car-club-website-builders/` 23, `/guides/car-club-website-examples/` 21, catering 18, the homepage 15, food trucks 12. The home builder page has none yet.
+- **Google's AI answers** (Search Console's new Generative AI report, read December 30: Performance, then Search generative AI): 182 impressions and 4 clicks in 3 months. The example guides carry it: `/guides/car-club-website-builders/` 23, `/guides/car-club-website-examples/` 21, catering 18, the homepage 15, food trucks 12. The home builder page has none yet.
 - **Inquiries from search:** counted in the CRM's Source column, never here, because this repo is public.
 - **Manual actions and security issues:** "No issues detected" for both, December 20.
 
@@ -56,7 +58,7 @@ Search Console for `sc-domain:elimenti.com`, read December 30, 2026 (its data ru
 Hashim asked for the best thing on the internet for a custom home builder who needs a website, and for the December 22 jump to be checked first.
 
 - **The jump held.** `/custom-home-builder-websites/` got 20, 72, 124, 86, 94, 115, 96 and 97 impressions on December 22 to 29, from about one a day before. In 7 days: 684 impressions, no clicks, position 38.6, 60 searches, all but one from the US. Two cautions: "custom homes online" is 166 of them and isn't our searcher, and some of the rest arrive at midnight and 3am, which looks like rank-tracking software.
-- **The searches are few.** The whole cluster is about 1,500 a month in the US: "websites for home builders" 480, "home builder websites" 320, "home builder website design" 260, "website design for home builders" 210 at $30.52 a click, "best home builder website" 110. Ranking alone won't bring many builders, so the round went into something people can link to and AI answers can cite.
+- **The searches are few.** The whole cluster is about 1,500 a month in the US at most: "websites for home builders" 480, "home builder websites" 320, "home builder website design" 260, "website design for home builders" 210 at $30.52 a click, "best home builder website" 110. Ranking alone won't bring many builders, so the round went into something people can link to and AI answers can cite.
 - **Page 1 is weak:** Pinterest, Dribbble, Reddit and list posts. The one to beat is skillmammoth.com, a small Minnesota firm on page 1 for four of these searches with seven graded sites and a scorecard. Nobody had looked at builders' websites in any number.
 - **ChatGPT already puts Elimenti first** for a builder who names no place (P76), because it assumes the laptop's town. For a Charlotte builder asking nationally (P77) Elimenti is absent and eight builder specialists are named. P78 links straight to builders' sites, with no guide in between.
 - **What was built:** a study of 4,880 custom home builders' websites (`/research/custom-home-builder-website-study/`), the service page rebuilt around a test a builder can take, a 16-site examples guide, and a Corbel & Lane concept that answers all 16 questions.
@@ -216,7 +218,9 @@ Bing is automatic (IndexNow on every push to `main`). Brave and Google: run `pyt
 
 **Brave is caught up.** Hashim lifted the December 24 hold on December 30, and 27 pages went in that night, each confirmed with "Submitted Success" (`/privacy/` was left out on purpose). The form's "verifying you're a human being" step passed by itself in 15 to 40 seconds. If it ever shows something to click, stop and tell Hashim. Method, about one page a minute: load https://search.brave.com/submit-url fresh, put the cursor in the field with JavaScript, type the URL, wait 8 seconds, press Return, wait about 40 seconds, read the result. Clicking by position fails when the browser window changes size.
 
-**Google:** nothing waiting. Ten requests went through on December 30: this round's four pages, the three left from December 24 and the other three pages rebuilt that day. The daily limit stopped Claude after three on December 24, so it varies.
+On December 31, six more went in: the three home builder pages, `/industries/`, `/guides/` and the contractor guide.
+
+**Google:** it read all three home builder pages by itself within about six hours of going live on December 31, so check URL Inspection before spending a request. `/industries/` was requested. `/guides/` is the one page left: it hit the daily limit (ten requests the day before, one that morning), and Google reads it every few days anyway.
 
 ## Tools worth knowing
 
@@ -233,7 +237,7 @@ DataForSEO (connected December 24, 2026) reads Google results, links, Google Ads
 Ideas, not orders. Each round adds its own, cuts stale ones and re-ranks by data.
 
 1. **Get the home builder study in front of people who can link to it (Claude drafts, Hashim sends).** NAHB lists 576 state and local builders' associations, and 28 states have their own row in the study. Start with the state associations that publish a magazine or newsletter, each with its own state's numbers, and the national trade outlets. Its two pictures are free to reprint with a link.
-2. **The first custom home builder client.** Hashim has the study's private list: every builder's score, and 165 with something broken on the site (gambling links, or filler text a visitor can read). One at a time, through the cold-email skill, after opening the site.
+2. **The first custom home builder client.** It would do more for these pages than another page would. Leads aren't tracked in this repo.
 3. **Architects, the next trade to try this on.** "website for architects" 2,400 a month at $6 a click, "architect website design" 720, "best architecture firm websites" 140. The same method fits: what people are told to ask an architect, and what architects' sites answer.
 4. **Home remodelers.** "home remodeling websites" 880 at $11 a click. The study's scripts would run on them almost unchanged.
 5. **The Hinsdale Chamber listing (Hashim's side).** The #1 site for "web design hinsdale" has a followed link from it, and ChatGPT cites it for Hinsdale web design and for one-time WordPress help. Membership costs money, so it's his call.
