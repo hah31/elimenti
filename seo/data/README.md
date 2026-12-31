@@ -170,15 +170,17 @@ Totals behind `/research/custom-home-builder-website-study/`, and the percentage
 | Key | Meaning |
 |---|---|
 | `questions.X.found_pct` | Sites where the written rule found an answer, before any correction |
-| `questions.X.share_pct` | The figure the pages use. For cost and build time, every match was read and the wrong ones dropped; then every site that mentioned money or months and hadn't matched was read again, which added 83 prices and 101 build times (`second_pass`). For the rest, 40 matches and 40 non-matches were checked and the share corrected for both kinds of mistake (`checked`) |
+| `questions.X.share_pct` | The figure the pages use. For cost and build time, every match was read and the wrong ones dropped; then every site that mentioned money or months and hadn't matched was read again, which added 83 prices and 101 build times (`second_pass`). For the rest, 40 matches and 40 non-matches were read without knowing what the rule had said, every one of the 177 disagreements was ruled on against the definition printed on the page (`pipeline/corrections.py` has each ruling and its reason), and share = found × right/40 + not found × missed/40 (`checked`). `margin` is the 95% margin that sample size gives |
 | `extra` | Two follow-ups: a warranty with its length, and what happens when something needs fixing |
-| `score` | Questions answered per site, from the rules. `counts[i]` is how many sites answer exactly i; `pct_below[i]` is the share that answer fewer than i, which the test uses |
-| `combined` | `neither_pct` is no price and no build time. The "2%" on the study page is `all_six_confirmed` plus `one_short_that_qualify`, over 4,880. `none_of_six_found_pct` is too high: 22 of 100 silent sites checked by hand had something, so say "about four in ten" |
+| `score` | Questions answered per site, from the rules. `counts[i]` is how many sites answer exactly i; `pct_below[i]` is the share that answer fewer than i, which the test uses. The rules miss some answers and overcount others; `mean_after_corrections` is what the average would be with those fixed |
+| `combined` | `neither_pct` is no price and no build time. The "2%" on the study page is `all_six_confirmed` plus `one_short_that_qualify`, over 4,880. `none_of_six_found_pct` is too high: 22 of 100 silent sites, read one at a time, had something, so say "about four in ten" |
 | `price`, `time` | What the sites that answer say. Medians of the low and high ends. `other_kinds` are sites with dollar amounts that don't answer the question: homes for sale, budget menus in a form, a national average |
 | `faq` | Sites with a questions page against sites without. A pattern, not a cause |
 | `forum` | Houzz "Building a Home" threads started 2024 to 2026. Usernames and threads stay out of the repo |
 | `project_pages` | Pages about one finished house. `none` is no size, no year and no architect |
-| `first_screen` | 400 random homepages opened in a browser and labeled by eye; 347 could be used |
+| `filler_text` | Sites with a template's "lorem ipsum" in the text we saved, and how many still showed it to a visitor when reopened in a browser (`pipeline/visible.py`). A second run got 156, so the page says "about 150" |
+| `gambling_spam` | Homepages with gambling links or text. 18 matched a wide pattern, each was read, 13 were real; `hidden_from_visitors` is how many of the 12 still infected keep it out of sight |
+| `first_screen` | 400 random homepages opened in a browser and labeled from the pictures; 347 could be used |
 | `states` | States with 60 or more builders. `margin` is the 95% margin on `neither_pct` |
 
 **Limits.** Text only: an answer inside a video, PDF or picture is missed. 1,464 sites turned the reader away. It isn't a random sample of builders, because builders with no website or no map listing aren't in it. The rules measure whether a site says something, not whether it's a good answer.

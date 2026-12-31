@@ -274,11 +274,12 @@
    "checklists": 31,
    "found": 2842,
    "found_pct": 58.2,
-   "share_pct": 62,
+   "share_pct": 63,
+   "margin": 5,
    "checked": {
     "matches_right": 39,
     "of": 40,
-    "missed": 7,
+    "missed": 6,
     "of_no_match": 40
    }
   },
@@ -286,7 +287,8 @@
    "checklists": 25,
    "found": 1982,
    "found_pct": 40.6,
-   "share_pct": 42,
+   "share_pct": 44,
+   "margin": 6,
    "checked": {
     "matches_right": 37,
     "of": 40,
@@ -299,17 +301,19 @@
    "found": 1000,
    "found_pct": 20.5,
    "share_pct": 20,
+   "margin": null,
    "checked": "every match read, then every unmatched site that mentions money or months read again"
   },
   "EXPERIENCE": {
    "checklists": 23,
    "found": 4083,
    "found_pct": 83.7,
-   "share_pct": 78,
+   "share_pct": 79,
+   "margin": 8,
    "checked": {
     "matches_right": 36,
     "of": 40,
-    "missed": 14,
+    "missed": 9,
     "of_no_match": 40
    }
   },
@@ -317,11 +321,12 @@
    "checklists": 20,
    "found": 1757,
    "found_pct": 36.0,
-   "share_pct": 36,
+   "share_pct": 34,
+   "margin": 2,
    "checked": {
     "matches_right": 38,
     "of": 40,
-    "missed": 1,
+    "missed": 0,
     "of_no_match": 40
    }
   },
@@ -329,11 +334,12 @@
    "checklists": 20,
    "found": 4361,
    "found_pct": 89.4,
-   "share_pct": 84,
+   "share_pct": 90,
+   "margin": 5,
    "checked": {
-    "matches_right": 36,
+    "matches_right": 39,
     "of": 40,
-    "missed": 15,
+    "missed": 12,
     "of_no_match": 40
    }
   },
@@ -342,17 +348,19 @@
    "found": 627,
    "found_pct": 12.8,
    "share_pct": 13,
+   "margin": null,
    "checked": "every match read, then every unmatched site that mentions money or months read again"
   },
   "INCLUDED": {
    "checklists": 18,
    "found": 1196,
    "found_pct": 24.5,
-   "share_pct": 29,
+   "share_pct": 33,
+   "margin": 9,
    "checked": {
     "matches_right": 36,
     "of": 40,
-    "missed": 9,
+    "missed": 6,
     "of_no_match": 40
    }
   },
@@ -360,11 +368,12 @@
    "checklists": 17,
    "found": 3669,
    "found_pct": 75.2,
-   "share_pct": 84,
+   "share_pct": 88,
+   "margin": 5,
    "checked": {
     "matches_right": 39,
     "of": 40,
-    "missed": 32,
+    "missed": 24,
     "of_no_match": 40
    }
   },
@@ -372,11 +381,12 @@
    "checklists": 17,
    "found": 1060,
    "found_pct": 21.7,
-   "share_pct": 21,
+   "share_pct": 25,
+   "margin": 5,
    "checked": {
-    "matches_right": 34,
+    "matches_right": 38,
     "of": 40,
-    "missed": 3,
+    "missed": 2,
     "of_no_match": 40
    }
   },
@@ -384,7 +394,8 @@
    "checklists": 17,
    "found": 2418,
    "found_pct": 49.5,
-   "share_pct": 48,
+   "share_pct": 52,
+   "margin": 7,
    "checked": {
     "matches_right": 36,
     "of": 40,
@@ -397,6 +408,7 @@
    "found": 687,
    "found_pct": 14.1,
    "share_pct": 11,
+   "margin": 2,
    "checked": {
     "matches_right": 32,
     "of": 40,
@@ -408,11 +420,12 @@
    "checklists": 15,
    "found": 2125,
    "found_pct": 43.5,
-   "share_pct": 45,
+   "share_pct": 46,
+   "margin": 5,
    "checked": {
     "matches_right": 38,
     "of": 40,
-    "missed": 4,
+    "missed": 3,
     "of_no_match": 40
    }
   },
@@ -420,11 +433,12 @@
    "checklists": 13,
    "found": 2488,
    "found_pct": 51.0,
-   "share_pct": 51,
+   "share_pct": 53,
+   "margin": 7,
    "checked": {
     "matches_right": 37,
     "of": 40,
-    "missed": 9,
+    "missed": 5,
     "of_no_match": 40
    }
   },
@@ -432,11 +446,12 @@
    "checklists": 13,
    "found": 1562,
    "found_pct": 32.0,
-   "share_pct": 35,
+   "share_pct": 41,
+   "margin": 8,
    "checked": {
     "matches_right": 39,
     "of": 40,
-    "missed": 7,
+    "missed": 6,
     "of_no_match": 40
    }
   },
@@ -444,11 +459,12 @@
    "checklists": 11,
    "found": 2053,
    "found_pct": 42.1,
-   "share_pct": 42,
+   "share_pct": 41,
+   "margin": 4,
    "checked": {
-    "matches_right": 37,
+    "matches_right": 38,
     "of": 40,
-    "missed": 3,
+    "missed": 1,
     "of_no_match": 40
    }
   }
@@ -459,9 +475,11 @@
  },
  "extra": {
   "fix_found_pct": 24.5,
-  "fix_share_pct": 31,
+  "fix_share_pct": 37,
+  "fix_margin": 9,
   "warranty_length_found_pct": 17.6,
-  "warranty_length_share_pct": 15
+  "warranty_length_share_pct": 15,
+  "warranty_length_margin": 2
  },
  "score": {
   "median": 6.0,
@@ -503,7 +521,8 @@
    94,
    97,
    99
-  ]
+  ],
+  "mean_after_corrections": 7.35
  },
  "combined": {
   "price_and_time": 393,
@@ -670,10 +689,14 @@
   "arch": 16.1,
   "none": 65.3,
   "lt25": 34.4,
-  "lorem": 207,
-  "lorem_home": 21,
   "median_images": 18,
   "median_words": 62
+ },
+ "filler_text": {
+  "sites": 207,
+  "visitor_can_read_it": 153,
+  "in_the_code_only": 48,
+  "gone_when_rechecked": 6
  },
  "menu_pct": {
   "About": 80,
@@ -723,7 +746,11 @@
   "shown": 3296,
   "2024_or_older_pct": 23.6
  },
- "casino_spam_homepages": 11,
+ "gambling_spam": {
+  "homepages": 13,
+  "still_there_when_rechecked": 12,
+  "hidden_from_visitors": 9
+ },
  "states_counted": 51,
  "states": {
   "TX": {

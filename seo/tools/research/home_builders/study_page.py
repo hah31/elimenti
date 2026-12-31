@@ -84,7 +84,7 @@ assert 74 <= C['neither_pct'] <= 76 and r(100 * C['price_and_time'] / N) == 8
 assert r(C['none_of_six_found_pct'] * (1 - C['silent_sample_with_something'] / C['silent_sample'])) in range(35, 41)
 ALL_SIX = C['all_six_confirmed'] + C['one_short_that_qualify']
 assert r(100 * ALL_SIX / N) == 2
-assert S['forum']['topics']['work'] / S['forum']['about_builder'] > 0.5 and X['fix_share_pct'] < 33
+assert S['forum']['topics']['work'] / S['forum']['about_builder'] > 0.5 and 30 < X['fix_share_pct'] < 45
 assert PP['none'] > 64 and 33 <= PP['lt25'] <= 35
 assert FQ['with']['mean_score'] > 10 and FQ['without']['mean_score'] < 6
 best = [k for k, v in ST.items() if v['median_score'] == max(x['median_score'] for x in ST.values())]
@@ -93,12 +93,17 @@ assert ST['IL']['neither_pct'] == max(v['neither_pct'] for v in ST.values())
 assert sorted(sorted(ST, key=lambda k: -ST[k]['time_pct'])[:2]) == ['CO', 'UT'] and min(ST[k]['time_pct'] for k in ('CO', 'UT')) > 32
 assert ST['IL']['median_score'] == min(v['median_score'] for v in ST.values()) == 5
 
+SPAM = S['gambling_spam']
+FILL = round(S['filler_text']['visitor_can_read_it'] / 10) * 10
+assert FILL == 150 and SPAM['hidden_from_visitors'] > SPAM['homepages'] / 2
+assert max(S['questions'][c]['margin'] or 0 for c in Q) == 9 and S['score']['mean_after_corrections'] - S['score']['mean'] < 0.5
+
 QROWS = [(Q[c][1], Q[c][2], asked(c), f'{share(c)}%') for c in order]
 SROWS = [(NAMES[k], v['builders'], f'{r(v["price_pct"])}%', f'{r(v["time_pct"])}%', f'{r(v["neither_pct"])}%', f'{r(v["warranty_pct"])}%', f'{v["median_score"]:g}') for k, v in sorted(ST.items(), key=lambda z: NAMES[z[0]])]
 WORDS = [('Quality', 'quality'), ('Dream', 'dream'), ('Craftsmanship', 'craftsmanship'), ('Vision', 'vision'), ('Trust', 'trust'), ('Unique or one of a kind', 'one of a kind/unique'), ('Luxury', 'luxury'), ('Attention to detail', 'attention to detail'), ('Exceptional', 'exceptional')]
 assert [W[k] for _, k in WORDS] == sorted((W[k] for _, k in WORDS), reverse=True)
 SRC = S['checklists']['sources']
-CHECK = [(Q[c][1], 'Every one was read' if isinstance(S['questions'][c]['checked'], str) else f'{S["questions"][c]["checked"]["matches_right"]} of {S["questions"][c]["checked"]["of"]}', '&ndash;' if isinstance(S['questions'][c]['checked'], str) else f'{S["questions"][c]["checked"]["missed"]} of {S["questions"][c]["checked"]["of_no_match"]}', f'{S["questions"][c]["found_pct"]}%', f'{share(c)}%') for c in order]
+CHECK = [(Q[c][1], 'Every one was read' if isinstance(S['questions'][c]['checked'], str) else f'{S["questions"][c]["checked"]["matches_right"]} of {S["questions"][c]["checked"]["of"]}', '&ndash;' if isinstance(S['questions'][c]['checked'], str) else f'{S["questions"][c]["checked"]["missed"]} of {S["questions"][c]["checked"]["of_no_match"]}', f'{S["questions"][c]["found_pct"]}%', f'{share(c)}%', '&ndash;' if S['questions'][c]['margin'] is None else f'&plusmn;{S["questions"][c]["margin"]}') for c in order]
 
 main = f'''    <main id="main">
         {sprite()}
@@ -127,7 +132,7 @@ main = f'''    <main id="main">
 
             <section id="questions" class="wide">
                 <h2>Sixteen questions, sixteen houses</h2>
-                <p>Banks hand out these lists. So do magazines, builders’ associations and two attorneys general, and they mostly agree on what to ask. Each house below is as finished as the share of builders’ websites that answer the question under it. Nobody gets to move in.</p>
+                <p>Banks hand out these lists. So do magazines, builders’ associations and two attorneys general, and the same subjects keep coming back. Each house below is as finished as the share of builders’ websites that answer the question under it. Nobody gets to move in.</p>
                 <figure class="houses">
 {houses()}
                 </figure>
@@ -144,9 +149,9 @@ main = f'''    <main id="main">
                 <p>Three in four builders’ websites ({r(C['neither_pct'])}%) give neither a price nor a build time. {r(100 * C['price_and_time'] / N)}% give both.</p>
                 <p>The ones who do talk about money don’t post a price list. They give people something to hold on to:</p>
                 <ul>
-                    <li><strong>By the square foot.</strong> {PR['per_sqft']['builders']} builders do this. The builder in the middle of the pack says {usd(PR['per_sqft']['median_low'])} to {usd(PR['per_sqft']['median_high'])}.</li>
-                    <li><strong>Where they start.</strong> {PR['starting']['builders']} name a starting price for a house. The middle one is {usd(PR['starting']['median'])}.</li>
-                    <li><strong>How long it takes.</strong> {TM['builders']} give a build time, most often as a range. The middle range is {TM['all']['median_low']:g} to {TM['all']['median_high']:g} months. {TM['first_meeting_to_move_in']['builders']} count from the first meeting to moving in, and there it’s {TM['first_meeting_to_move_in']['median_low']:g} to {TM['first_meeting_to_move_in']['median_high']:g}.</li>
+                    <li><strong>By the square foot.</strong> {PR['per_sqft']['builders']} builders do this. The median range is {usd(PR['per_sqft']['median_low'])} to {usd(PR['per_sqft']['median_high'])} a square foot.</li>
+                    <li><strong>Where they start.</strong> {PR['starting']['builders']} name a starting price for a house. The median is {usd(PR['starting']['median'])}.</li>
+                    <li><strong>How long it takes.</strong> {n0(TM['builders'])} give a build time, most often as a range. The median is {TM['all']['median_low']:g} to {TM['all']['median_high']:g} months. {TM['first_meeting_to_move_in']['builders']} count from the first meeting to moving in, and there it’s {TM['first_meeting_to_move_in']['median_low']:g} to {TM['first_meeting_to_move_in']['median_high']:g}.</li>
                 </ul>
                 <p>Those are what websites say, not what houses cost. A builder in a cheap county and a builder on a cliff are both in there.</p>
                 <p>Then there are the {PR['other_kinds']['only_form_brackets']} builders whose only dollar figures are in the contact form. They ask what your budget is, in brackets, and never say which bracket their houses are in.</p>
@@ -181,7 +186,7 @@ main = f'''    <main id="main">
                     </ol>
                 </figure>
                 <p>Take eight of them: dream, quality, craftsmanship, vision, trust, attention to detail, luxury, exceptional. Two homepages in three use at least three. {EW['all_eight']} use all eight.</p>
-                <p>There’s nothing wrong with any of those words. A buyer with four tabs open just can’t use them to tell the four of you apart.</p>
+                <p>There’s nothing wrong with any of those words. But if a couple has four builders open in four tabs, all four are using them.</p>
             </section>
 
             <section id="houses">
@@ -194,19 +199,21 @@ main = f'''    <main id="main">
                     <li>{r(PP['none'])}% give none of the three, and a third have fewer than 25 words on the whole page.</li>
                 </ul>
                 <p>Somebody spent a year on that house. The page says “Oak Street.”</p>
-                <p>Two more things we found and weren’t looking for. {PP['lorem']} builders’ sites still have the template’s filler text on them somewhere, {PP['lorem_home']} of them on the homepage. And at least {S['casino_spam_homepages']} homepages have casino links hidden in the code, which usually means somebody broke in and the owner can’t see it. To check yours, search Google for <code>site:yourcompany.com casino</code>. If something comes up, that’s <a class="text-link" href="/one-time-wordpress-fixes/">a fixable problem</a>.</p>
+                <p>Two things we found and weren’t looking for. On about {FILL} builders’ sites you can still read the template’s filler text. One has a questions page that asks “When will the project be completed?” and answers in fake Latin.</p>
+                <p>And {SPAM['homepages']} homepages had gambling links or gambling text on them. On most of those it’s hidden from visitors, so the owner has probably never seen it. That usually means somebody broke in. To check your site, search Google for <code>site:yourcompany.com casino</code>. If something comes up, that’s <a class="text-link" href="/one-time-wordpress-fixes/">a fixable problem</a>.</p>
             </section>
 
             <section id="faq-pages">
                 <h2>The page that answers the most</h2>
                 <p>{r(FQ['with_page_pct'])}% of builders have a page of questions and answers. Their sites answer {r(FQ['with']['mean_score'])} of the 16 on average. The rest answer {r(FQ['without']['mean_score'])}.</p>
                 {table(['Says something about', 'Sites with a questions page', 'Sites without one'], [(a, f'{FQ["with"][k]}%', f'{FQ["without"][k]}%') for a, k in (('Cost', 'cost_pct'), ('Build time', 'timeline_pct'), ('Contract', 'contract_pct'), ('Changes', 'changes_pct'), ('Warranty', 'warranty_pct'))])}
-                <p>That doesn’t prove the page did it. Builders who like explaining things are the ones who write one. But it’s a day’s work and no new photos, so if you only add one page this year, add that one. Our <a class="text-link" href="/custom-home-builder-websites/#test">kitchen table test</a> has all 16 questions with sentences you can fill in.</p>
+                <p>That doesn’t prove the page did it. Builders who like explaining things are the ones who write one. But it doesn’t need new photos or a new design, so if you only add one page this year, add that one. Our <a class="text-link" href="/custom-home-builder-websites/#test">kitchen table test</a> has all 16 questions with sentences you can fill in.</p>
             </section>
 
             <section id="states">
                 <h2>Custom home builders’ websites, state by state</h2>
                 <p>Builders in Colorado and Idaho say the most: the typical site there answers 8 of the 16. In Colorado and Utah, about one in three gives a build time. Illinois, where we are, is at the quiet end. {r(ST['IL']['neither_pct'])}% of its {ST['IL']['builders']} builders give neither a price nor a time.</p>
+                <p class="swipe">Swipe the table sideways to see all seven columns.</p>
                 {table(['State', 'Builders', 'Cost', 'Build time', 'Neither', 'Warranty', 'Answers, of 16'], SROWS)}
                 <p class="table-note">The {len(ST)} states with 60 or more builders in the study. Cost, build time and warranty are the share of websites that say anything about it. “Answers” is the typical site. In a state with 70 builders these figures can be off by ten points either way, so don’t read much into small gaps.</p>
             </section>
@@ -221,7 +228,7 @@ main = f'''    <main id="main">
                     <li>In Elimenti’s 2026 study of {n0(N)} custom home builders’ websites, {r(C['neither_pct'])}% gave neither a price nor a build time.</li>
                     <li>The typical custom home builder’s website answers 6 of the 16 questions that buyers are most often told to ask, according to Elimenti’s 2026 study of {n0(N)} websites.</li>
                     <li>Among the {PR['per_sqft']['builders']} custom home builders’ websites in Elimenti’s 2026 study that give a cost per square foot, the median range was {usd(PR['per_sqft']['median_low'])} to {usd(PR['per_sqft']['median_high'])}.</li>
-                    <li>In Elimenti’s 2026 study, the median build time given on custom home builders’ websites was {TM['all']['median_low']:g} to {TM['all']['median_high']:g} months ({TM['builders']} websites).</li>
+                    <li>In Elimenti’s 2026 study, the median build time given on custom home builders’ websites was {TM['all']['median_low']:g} to {TM['all']['median_high']:g} months ({n0(TM['builders'])} websites).</li>
                     <li>{r(W['dream'])}% of custom home builders’ homepages use the word “dream,” according to Elimenti’s 2026 study of {n0(N)} websites.</li>
                     <li>WordPress runs {S['platforms_pct']['WordPress']:.0f}% of the {n0(N)} custom home builders’ websites in Elimenti’s 2026 study. Wix runs {S['platforms_pct']['Wix']:.0f}% and Squarespace {S['platforms_pct']['Squarespace']:.0f}%.</li>
                 </ul>
@@ -233,19 +240,21 @@ main = f'''    <main id="main">
                     <dt>The questions</dt>
                     <dd>{LISTS} published lists of what to ask a home builder, {S['checklists']['questions']} questions in all. {S['checklists']['by_type']["Builders' associations"]} come from builders’ associations, {S['checklists']['by_type']['Consumer protection']} from consumer protection offices and the Better Business Bureau, {S['checklists']['by_type']['Newspapers and magazines']} from newspapers and magazines, and {S['checklists']['by_type']['Banks, agents and suppliers']} from banks, agents, plan sellers and suppliers. We sorted every question by subject and kept the 16 subjects that at least 11 lists ask about. The next two down were payment schedules (10 lists) and subcontractors (9). The buyer’s loan, the land and the neighborhood came up less. <a class="text-link" href="#lists">All {LISTS} are linked below.</a></dd>
                     <dt>The builders</dt>
-                    <dd>We started with {n0(F['listings'])} listings for home builders in <a class="text-link" href="https://overturemaps.org/">Overture Maps</a>, an open map dataset (release December 16, 2026). They led to {n0(F['websites'])} websites. We left out chains and places marked closed and opened {n0(F['opened'])}. {n0(F['loaded'])} loaded, and {n0(F['say_custom_homes'])} talk about building custom homes. Then we took out national builders, remodelers, suppliers, directories and anyone who mentions custom homes only in passing. The {n0(1154)} doubtful ones were read one at a time. That left {n0(N)}.</dd>
+                    <dd>We started with {n0(F['listings'])} listings for builders and building contractors in <a class="text-link" href="https://overturemaps.org/">Overture Maps</a>, an open map dataset (release December 16, 2026). They led to {n0(F['websites'])} websites. We left out chains and places marked closed and opened {n0(F['opened'])}. {n0(F['loaded'])} loaded, and {n0(F['say_custom_homes'])} talk about building custom homes. Then we took out national builders, remodelers, suppliers, directories and anyone who mentions custom homes only in passing. The {n0(1154)} doubtful ones were read one at a time. That left {n0(N)}.</dd>
                     <dt>The reading</dt>
                     <dd>Up to 15 pages a site, {n0(S['pages_read'])} in all: the homepage first, then the pages most likely to have answers, such as process, cost, questions, warranty and about. We skipped pages a site asks crawlers to leave alone, and we didn’t try to get past bot checks.</dd>
                     <dt>The grading</dt>
-                    <dd>Written rules looked for each of the 16. Every price and every build time was then read one by one, because those are easy to get wrong: a siding warranty isn’t a build time, and a loan limit isn’t a price. The first reading missed some, so we went back over every site that mentioned money or months and hadn’t counted. That added {S['second_pass']['prices_added']} prices and {S['second_pass']['build_times_added']} build times. For the other 14, we pulled 40 sites where a rule found an answer and 40 where it didn’t, checked them by hand and corrected the share for the mistakes.</dd>
+                    <dd>Written rules looked for each of the 16. Every price and every build time was then read one by one, because those are easy to get wrong: a siding warranty isn’t a build time, and a loan limit isn’t a price. The first reading missed some, so we went back over every site that mentioned money or months and hadn’t counted. That added {S['second_pass']['prices_added']} prices and {S['second_pass']['build_times_added']} build times. For the other 14, we pulled 40 sites where a rule found an answer and 40 where it didn’t, read what each one said on the subject, and corrected the share for both kinds of mistake. The table below has the counts and the margin on each.</dd>
+                    <dt>The scores</dt>
+                    <dd>A site’s score out of 16, and the state table, come straight from the rules. Correcting their mistakes would move the average site from {S['score']['mean']:.2f} answers to {S['score']['mean_after_corrections']:.2f}, so “the typical site answers six” holds up, but don’t treat one site’s score as exact.</dd>
                     <dt>Limits</dt>
-                    <dd>We read text. An answer that’s only in a video, a PDF or a picture didn’t count. {n0(S['sweep']['refused'])} websites turned our reader away, so they aren’t here, and neither are builders with no website or no map listing. The corrected shares can be off by a few points. And this says what a website covers, not how good the builder is.</dd>
+                    <dd>We read text. An answer that’s only in a video, a PDF or a picture didn’t count. {n0(S['sweep']['refused'])} websites turned our reader away, so they aren’t here, and neither are builders with no website or no map listing. The corrected shares can be off by up to nine points, and the table shows how much for each. And this says what a website covers, not how good the builder is.</dd>
                     <dt>Reproduce it</dt>
                     <dd>The <a class="text-link" href="{REPO}">scripts</a> and the totals are public. The list of builders is private.</dd>
                 </dl>
                 <details class="more">
                     <summary>How often the rules were right</summary>
-                    {table(['Question', 'Answers found that were real', 'Answers it missed', 'Found by the rule', 'After correcting'], CHECK, stack=True)}
+                    {table(['Question', 'Answers found that were real', 'Answers it missed', 'Found by the rule', 'After correcting', 'Margin, points'], CHECK, stack=True)}
                 </details>
                 <details class="more" id="lists">
                     <summary>The {LISTS} lists</summary>
@@ -267,7 +276,7 @@ main = f'''    <main id="main">
                 </div>
                 <div class="faq-item">
                     <h3>How long do builders say a custom home takes?</h3>
-                    <p>{TM['all']['median_low']:g} to {TM['all']['median_high']:g} months is the median range on the {TM['builders']} builders’ websites that give a time. Counted from the first meeting to moving in, it’s {TM['first_meeting_to_move_in']['median_low']:g} to {TM['first_meeting_to_move_in']['median_high']:g}.</p>
+                    <p>{TM['all']['median_low']:g} to {TM['all']['median_high']:g} months is the median range on the {n0(TM['builders'])} builders’ websites that give a time. Counted from the first meeting to moving in, it’s {TM['first_meeting_to_move_in']['median_low']:g} to {TM['first_meeting_to_move_in']['median_high']:g}.</p>
                 </div>
                 <div class="faq-item">
                     <h3>What should a custom home builder’s website say?</h3>

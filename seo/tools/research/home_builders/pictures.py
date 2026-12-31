@@ -49,7 +49,7 @@ nav { display: flex; justify-content: space-between; align-items: center; height
 .hero img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(0.58); }
 .hero div { position: relative; } .hero b { display: block; font: 400 82px/1.12 Georgia, "Times New Roman", serif; } .hero p { margin-top: 22px; font-size: 25px; color: #fff; }
 .hero em { display: inline-block; margin-top: 40px; padding: 19px 46px; border: 2px solid #fff; font-style: normal; font-size: 19px; letter-spacing: 0.12em; }
-</style></head><body><nav><span class="logo">[LAST NAME]<small>CUSTOM HOMES</small></span><span class="menu"><span>Home</span><span>About</span><span>Services</span><span>Gallery</span><span>Contact</span></span></nav>
+</style></head><body><nav><span class="logo">LAST NAME<small>CUSTOM HOMES</small></span><span class="menu"><span>Home</span><span>About</span><span>Services</span><span>Gallery</span><span>Contact</span></span></nav>
 <div class="hero"><img src="/assets/img/builders/average-homepage-1280.webp" alt=""><div><b>Building Your Dream Home</b><p>Quality craftsmanship. Attention to detail. A builder you can trust.</p><em>CONTACT US</em></div></div></body></html>'''
 PAGES['first-screen'] = (1440, SCREEN)
 

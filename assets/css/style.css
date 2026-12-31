@@ -1663,6 +1663,18 @@ strong {
     border-bottom: 1px solid var(--color-border);
 }
 
+/* Only where a wide table really does run off a phone's screen */
+.prose .swipe {
+    font-size: 15px;
+    color: var(--color-muted);
+}
+
+@media (min-width: 700px) {
+    .prose .swipe {
+        display: none;
+    }
+}
+
 .table {
     width: 100%;
     border-collapse: collapse;
@@ -3435,13 +3447,14 @@ strong {
         margin-top: 28px;
     }
 
+    /* Printed above the list: below it, Chrome drew it over the last question */
     .print-ktest .ktest__source {
         display: block;
-        margin-top: 28px;
+        margin-bottom: 8px;
         font-size: 14px;
     }
 
-    .print-ktest .ktest + p {
+    .print-ktest .ktest ~ p {
         display: none;
     }
 

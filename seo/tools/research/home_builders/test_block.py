@@ -20,7 +20,7 @@ X, C = S['extra'], S['score']['counts']
 
 # code: (what to write, the sentences to fill in). Square brackets become blanks.
 T = {
-    'COST': ('You’re not quoting a job. You’re telling a family whether to pick up the phone. A starting price does that. So does a range per square foot, or two finished houses with what they cost. Say whether the land is in the number, and put a date on it.',
+    'COST': ('Nobody expects a quote from a website. They want to know whether to pick up the phone, and a starting price tells them. So does a range per square foot, or two finished houses with what they cost. Say whether the land is in the number, and put a date on it.',
              'Most of the houses we finished in the last two years cost between [low] and [high] to build, not counting the land. That works out to about [low] to [high] a square foot. The lot, the windows and the kitchen move it the most. (Updated [month and year].)'),
     'INCLUDED': ('Most buyers have never heard the word allowance, and it’s the one that catches them. Explain it in a sentence. Then list what you leave out, because they’ll find out anyway.',
                  'Our price covers [what’s in it]. It doesn’t cover [what isn’t, like landscaping, window coverings or the well]. An allowance is money set aside for things you haven’t picked yet, like tile and lights. We set ours from [what recent clients spent].'),
@@ -34,7 +34,7 @@ T = {
                 'There are [number] steps: [name them]. Your busy stretch is month [number] to month [number], when you pick [cabinets, tile, lights]. You’ll get the whole list with dates [when], so nobody’s choosing grout from a parking lot.'),
     'SUPERVISION': ('They like you. They want to know if they’ll see you again after they sign. Name the person who’ll be there, and say how many houses that person runs at once.',
                     '[Name] runs your job from the first stake to the last light switch and is on site [how often], with [number] houses going at a time. You’ll have the cell number.'),
-    'COMMUNICATION': ('“Regular updates” means nothing. “Fridays” means something. Pick a day.',
+    'COMMUNICATION': ('Every builder promises regular updates. Pick a day and promise that.',
                       'Every [day] you get [photos, a short email, a call]: what got done, what’s next and what we need you to decide. If something goes wrong, you hear it from us, the same day.'),
     'VISITS': ('The walk before the drywall goes up is the last time anyone sees the pipes and wires. Tell them you do it, and that they can bring an inspector.',
                'Yes. We walk the house with you [number] times: before the drywall goes up, [when], and before you get the keys. Bring your own inspector if you like. In between, call [name] first. It’s a work site.'),
@@ -95,6 +95,7 @@ groups = '\n'.join(f'''                        <fieldset class="ktest__group">
 block = f'''{START}
                 {sprite()}
                 <div class="ktest" id="kitchen-table" data-below="{','.join(str(x) for x in S['score']['pct_below'])}" data-none="{C[0]}" data-all="{C[16]}" data-total="{S['funnel']['builders']:,}" data-typical="{S['score']['median']:g}" data-stages="{'|'.join(f'{n}:{t}' for n, t in STAGES)}">
+                    <p class="ktest__source">The kitchen table test, from elimenti.com/custom-home-builder-websites. The percentages come from Elimenti’s December 2026 study of {S['funnel']['builders']:,} custom home builders’ websites.</p>
                     <div class="ktest__list">
 {groups}
                     </div>
@@ -114,7 +115,6 @@ block = f'''{START}
                             </div>
                         </div>
                     </div>
-                    <p class="ktest__source">The kitchen table test, from elimenti.com/custom-home-builder-websites. The percentages come from Elimenti’s December 2026 study of {S['funnel']['builders']:,} custom home builders’ websites.</p>
                 </div>
                 {END}'''
 s = open(PAGE).read()

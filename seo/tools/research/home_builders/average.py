@@ -19,9 +19,9 @@ def window(pins=True, eager=False):
     pin = (lambda n: f'<b class="pin">{n}</b>') if pins else (lambda n: '')
     load = '' if eager else ' loading="lazy"'
     return f'''<div class="avgsite__win">
-                        <div class="avgsite__bar" aria-hidden="true"><i></i><i></i><i></i><span>[lastname]customhomes.com</span>{pin(7)}</div>
+                        <div class="avgsite__bar" aria-hidden="true"><i></i><i></i><i></i><span>Home | Last Name Custom Homes</span>{pin(7)}</div>
                         <div class="avgsite__nav">
-                            <span class="avgsite__logo">[LAST NAME] <small>CUSTOM HOMES {pin(1)}</small></span>
+                            <span class="avgsite__logo">LAST NAME <small>CUSTOM HOMES {pin(1)}</small></span>
                             <span class="avgsite__menu"><span>Home</span> <span>About</span> <span>Services</span> <span>Gallery</span> <span>Contact</span></span>
                         </div>
                         <div class="avgsite__hero">
@@ -29,7 +29,7 @@ def window(pins=True, eager=False):
                             {pin(2)}
                             <span class="avgsite__copy"><b>Building Your Dream Home {pin(3)}</b><span>Quality craftsmanship. {pin(4)} Attention to detail. A builder you can trust.</span><em>CONTACT US</em> {pin(6)}</span>
                         </div>
-                        <div class="avgsite__body"><b>Welcome to [Last Name] Custom Homes</b>We bring your vision to life. {pin(5)} From the first sketch to the final walkthrough, our team is with you every step of the way.</div>
+                        <div class="avgsite__body"><b>Welcome to Last Name Custom Homes</b>We bring your vision to life. {pin(5)} From the first sketch to the final walkthrough, our team is with you every step of the way.</div>
                         <div class="avgsite__empty">Nothing about cost, build time or the contract {pin(8)}</div>
                     </div>'''
 
@@ -42,7 +42,7 @@ NOTES = [
     f'<strong>{r(P["bring your vision to life"])}%</strong> bring your vision to life. {r(P["every step of the way"])}% are with you every step of the way.',
     f'<strong>{S["button_pct"]["contact"]}%</strong> have a button that says contact, more than any other.',
     f'<strong>{S["platforms_pct"]["WordPress"]:.0f}%</strong> run on WordPress. Wix has {S["platforms_pct"]["Wix"]:.0f}% and Squarespace {S["platforms_pct"]["Squarespace"]:.0f}%.',
-    f'<strong>What isn’t there:</strong> a price ({100 - share("COST")}% have none anywhere on the site), a build time ({100 - share("TIMELINE")}%) or a word about the contract ({100 - share("CONTRACT")}%).',
+    f'<strong>What isn’t there:</strong> what a house costs to build ({100 - share("COST")}% of sites never say), how long one takes ({100 - share("TIMELINE")}%) and whether it’s a fixed price or cost plus ({100 - share("CONTRACT")}%).',
 ]
 
 

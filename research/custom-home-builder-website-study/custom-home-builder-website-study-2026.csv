@@ -1,42 +1,42 @@
 section,item,measure,value,base
 questions,What have you built?,lists that ask it (of 40),20,40
-questions,What have you built?,"websites that answer it, corrected, %",84,4880
+questions,What have you built?,"websites that answer it, corrected, %",90,4880
 questions,What have you built?,"found by the rule, %",89.4,4880
 questions,Can we bring our own architect?,lists that ask it (of 40),17,40
-questions,Can we bring our own architect?,"websites that answer it, corrected, %",84,4880
+questions,Can we bring our own architect?,"websites that answer it, corrected, %",88,4880
 questions,Can we bring our own architect?,"found by the rule, %",75.2,4880
 questions,How long have you been doing this?,lists that ask it (of 40),23,40
-questions,How long have you been doing this?,"websites that answer it, corrected, %",78,4880
+questions,How long have you been doing this?,"websites that answer it, corrected, %",79,4880
 questions,How long have you been doing this?,"found by the rule, %",83.7,4880
 questions,What do your past clients say?,lists that ask it (of 40),31,40
-questions,What do your past clients say?,"websites that answer it, corrected, %",62,4880
+questions,What do your past clients say?,"websites that answer it, corrected, %",63,4880
 questions,What do your past clients say?,"found by the rule, %",58.2,4880
 questions,Who's actually on site?,lists that ask it (of 40),13,40
-questions,Who's actually on site?,"websites that answer it, corrected, %",51,4880
+questions,Who's actually on site?,"websites that answer it, corrected, %",53,4880
 questions,Who's actually on site?,"found by the rule, %",51.0,4880
 questions,"What happens, in what order?",lists that ask it (of 40),17,40
-questions,"What happens, in what order?","websites that answer it, corrected, %",48,4880
+questions,"What happens, in what order?","websites that answer it, corrected, %",52,4880
 questions,"What happens, in what order?","found by the rule, %",49.5,4880
 questions,How efficient will it be?,lists that ask it (of 40),15,40
-questions,How efficient will it be?,"websites that answer it, corrected, %",45,4880
+questions,How efficient will it be?,"websites that answer it, corrected, %",46,4880
 questions,How efficient will it be?,"found by the rule, %",43.5,4880
 questions,Is there a warranty?,lists that ask it (of 40),25,40
-questions,Is there a warranty?,"websites that answer it, corrected, %",42,4880
+questions,Is there a warranty?,"websites that answer it, corrected, %",44,4880
 questions,Is there a warranty?,"found by the rule, %",40.6,4880
+questions,How will we hear from you?,lists that ask it (of 40),13,40
+questions,How will we hear from you?,"websites that answer it, corrected, %",41,4880
+questions,How will we hear from you?,"found by the rule, %",32.0,4880
 questions,Can we come and see it?,lists that ask it (of 40),11,40
-questions,Can we come and see it?,"websites that answer it, corrected, %",42,4880
+questions,Can we come and see it?,"websites that answer it, corrected, %",41,4880
 questions,Can we come and see it?,"found by the rule, %",42.1,4880
 questions,Are you licensed and insured?,lists that ask it (of 40),20,40
-questions,Are you licensed and insured?,"websites that answer it, corrected, %",36,4880
+questions,Are you licensed and insured?,"websites that answer it, corrected, %",34,4880
 questions,Are you licensed and insured?,"found by the rule, %",36.0,4880
-questions,How will we hear from you?,lists that ask it (of 40),13,40
-questions,How will we hear from you?,"websites that answer it, corrected, %",35,4880
-questions,How will we hear from you?,"found by the rule, %",32.0,4880
 questions,"What's included, and what's extra?",lists that ask it (of 40),18,40
-questions,"What's included, and what's extra?","websites that answer it, corrected, %",29,4880
+questions,"What's included, and what's extra?","websites that answer it, corrected, %",33,4880
 questions,"What's included, and what's extra?","found by the rule, %",24.5,4880
 questions,What if we change our minds?,lists that ask it (of 40),17,40
-questions,What if we change our minds?,"websites that answer it, corrected, %",21,4880
+questions,What if we change our minds?,"websites that answer it, corrected, %",25,4880
 questions,What if we change our minds?,"found by the rule, %",21.7,4880
 questions,How long will it take?,lists that ask it (of 40),23,40
 questions,How long will it take?,"websites that answer it, corrected, %",20,4880

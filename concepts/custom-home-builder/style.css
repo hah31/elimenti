@@ -402,7 +402,9 @@ h1, h2, h3, .grotesk {
     .timeline { grid-template-columns: 1fr 1fr; }
     .page-head { padding-block: 56px 40px; }
     .page-head p { font-size: 18px; }
-    .filter ul { gap: 24px; }
+    .filter ul { gap: 14px; justify-content: space-between; }
+    .filter a { font-size: 11px; letter-spacing: 0.05em; }
+    .filter span { margin-left: 3px; }
     .group { padding-block: 64px 0; }
     .group__head { flex-direction: column; gap: 8px; }
     .inside { grid-template-columns: 1fr 1fr; }

@@ -122,10 +122,11 @@ Three pages and a concept, built on our reading of 4,880 custom home builders' w
 - `/custom-home-builder-websites/` is edited by hand, except the kitchen table test: everything between its two comments comes from `test_block.py`, and `assets/js/builder-test.js` keeps the score. Ticks stay in the visitor's browser.
 - `/guides/custom-home-builder-website-examples/` names real builders. Recheck every claim in an entry when its date changes. It's titled "Best" and isn't ranked, like the other example guides.
 - The service page is for "custom home builder website design", nationwide. The guide is for "best home builder websites". The study is the one to pitch to magazines and associations.
-- Totals only, everywhere except the guide. Never commit a builder's name, site or score from the study, and never quote a forum post.
-- Say a site "says nothing about" cost or time, never that a builder hides it. One sentence counted as an answer, so these are generous numbers.
+- Totals only, everywhere except the guide. Never commit a builder's name, site or score from the study (the guide says only that its 16 all answered 14 or more), and never quote a forum post.
+- Say a site "never says what a house costs to build", not that it has no prices: others show prices on homes for sale or budget brackets in a form. Never say a builder hides it. One sentence counted as an answer, so these are generous numbers.
+- The share for each question is computed from the rules plus 177 recorded rulings (`pipeline/corrections.py`), never typed in. Per-site scores and the state table are the rules alone, and the pages say so.
 - The dollar amounts are builders' own published figures for houses, not ours. The "average" builder and Corbel & Lane are made up, and the pages say so.
-- Corbel & Lane's facts have to agree across its four pages: 46 houses since 2012, three or four a year, $1.9 to $3.4 million, 10 to 14 months, cost plus 14 percent of the signed budget, warranty of 1, 2 and 10 years.
+- Corbel & Lane's facts have to agree across its four pages: 46 houses since 2012, three or four a year, $1.9 to $3.4 million, 10 to 14 months to build and a year and a half to two years in all, no more than five houses per superintendent, cost plus 14 percent of the signed budget, warranty of 1, 2 and 10 years.
 - The study was read on December 31, 2026. If it's ever redone, rerun the whole pipeline and change the date everywhere at once.
 
 ## After merging

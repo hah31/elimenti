@@ -1,4 +1,4 @@
-"""10. Print the totals that seo/data/custom-home-builders-2026-summary.json was made from."""
+"""12. Print the totals that seo/data/custom-home-builders-2026-summary.json was made from."""
 import os
 WORK = os.path.join(os.environ['BUILDER_STUDY_DIR'], '')  # the private work folder; it names businesses, so it never goes in the repo
 import json,collections,statistics as st,re,sys,math
@@ -16,11 +16,10 @@ o['score']['pct_below']=[round(100*sum(v<i for v in s.values())/n) for i in rang
 # checklists
 L=json.load(open(W+'checklists/lists40.json')); cc=collections.Counter()
 for x in L: cc.update({q['code'] for q in x['questions']}|{q['code2'] for q in x['questions'] if q.get('code2')})
-FINAL={'PASTWORK':84,'DESIGN':84,'EXPERIENCE':78,'REFERENCES':62,'SUPERVISION':51,'PROCESS':48,'ENERGY':45,'WARRANTY':42,'VISITS':42,'LICENSE':36,'COMMUNICATION':35,'INCLUDED':29,'CHANGES':21,'TIMELINE':20,'CONTRACT':11,'COST':13}
-B=json.load(open(W+'code/cal2_result.json'))
-o['questions']={q:{'checklists':cc[q],'found':sum(R[k][q] for k in FK),'found_pct':round(100*sum(R[k][q] for k in FK)/n,1),'share_pct':FINAL[q],'checked':('every match read' if q in('COST','TIMELINE') else {'matches_right':B[q][1],'of':B[q][2],'missed':B[q][3],'of_no_match':B[q][4]})} for q in Q}
+B=json.load(open(W+'code/corrections.json'))  # 40 matches and 40 non-matches per question, every disagreement ruled on: corrections.py
+o['questions']={q:{'checklists':cc[q],'found':sum(R[k][q] for k in FK),'found_pct':round(100*sum(R[k][q] for k in FK)/n,1),'share_pct':(int(100*sum(R[k][q] for k in FK)/n+.5) if q in('COST','TIMELINE') else B[q]['share_pct']),'margin':(None if q in('COST','TIMELINE') else B[q]['margin']),'checked':('every match read' if q in('COST','TIMELINE') else {m:B[q][m] for m in('matches_right','of','missed','of_no_match')})} for q in Q}
 o['checklists']={'lists':len(L),'questions':sum(len(x['questions']) for x in L),'by_type':dict(collections.Counter(x['type'] for x in L)),'publishers':[x['publisher'] for x in L]}
-o['extra']={'fix_found_pct':round(100*sum(R[k]['FIX'] for k in FK)/n,1),'fix_share_pct':31,'warranty_length_found_pct':round(100*sum(R[k]['WARLEN'] for k in FK)/n,1),'warranty_length_share_pct':15}
+o['extra']={'fix_found_pct':round(100*sum(R[k]['FIX'] for k in FK)/n,1),'fix_share_pct':B['FIX']['share_pct'],'fix_margin':B['FIX']['margin'],'warranty_length_found_pct':round(100*sum(R[k]['WARLEN'] for k in FK)/n,1),'warranty_length_share_pct':B['WARLEN']['share_pct'],'warranty_length_margin':B['WARLEN']['margin']}
 both=sum(R[k]['COST'] and R[k]['TIMELINE'] for k in FK); nei=sum(not(R[k]['COST'] or R[k]['TIMELINE']) for k in FK); FIVE=['COST','TIMELINE','CONTRACT','INCLUDED','CHANGES']
 o['combined']={'price_and_time':both,'neither_price_nor_time':nei,'neither_pct':round(100*nei/n,1),'none_of_five_found_pct':round(100*sum(not any(R[k][q] for q in FIVE) for k in FK)/n,1),'none_of_six_found_pct':round(100*sum(not any(R[k][q] for q in FIVE+['FIXWAR']) for k in FK)/n,1),'all_six_found':sum(all(R[k][q] for q in FIVE+['FIXWAR']) for k in FK),'all_six_confirmed':66,'one_short_that_qualify':43,'silent_sample':100,'silent_sample_with_something':22}
 # price and time detail
@@ -37,10 +36,10 @@ for nm,Z in (('with',fq),('without',nf)): o['faq'][nm]={'mean_score':round(st.me
 # words, projects
 w=json.load(open(W+'frame/words.json')); o['words_pct']={k:round(100*v/w['n'],1) for k,v in w['words'].items()}; o['phrases_pct']={k:round(100*v/w['n'],1) for k,v in w['phr'].items()}
 w8={int(k):v for k,v in w['w8'].items()}; o['eight_words']={'words':['dream','quality','craftsmanship','vision','trust','attention to detail','luxury','exceptional'],'none_pct':round(100*w8.get(0,0)/n,1),'three_or_more_pct':round(100*sum(v for k,v in w8.items() if k>=3)/n,1),'five_or_more_pct':round(100*sum(v for k,v in w8.items() if k>=5)/n,1),'all_eight':w8.get(8,0)}
-o['project_pages']=json.load(open(W+'frame/projects.json'))
+o['project_pages']={k:v for k,v in json.load(open(W+'frame/projects.json')).items() if not k.startswith('lorem')}; o['filler_text']=json.load(open(W+'frame/filler.json'))
 # platforms
 pl=collections.Counter(F[k]['plat'] for k in FK); o['platforms_pct']={k:round(100*v/n,1) for k,v in pl.most_common(7)}; wp=[k for k in FK if F[k]['plat']=='WordPress']; o['elementor_pct_of_wordpress']=round(100*sum(F[k]['pb']=='Elementor' for k in wp)/len(wp),1)
-y=[F[k]['yr'] for k in FK if F[k]['yr'] and F[k]['yr']<=2027]; o['copyright']={'shown':len(y),'2024_or_older_pct':round(100*sum(v<=2024 for v in y)/len(y),1)}; o['casino_spam_homepages']=sum(bool(F[k]['spam']) for k in FK)
+y=[F[k]['yr'] for k in FK if F[k]['yr'] and F[k]['yr']<=2027]; o['copyright']={'shown':len(y),'2024_or_older_pct':round(100*sum(v<=2024 for v in y)/len(y),1)}; SR=json.load(open(W+'code/spam_ruled.json')); o['gambling_spam']={'homepages':len(SR['real']),'still_there_when_rechecked':len(SR['real'])-len(SR['gone_on_recheck']),'hidden_from_visitors':len(SR['real'])-len(SR['gone_on_recheck'])-len(SR['visible'])}
 # menu, names, button, hero
 nav=collections.Counter(); NM={x['key']:x['name'] or '' for x in C}; nm=collections.Counter(); has=0; first=collections.Counter(); h1n=0; h1place=0
 from pick2 import NM as N2

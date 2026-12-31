@@ -31,8 +31,8 @@ Q = {
 ROWS = [
     ('Most sites answer these', ('PASTWORK', 'DESIGN', 'EXPERIENCE', 'REFERENCES')),
     ('About half answer these', ('SUPERVISION', 'PROCESS', 'ENERGY', 'WARRANTY')),
-    ('About a third answer these', ('VISITS', 'LICENSE', 'COMMUNICATION', 'INCLUDED')),
-    ('And few answer these', ('CHANGES', 'TIMELINE', 'COST', 'CONTRACT')),
+    ('About four in ten, or fewer', ('COMMUNICATION', 'VISITS', 'LICENSE', 'INCLUDED')),
+    ('One in four, or fewer', ('CHANGES', 'TIMELINE', 'COST', 'CONTRACT')),
 ]
 
 
@@ -47,7 +47,7 @@ def asked(code):
 order = [c for _, row in ROWS for c in row]
 assert sorted(order) == sorted(Q) and all(share(a) >= share(b) for a, b in zip(order, order[1:])), 'rows are out of order'
 assert min(share(c) for c in ROWS[0][1]) >= 60 and all(40 <= share(c) <= 55 for c in ROWS[1][1])
-assert all(28 <= share(c) <= 43 for c in ROWS[2][1]) and max(share(c) for c in ROWS[3][1]) <= 21
+assert all(30 <= share(c) <= 41 for c in ROWS[2][1]) and max(share(c) for c in ROWS[3][1]) <= 25
 
 
 def e(s):
