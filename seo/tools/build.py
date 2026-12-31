@@ -104,6 +104,10 @@ ONETIME = '2026-12-30'
 # The custom home builder round: the study of 4,880 builders' websites, the rebuilt service page with the
 # kitchen table test, the examples guide and the concept's cost and time page.
 BUILDERS = '2026-12-31'
+# The contractor round: the study of 38,918 contractors' websites and their city permits, the service page rebuilt
+# around it with the job finder and the punch list, the examples guide back on its old wording, and ABN's case study.
+# The reasoning is in the pull request; the bets are in seo/STATUS.md.
+CLOSEOUT = '2026-12-31'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -418,6 +422,37 @@ BUILDER_STUDY_SCHEMA = [
     },
 ]
 
+CLOSEOUT_STUDY = '/research/contractor-website-study/'
+CLOSEOUT_STUDY_SCHEMA = [
+    article(CLOSEOUT_STUDY, 'Contractor website study: the job that never gets closed out',
+            'How old the newest job is on contractors\' websites, how many show made-up jobs that came with the theme, what their job pages leave out, and how many building permits they\'ve pulled since. From 38,918 contractors\' websites and 4.5 million permits.',
+            CLOSEOUT),
+    {
+        '@type': 'Dataset',
+        '@id': f'{SITE}{CLOSEOUT_STUDY}#dataset',
+        'name': 'How current contractors\' websites are, 2026',
+        'description': ('Aggregate results from reading the websites of 38,918 contractors in the United States on December 31, 2026. For websites '
+                        'on WordPress, the public dates of the newest photo and of every listed job were read, and 5,108 job pages were checked for '
+                        'what they say. Contractors who hadn\'t added a job in over two years were matched by name to building permits from 21 cities '
+                        'and counties, to count the addresses permitted since. The download gives the age of the newest job and newest photo by trade, the '
+                        'permits issued since, sample jobs left on websites, and homepage checks. Businesses are not named; the download contains totals only.'),
+        'url': f'{SITE}{CLOSEOUT_STUDY}',
+        'creator': DATASET_ORG,
+        'publisher': DATASET_ORG,
+        'license': 'https://creativecommons.org/licenses/by/4.0/',
+        'isAccessibleForFree': True,
+        'datePublished': CLOSEOUT,
+        'temporalCoverage': '2026-12-31',
+        'spatialCoverage': {'@type': 'Place', 'name': 'United States'},
+        'keywords': ['contractor websites', 'construction company websites', 'project portfolio', 'building permits', 'construction marketing'],
+        'measurementTechnique': 'A random 80,000 of 385,126 contractor web addresses in open map listings; public WordPress dates; exact name matching to open building permit files within 60 km; samples checked by hand and in a phone browser',
+        'variableMeasured': ['Months since the newest job was added', 'Months since the newest photo was added', 'Share of jobs added in the first 60 days',
+                             'Addresses with permits since the newest job', 'Websites whose only jobs came with the theme', 'Words on a job page', 'Homepage checks'],
+        'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv',
+                          'contentUrl': f'{SITE}{CLOSEOUT_STUDY}contractor-website-study-2026.csv'}],
+    },
+]
+
 
 # ---------------------------------------------------------------------------
 # Page registry
@@ -438,7 +473,7 @@ PAGES = [
     # Retitled 2026-12-24 for "web design hinsdale". Across 16 suburbs' searches, homepages that name the town in the title
     # ranked in the top 5 five times out of six; inner town pages with similar links did 19 times out of 68. The old title
     # had 57 impressions and no clicks in three months. Keep "Elimenti Web Studio" in it: it backs up the site name.
-    dict(path='/', file='index.html', lastmod=ONETIME,
+    dict(path='/', file='index.html', lastmod=CLOSEOUT,
          title='Web Design in Hinsdale, IL | Elimenti Web Studio',
          description='Elimenti is a web design studio in Hinsdale, IL. We design, write and build websites for independent businesses, on WordPress you can edit or custom-coded.',
          crumbs=None, cta=False,
@@ -494,7 +529,7 @@ PAGES = [
                          audience='Businesses with a Squarespace website')]),
     # Built 2026-12-30 for people with a WordPress site who want something fixed or updated once. Small sites with a page
     # for exactly this own Google's first page for it, and ChatGPT called one "best match for one-time work" from another state.
-    dict(path='/one-time-wordpress-fixes/', file='one-time-wordpress-fixes/index.html', lastmod=ONETIME,
+    dict(path='/one-time-wordpress-fixes/', file='one-time-wordpress-fixes/index.html', lastmod=CLOSEOUT,
          title='One-Time WordPress Fixes & Updates, No Monthly Plan',
          description='One-time fixes and updates for the WordPress site you already have. One list, a price in writing, a backup first, and no redesign or monthly plan.',
          crumbs=[('WordPress websites', '/wordpress-websites/'), ('One-time WordPress fixes', '/one-time-wordpress-fixes/')],
@@ -504,7 +539,7 @@ PAGES = [
                          audience='Businesses with an existing WordPress website')]),
     # Retitled 2026-11-25 for "WordPress maintenance" searches: ChatGPT left Elimenti out of a DuPage
     # County WordPress maintenance answer and Bing's results for that search were off-topic (seo/archive/baseline-2026-11-25.md).
-    dict(path='/site-care/', file='site-care/index.html', lastmod=ONETIME,
+    dict(path='/site-care/', file='site-care/index.html', lastmod=CLOSEOUT,
          title='WordPress & Website Maintenance Services | Elimenti',
          description='WordPress maintenance and website care across the US: a monthly plan, hourly edits with no retainer or a one-time job. Five-business-day turnaround.',
          crumbs=[('Site Care', '/site-care/')],
@@ -766,7 +801,7 @@ PAGES = [
 
     # Niche expansion, added 2026-12-03. Google's results for these searches were mostly templates and
     # galleries (checked that day in a signed-in browser); construction was the exception. See seo/archive/summary-2026-12-03.md.
-    dict(path='/industries/', file='industries/index.html', lastmod=LOCAL, nav='industries',
+    dict(path='/industries/', file='industries/index.html', lastmod=CLOSEOUT, nav='industries',
          title='Website Design by Industry | Elimenti',
          description='What a website has to do in each trade we design for, from car clubs and classic car dealers to contractors, pizzerias, med spas and racquet clubs.',
          crumbs=[('Industries', '/industries/')],
@@ -801,12 +836,12 @@ PAGES = [
          schema=[service('/racquet-club-websites/', 'Pickleball, padel and tennis club website design',
                          'Websites for pickleball, padel and tennis clubs, built on WordPress or custom-coded: court booking through the tool the club already uses, membership tiers, programs, coaches, the facility and a first-visit page.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Pickleball, padel and tennis clubs')]),
-    dict(path='/construction-company-websites/', file='construction-company-websites/index.html', lastmod=CONTRACTORS,
-         title='Construction & Contractor Website Design | Elimenti',
-         description='Website design for contractors across the US: general, design-build and trade. Projects by sector, prequalification facts and license number rules.',
+    dict(path='/construction-company-websites/', file='construction-company-websites/index.html', lastmod=CLOSEOUT,
+         title='Construction Company & Contractor Website Design | Elimenti',
+         description='New websites for contractors, and finished jobs added to the one you have. Check your site, find the jobs it\'s missing and get the punch list. US-wide.',
          crumbs=[('Industries', IND), ('Construction company websites', '/construction-company-websites/')],
          schema=[service('/construction-company-websites/', 'Construction company website design and care',
-                         'Websites for general contractors, construction managers, design-build firms and trade contractors, built on WordPress or custom-coded, or care for an existing site: a project portfolio by sector with a page per project, delivery methods, prequalification facts, license numbers, subcontractor and careers pages.',
+                         'New websites for general contractors, trade contractors and remodelers across the US, built on WordPress or custom-coded, and updates to WordPress websites another firm built: finished jobs written up and published, photos prepared, menus and homepages fixed, once or as each job closes out.',
                          area=US, audience='General contractors, construction companies and trade contractors')]),
     dict(path='/pizzeria-websites/', file='pizzeria-websites/index.html', lastmod=TRADES,
          title='Pizzeria & Pizza Shop Website Design | Elimenti',
@@ -899,7 +934,7 @@ PAGES = [
                          audience='Art galleries')]),
 
     # Guides
-    dict(path='/guides/', file='guides/index.html', lastmod=ORIGINAL,
+    dict(path='/guides/', file='guides/index.html', lastmod=CLOSEOUT,
          title='Website Guides for Business Owners | Elimenti',
          description='Plain-English website guides for independent business owners, grouped by question: cost, timing, platforms, hiring, redesigns and local search.',
          crumbs=[('Guides', '/guides/')],
@@ -1037,13 +1072,15 @@ PAGES = [
          schema=[article('/guides/car-show-website-examples/', 'Car show website examples: what real event sites get right',
                          'Seven real car show, concours and cars-and-coffee websites, grouped by size, with what each does well and one fair miss. Checked November 18, 2026.',
                          NEW)]),
-    dict(path='/guides/construction-company-website-examples/', file='guides/construction-company-website-examples/index.html', lastmod=CONTRACTORS, og_type='article',
-         title='Best Contractor & Construction Websites: 25 Examples',
-         description='25 real contractor websites from across the US, with screenshots: builders, roofers, electricians and remodelers. What to copy and what each one misses.',
+    # The old title's wording came back on December 31, 2026: the December 15 rewrite dropped "Construction Company
+    # Websites" from it, and the page fell from about position 16 to 50 for that search the next day.
+    dict(path='/guides/construction-company-website-examples/', file='guides/construction-company-website-examples/index.html', lastmod=CLOSEOUT, og_type='article',
+         title='Best Construction Company & Contractor Websites for 2027',
+         description='25 real construction company websites, with screenshots: general contractors, roofers, electricians and remodelers. What to copy and what each one misses.',
          crumbs=[('Guides', '/guides/'), ('Contractor website examples', '/guides/construction-company-website-examples/')],
-         schema=[article('/guides/construction-company-website-examples/', 'The best contractor and construction company websites: 25 real examples',
+         schema=[article('/guides/construction-company-website-examples/', 'Construction company website examples: what 25 contractor sites get right',
                          'Twenty-five real contractor websites from across the United States, with screenshots: general contractors, design-builders, remodelers, and roofing, mechanical and electrical contractors. What each does well, and what it misses.',
-                         VOLUME, CONTRACTORS),
+                         VOLUME, CLOSEOUT),
                  # Page order. Client work (ABN) stays out of the list.
                  examples_list('/guides/construction-company-website-examples/', 'Contractor and construction company websites reviewed in this guide', [
                      ('Hoar Construction', 'https://hoar.com/'),
@@ -1226,7 +1263,7 @@ PAGES = [
          description='We checked 150 independent business websites from the Hinsdale and Oak Brook chambers on a phone. Speed, phone links, HTTPS and platforms, in aggregate.',
          crumbs=[('Research', '/research/western-suburbs-website-report-2026/')],
          schema=RESEARCH_SCHEMA),
-    dict(path=LICENSE_PATH, file='research/contractor-license-number-study/index.html', lastmod=STUDY, og_type='article',
+    dict(path=LICENSE_PATH, file='research/contractor-license-number-study/index.html', lastmod=CLOSEOUT, og_type='article',
          title='Contractor License Numbers on Websites: 10,000 Sites Checked',
          description='We matched contractors\' websites in six states to license records and looked for the number. Results by state and trade, and what each state asks for.',
          crumbs=[('Contractor license study', LICENSE_PATH)],
@@ -1236,6 +1273,11 @@ PAGES = [
          description='We checked 4,880 custom home builders\' websites for the 16 questions buyers are told to ask. 13% mention cost and 20% give a build time. Results by state.',
          crumbs=[('Home builder study', BUILDER_STUDY)],
          schema=BUILDER_STUDY_SCHEMA),
+    dict(path=CLOSEOUT_STUDY, file='research/contractor-website-study/index.html', lastmod=CLOSEOUT, og_type='article',
+         title='Contractor Website Study: 38,918 Sites Checked | Elimenti',
+         description='The newest job in a contractor\'s online portfolio is usually 17 months old, and 1 in 17 job lists is made up. What 38,918 sites and city permits show.',
+         crumbs=[('Contractor website study', CLOSEOUT_STUDY)],
+         schema=CLOSEOUT_STUDY_SCHEMA),
 
     # Work
     dict(path='/work/', file='work/index.html', lastmod=HEADINGS, nav='work',
@@ -1254,7 +1296,7 @@ PAGES = [
                             'Elimenti designed and custom-coded the website for 1 of 1 Car Club, a private, invitation-only Porsche club based in Chicago and Dallas.',
                             {'@type': 'Organization', 'name': '1 of 1 Car Club', 'url': 'https://1of1carclub.com/'},
                             ['/assets/img/work/1-of-1-car-club-desktop-1200.webp', '/assets/img/work/1-of-1-car-club-phone.webp'])]),
-    dict(path='/work/abn-construction-group/', file='work/abn-construction-group/index.html', lastmod=SUBURBS, nav='work',
+    dict(path='/work/abn-construction-group/', file='work/abn-construction-group/index.html', lastmod=CLOSEOUT, nav='work',
          title='ABN Construction Group Website Care Case Study | Elimenti',
          description='How Elimenti keeps ABN Construction Group\'s WordPress site current: eight new project pages with facts and write-ups, and an automotive category.',
          crumbs=[('Work', '/work/'), ('ABN Construction Group', '/work/abn-construction-group/')],
@@ -1304,7 +1346,7 @@ PAGES = [
          crumbs=[('Contact', '/contact/')],
          schema=[{'@type': 'ContactPage', '@id': f'{SITE}/contact/#webpage', 'url': f'{SITE}/contact/', 'name': 'Contact Elimenti',
                   'about': PROVIDER, 'isPartOf': {'@id': f'{SITE}/#website'}}]),
-    dict(path='/privacy/', file='privacy/index.html', cta=False, lastmod=ONETIME,
+    dict(path='/privacy/', file='privacy/index.html', cta=False, lastmod=CLOSEOUT,
          title='Privacy Policy | Elimenti',
          description='How Elimenti, a Hinsdale web design studio, handles information from elimenti.com: what we collect, how we use it, who we share it with and your choices.',
          crumbs=[('Privacy Policy', '/privacy/')],
@@ -1355,9 +1397,12 @@ CTA_NOUN = {
     '/guides/local-seo-for-boutiques/': 'your boutique', '/guides/med-spa-website-cost/': 'your med spa',
     '/research/contractor-license-number-study/': 'your company',
     '/research/custom-home-builder-website-study/': 'the houses you build',
+    '/research/contractor-website-study/': 'your company',
 }
 CTA_TEXT = 'A few lines is enough. Hashim replies within one business day, and the proposal is free.'
 CTA_OVERRIDES = {
+    '/construction-company-websites/': dict(title='Send us the jobs that are missing.',
+                                            text='Or tell us you need a whole new site. Hashim replies within one business day, and the proposal is free.'),
     '/elementor-developer/': dict(title='Tell us about your Elementor site.',
                                   text='Send the site\'s address and what it needs. Hashim replies within one business day, and the proposal is free.'),
     '/squarespace-designer-chicago/': dict(title='Tell us about your Squarespace site.',
@@ -1391,7 +1436,7 @@ FOOTER_GROUPS = [
                ('/la-grange-web-design/', 'La Grange'), ('/western-springs-web-design/', 'Western Springs'),
                ('/areas/', 'All areas')]),
     ('Studio', [('/about/', 'About'), ('/faq/', 'FAQ'), ('/guides/', 'Guides'),
-                ('/research/western-suburbs-website-report-2026/', 'Website report 2026'), (LICENSE_PATH, 'Contractor license study'),
+                ('/research/western-suburbs-website-report-2026/', 'Website report 2026'), (CLOSEOUT_STUDY, 'Contractor website study'), (LICENSE_PATH, 'Contractor license study'),
                 (BUILDER_STUDY, 'Home builder study'),
                 ('/contact/', 'Contact')]),
 ]

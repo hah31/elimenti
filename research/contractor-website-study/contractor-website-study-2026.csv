@@ -1,0 +1,94 @@
+section,measure,value,unit,base
+sample,Web addresses picked at random,80000,websites,
+sample,Loaded,56523,websites,
+sample,Contractors' own websites,38918,websites,
+sample,On WordPress,17591,websites,
+sample,Newest photo dated,14554,websites,
+sample,Three or more real dated jobs,1342,websites,
+newest job,median age,16.6,months,1342
+newest job,over 6 months,69,% of websites,1342
+newest job,over 1 year,56,% of websites,1342
+newest job,over 2 years,41,% of websites,1342
+newest job,over 3 years,31,% of websites,1342
+newest job,over 5 years,18,% of websites,1342
+newest photo,median age,8.0,months,14554
+newest photo,over 6 months,55,% of websites,14554
+newest photo,over 1 year,42,% of websites,14554
+newest photo,over 2 years,28,% of websites,14554
+newest photo,over 3 years,21,% of websites,14554
+newest photo,over 5 years,12,% of websites,14554
+newest job,"jobs on the website, median",17,jobs,1342
+newest job: chart,less than a year,44,% of websites,1342
+newest job: chart,1 to 2 years,15,% of websites,1342
+newest job: chart,2 to 3 years,10,% of websites,1342
+newest job: chart,3 to 5 years,13,% of websites,1342
+newest job: chart,over 5 years,18,% of websites,1342
+stale lists,"no new job in two years, but a photo in the last six months",28,% of websites,549
+one delivery,every job added within 60 days of the first,31,% of websites,1035
+one delivery,"share of jobs added in the first 60 days, median website",62,% of jobs,1035
+made-up jobs,websites with only sample jobs,98,websites,1707
+made-up jobs,"of those, listed in the sitemap",82,websites,98
+made-up jobs,"of those, reached in two clicks from the homepage",8,websites,98
+made-up jobs,Blue Concrete House,13,websites,
+made-up jobs,Lighting Work,13,websites,
+made-up jobs,Commercial Maintenance Contract,11,websites,
+made-up jobs,The Langham Hotel,8,websites,
+made-up jobs,London Velodrome,5,websites,
+made-up jobs,Manchester Airport,5,websites,
+made-up jobs,Oxford University,5,websites,
+made-up jobs,Singapore Skyrise,5,websites,
+made-up jobs,Running & Spinning,5,websites,
+made-up jobs,Dubai Hotel,4,websites,
+made-up jobs,Leather Drawstring Pouch,3,websites,
+permits since the newest job (newest job over two years old),median addresses,9,addresses,135
+permits since the newest job (newest job over two years old),none,12,% of contractors,135
+permits since the newest job (newest job over two years old),1 to 4 addresses,24,% of contractors,135
+permits since the newest job (newest job over two years old),5 to 9 addresses,19,% of contractors,135
+permits since the newest job (newest job over two years old),10 to 19 addresses,19,% of contractors,135
+permits since the newest job (newest job over two years old),20 or more addresses,25,% of contractors,135
+permits since the newest job (newest job over two years old),at least one permit,88,% of contractors,135
+permits since the newest job (newest job over two years old),a permit in 2026,62,% of contractors,135
+permits since the newest job (newest job over two years old),most addresses,404,addresses,135
+permits since the newest job (newest job over two years old),"jobs on the website, median",16,jobs,135
+permits since the newest job (newest job over two years old),"age of the newest job, median",46,months,135
+permit matching,same phone as the listing,60,% of matches with a phone on both,2060
+permit matching,same phone or ZIP code as the listing,83,% of matches with a phone on both,2060
+by trade: newest job,General contractors and builders,15.8,months (median),874
+by trade: no job in two years,General contractors and builders,39,% of websites,874
+by trade: newest photo,General contractors and builders,8.5,months (median),6175
+by trade: newest job,Roofers,13.4,months (median),100
+by trade: no job in two years,Roofers,39,% of websites,100
+by trade: newest photo,Roofers,5.8,months (median),1728
+by trade: newest job,Electricians,24.9,months (median),63
+by trade: no job in two years,Electricians,51,% of websites,63
+by trade: newest photo,Electricians,11.0,months (median),1081
+by trade: newest job,Heating and cooling,28.7,months (median),47
+by trade: no job in two years,Heating and cooling,55,% of websites,47
+by trade: newest photo,Heating and cooling,5.7,months (median),1970
+by trade: newest photo,Plumbers,5.8,months (median),1119
+by trade: newest job,Painters,16.6,months (median),37
+by trade: no job in two years,Painters,38,% of websites,37
+by trade: newest photo,Painters,8.7,months (median),476
+by trade: newest job,Concrete and masonry,28.2,months (median),45
+by trade: no job in two years,Concrete and masonry,51,% of websites,45
+by trade: newest photo,Concrete and masonry,11.7,months (median),422
+by trade: newest job,Remodelers,6.5,months (median),53
+by trade: no job in two years,Remodelers,23,% of websites,53
+by trade: newest photo,Remodelers,3.7,months (median),377
+by trade: newest photo,Flooring,11.3,months (median),224
+by trade: newest job,Excavation and paving,18.0,months (median),34
+by trade: no job in two years,Excavation and paving,44,% of websites,34
+by trade: newest photo,Excavation and paving,15.9,months (median),467
+job pages,median words,55,words,5108
+job pages,ten words or fewer,32,% of pages,5108
+job pages,gives a size,20,% of pages,5108
+job pages,says how long it took (estimate),5,% of pages,5108
+job pages,names the date it had to be ready for (found by reading),13,pages,5108
+homepages,says trusted near the top,20,% of websites,38918
+homepages,says craftsmanship near the top,13,% of websites,38918
+homepages,title starts with Home,10.5,% of websites,38918
+homepages,asks Google not to list it,1.2,% of websites,38918
+homepages,stock library name on a photo file,12,% of websites,38918
+homepages,main heading missing or names no trade (estimate),35,% of websites,532
+homepages,phone number shown but not a link,14,% of websites showing one,464
+homepages,copyright year is old,26,% of websites showing one,380

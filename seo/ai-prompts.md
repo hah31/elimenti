@@ -97,6 +97,9 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | P76 | I run a custom home building company and need a new website. Who should I hire to design it? | `/custom-home-builder-websites/`, no place named (added December 31) |
 | P77 | I run a custom home building company in Charlotte, NC. Which web designers specialize in custom home builders and work with companies anywhere in the US? | `/custom-home-builder-websites/`, nationally (added December 31) |
 | P78 | What are the best custom home builder websites to look at for ideas? | `/guides/custom-home-builder-website-examples/` (added December 31) |
+| P79 | I run a commercial construction company and our website is years out of date. Who should I hire to fix it or build a new one? We work with companies anywhere in the US. | `/construction-company-websites/`, nationally (added December 31) |
+| P80 | My construction company's website was built by another firm on WordPress and hasn't had a new project added in three years. Who can add our recent projects to it without a full redesign? | `/construction-company-websites/`, no place named (added December 31) |
+| P81 | I run a general contracting company in Dallas, Texas. Someone else built our WordPress website and it's out of date. Which companies update contractor websites and add project pages, for clients anywhere in the US? | `/construction-company-websites/`, nationally (added December 31) |
 
 ## Log
 
@@ -209,3 +212,6 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-12-31 | ChatGPT (logged out) | P76 | Yes | 1 | elimenti.com/custom-home-builder-websites/. "My first call". It assumed Downers Grove from the laptop's location, so this is a local answer to a national question. Baseline before the rebuild. |
 | 2026-12-31 | ChatGPT (logged out) | P77 | No | | Coulee Creative, Matt Gerber Designs, Harry & Ally, Mojo, Red Spot Design, Critical Mass, Locke Hollow, 10 Hats. Baseline before the rebuild. |
 | 2026-12-31 | ChatGPT (logged out) | P78 | No | | Six builders' own sites, linked directly, with no list or guide as a source. Baseline before the examples guide. |
+| 2026-12-31 | ChatGPT (logged out) | P79 | No | | EDUCO, Jacob Tyler, Huemor, Trajectory, The Brand Constructors. One run. Baseline before the contractor page's rewrite. |
+| 2026-12-31 | ChatGPT (logged out) | P80 | Yes | 1 ("Strongest match") | elimenti.com. Then AdverGroup, Milkweed Web, A&B Consulting. It assumed Downers Grove from the laptop's location. Still quotes old hourly and monthly prices. One run. |
+| 2026-12-31 | ChatGPT (logged out) | P81 | Yes | 1 ("Best match for your request") | elimenti.com/construction-company-websites/, for the eight project pages on ABN's site. Then Contractor Gorilla, Gravitate, Digital Silk, Jacob Tyler. The first national question where Elimenti comes first. One run. |
