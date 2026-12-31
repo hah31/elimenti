@@ -375,7 +375,8 @@ LICENSE_SCHEMA = [
         'isAccessibleForFree': True,
         'datePublished': STUDY,
         'temporalCoverage': '2026-12-24',
-        'spatialCoverage': [{'@type': 'State', 'name': n} for n in ('California', 'Florida', 'Illinois', 'Oregon', 'Texas', 'Washington')],
+        # Always the plain type Place: Google rejects its subtypes here (State, Country), and schema.org rejects plain text.
+        'spatialCoverage': [{'@type': 'Place', 'name': n} for n in ('California', 'Florida', 'Illinois', 'Oregon', 'Texas', 'Washington')],
         'keywords': ['contractor license number', 'contractor websites', 'contractor advertising rules', 'roofing', 'HVAC', 'electricians'],
         'measurementTechnique': 'State license lists matched to open map listings; homepage and up to six more pages read per site; a random subset checked in a browser with text recognition',
         'variableMeasured': ['Share of websites with no license number', 'Share showing the firm\'s own current number',
@@ -407,7 +408,7 @@ BUILDER_STUDY_SCHEMA = [
         'isAccessibleForFree': True,
         'datePublished': BUILDERS,
         'temporalCoverage': '2026-12-31',
-        'spatialCoverage': {'@type': 'Country', 'name': 'United States'},
+        'spatialCoverage': {'@type': 'Place', 'name': 'United States'},
         'keywords': ['custom home builders', 'home builder websites', 'questions to ask a home builder', 'custom home cost per square foot', 'custom home build time'],
         'measurementTechnique': 'Builders found in open map listings; up to 15 pages read per website; written rules for 16 questions, with every price and build time read one by one and samples of the rest checked by hand',
         'variableMeasured': ['Share of websites that answer each of 16 buyer questions', 'Cost per square foot given', 'Build time given',
