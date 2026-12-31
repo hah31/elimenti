@@ -1216,17 +1216,15 @@ PAGES = [
     # Studio
     # Title deliberately avoids "Hinsdale web design": Google was ranking this page for that search
     # instead of /hinsdale-web-design/ (checked 2026-11-18).
-    dict(path='/about/', file='about/index.html', lastmod=LOCAL, nav='about',
+    dict(path='/about/', file='about/index.html', lastmod='2026-12-30', nav='about',
          title='About Elimenti | Who Runs the Studio',
-         description='Elimenti is run by Hashim H., an Illinois engineering student from the Hinsdale area. How the studio works, and why it builds on WordPress or custom code.',
+         description='Elimenti is run by Hashim H., who is from the Hinsdale area. How the studio works, and why it builds on WordPress or custom code.',
          crumbs=[('About', '/about/')],
          schema=[{'@type': 'AboutPage', '@id': f'{SITE}/about/#webpage', 'url': f'{SITE}/about/', 'name': 'About Elimenti',
                   'about': PROVIDER, 'mainEntity': {'@id': f'{SITE}/about/#founder'}, 'isPartOf': {'@id': f'{SITE}/#website'}},
                  {'@type': 'Person', '@id': f'{SITE}/about/#founder', 'name': 'Hashim H.', 'jobTitle': 'Founder',
                   'url': f'{SITE}/about/', 'worksFor': PROVIDER,
-                  'description': 'Founder of Elimenti. Designs websites for independent businesses, built on WordPress or custom-coded. Engineering student at the University of Illinois.',
-                  'affiliation': {'@type': 'CollegeOrUniversity', 'name': 'University of Illinois Urbana-Champaign',
-                                  'sameAs': 'https://en.wikipedia.org/wiki/University_of_Illinois_Urbana-Champaign'},
+                  'description': 'Founder of Elimenti. Designs websites for independent businesses, built on WordPress or custom-coded.',
                   'knowsAbout': ['Web design', 'WordPress', 'Copywriting', 'Website performance']}]),
     dict(path='/faq/', file='faq/index.html', lastmod=ONETIME, nav='faq',
          title='Web Design FAQ: Cost, Timing, Ownership | Elimenti',
