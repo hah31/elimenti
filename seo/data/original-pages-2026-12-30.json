@@ -1,0 +1,128 @@
+{
+  "read": "2026-12-30",
+  "note": "Totals only. Working folders name businesses and stay out of this public repo. Methods: seo/data/README.md.",
+  "designers": {
+    "page": "/interior-designer-websites/",
+    "list": "AD100 (Architectural Digest)",
+    "tried": 100,
+    "read": 86,
+    "contact_route_found": 75,
+    "with_inquiry_form": 17,
+    "email_without_form": 58,
+    "forms_asking_budget": 2,
+    "fee_or_minimum_found": 0,
+    "with_page_per_project": 52,
+    "median_projects_linked": 22,
+    "median_photos_on_project_page": 14,
+    "homepage_comparison": "groups.ad100_designers and groups.other_designers_and_architects in high-end-homepages-2026-12-24.json"
+  },
+  "med_spas": {
+    "page": "/guides/med-spa-website-cost/",
+    "directory": "Overture Maps places, release 2026-12-16.0, medical_spa",
+    "frame": 15284,
+    "drawn": 420,
+    "counted": 231,
+    "pages_quartiles": [
+      17,
+      31,
+      53
+    ],
+    "treatment_or_service_pages_quartiles": [
+      7,
+      18,
+      33
+    ],
+    "bands": {
+      "10_or_fewer": 34,
+      "11_to_25": 56,
+      "26_to_50": 79,
+      "over_50": 62
+    },
+    "homepage_links_to_known_booking_tool": 80,
+    "working_med_spa_sites": 251
+  },
+  "wordpress_updates_2026": {
+    "page": "/site-care/",
+    "wordpress_core": 16,
+    "elementor": 49,
+    "essential-addons-for-elementor-lite": 41,
+    "elementskit-lite": 33,
+    "seo-by-rank-math": 30,
+    "woocommerce": 29,
+    "wordpress-seo": 26,
+    "google-site-kit": 25,
+    "contact-form-7": 12
+  },
+  "local_wordpress": {
+    "page": "/site-care/",
+    "area": "in and around DuPage County, IL (a box, not the county line)",
+    "frame": 21701,
+    "drawn": 1500,
+    "read": 891,
+    "on_wordpress": 339,
+    "version_shown": 230,
+    "newest_patch_for_their_version": 207,
+    "elementor_version_shown": 90,
+    "elementor_over_6_months_old": 19,
+    "elementor_over_12_months_old": 11,
+    "sites_with_elementor_files": 86,
+    "median_2026_updates_visible_free_plugins_on_elementor_sites": 79
+  },
+  "build_test": {
+    "page": "/custom-websites/",
+    "source_page": "/concepts/interior-designer/",
+    "lighthouse": "13.9.1 mobile",
+    "runs_each": 9,
+    "wordpress": "7.2, default theme",
+    "elementor": "4.4.6 with Hello Elementor",
+    "custom": {
+      "score": 100,
+      "range": [
+        97,
+        100
+      ],
+      "files": 12,
+      "code_kb": 8,
+      "font_kb": 85,
+      "lcp_s": 1.7
+    },
+    "block_editor": {
+      "score": 97,
+      "range": [
+        92,
+        99
+      ],
+      "files": 18,
+      "code_kb": 37,
+      "font_kb": 138,
+      "lcp_s": 2.3
+    },
+    "elementor_default": {
+      "score": 90,
+      "range": [
+        87,
+        96
+      ],
+      "files": 37,
+      "code_kb": 140,
+      "font_kb": 91,
+      "lcp_s": 1.9
+    },
+    "elementor_tuned": {
+      "score": 94,
+      "range": [
+        90,
+        95
+      ],
+      "files": 36,
+      "code_kb": 138,
+      "font_kb": 58,
+      "lcp_s": 1.7
+    },
+    "photo_kb": {
+      "custom": 276,
+      "block_editor": 384,
+      "elementor": 374
+    }
+  }
+}

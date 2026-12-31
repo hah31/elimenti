@@ -95,6 +95,8 @@ SQUARESPACE = '2026-12-24'
 # (seo/data/*-2026-12-24.json), photos and first-hand notes on the car show page, and "most projects launch" gone
 # from every page. The reasoning is in the pull request; the bets are in seo/STATUS.md.
 ORIGINAL = '2026-12-24'
+# Four service and guide pages rebuilt around our own counts and a build test (seo/data/original-pages-2026-12-30.json)
+COUNTED = '2026-12-30'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -403,7 +405,7 @@ PAGES = [
          schema=[]),
 
     # Services
-    dict(path='/custom-websites/', file='custom-websites/index.html', lastmod=ORIGINAL,
+    dict(path='/custom-websites/', file='custom-websites/index.html', lastmod=COUNTED,
          title='Custom Website Design for Independent Businesses | Elimenti',
          description='Custom-designed websites for independent businesses across the US, built on WordPress or custom-coded. Copywriting and a basic SEO setup are included.',
          crumbs=[('Custom websites', '/custom-websites/')],
@@ -452,7 +454,7 @@ PAGES = [
                          audience='Businesses with a Squarespace website')]),
     # Retitled 2026-11-25 for "WordPress maintenance" searches: ChatGPT left Elimenti out of a DuPage
     # County WordPress maintenance answer and Bing's results for that search were off-topic (seo/archive/baseline-2026-11-25.md).
-    dict(path='/site-care/', file='site-care/index.html', lastmod=CONTRACTORS,
+    dict(path='/site-care/', file='site-care/index.html', lastmod=COUNTED,
          title='WordPress & Website Maintenance Services | Elimenti',
          description='WordPress maintenance and website care for businesses across the US: a monthly plan or hourly edits, updates and backups, five-business-day turnaround.',
          crumbs=[('Site Care', '/site-care/')],
@@ -633,7 +635,7 @@ PAGES = [
          schema=[service('/financial-advisor-websites/', 'Financial advisor website design',
                          'Websites for independent financial advisors, RIAs and wealth management firms, built on WordPress or custom-coded: who the firm serves and how it is paid, a bio per advisor, Form CRS and BrokerCheck links where the rules expect them, testimonial and performance disclosures designed into the layout, and every draft ready for compliance review.',
                          area=[{'@type': 'Country', 'name': 'United States'}], audience='Financial advisors, RIAs and wealth management firms')]),
-    dict(path='/interior-designer-websites/', file='interior-designer-websites/index.html', lastmod=TRADES,
+    dict(path='/interior-designer-websites/', file='interior-designer-websites/index.html', lastmod=COUNTED,
          title='Website Design for Interior Designers | Elimenti',
          description='Website design for interior designers in Hinsdale, Western Springs and US-wide: project pages, a clear process and an inquiry form that qualifies.',
          crumbs=[('Industries', IND), ('Interior designer websites', '/interior-designer-websites/')],
@@ -937,13 +939,13 @@ PAGES = [
          schema=[article('/guides/how-long-does-a-website-take/', 'How long it takes to build a website',
                          'Four to eight weeks is the middle answer from 175 US web design firms. See how price changes the wait, when the clock starts and what adds weeks.',
                          TODAY, ORIGINAL)]),
-    dict(path='/guides/med-spa-website-cost/', file='guides/med-spa-website-cost/index.html', lastmod=CHANGED, og_type='article',
-         title='Med Spa Website Cost: Prices and an Example | Elimenti',
-         description='What a med spa website costs: market prices, what drives the price, a first-year budget line by line and the patient-privacy items to plan for.',
+    dict(path='/guides/med-spa-website-cost/', file='guides/med-spa-website-cost/index.html', lastmod=COUNTED, og_type='article',
+         title='Med Spa Website Cost: Prices by Page Count | Elimenti',
+         description='What a med spa website costs by size: published prices from eight firms, page counts from 231 med spa sites and a first-year budget, line by line.',
          crumbs=[('Guides', '/guides/'), ('Med spa website cost', '/guides/med-spa-website-cost/')],
          schema=[article('/guides/med-spa-website-cost/', 'What a med spa website costs',
-                         'What a med spa website costs: market prices, what drives the price, a first-year budget line by line and the patient-privacy items to plan for.',
-                         TODAY, CHANGED)]),
+                         'What a med spa website costs by size: published prices from eight firms, page counts from 231 med spa sites and a first-year budget, line by line.',
+                         TODAY, COUNTED)]),
     dict(path='/guides/local-seo-for-boutiques/', file='guides/local-seo-for-boutiques/index.html', lastmod=ORIGINAL, og_type='article',
          title='Local SEO for Boutiques in the Suburbs | Elimenti',
          description='Local SEO for an independent boutique: your Google Business Profile, reviews, the pages worth having and the small website fixes that make the phone ring.',
