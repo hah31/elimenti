@@ -123,7 +123,7 @@ The 90-day plan Hashim approved on December 15, 2026 (Claude Doc "Elimenti natio
 
 **Hashim's calls** (memory is the source if this file disagrees):
 
-- A page for one-time fixes and updates on WordPress sites people already have (December 30).
+- A page for one-time fixes and updates on WordPress sites people already have (December 30). Its promises are confirmed: a capped or fixed price with no amounts published, a free repeat fix for 30 days, and a confidentiality agreement on request.
 - Weight WordPress work heavily, and aim builds at niches that pay more than food trucks (December 19).
 - Get to #1 for "web design hinsdale" and "wordpress web design hinsdale il", and beat the competitors ahead of Elimenti in Hinsdale and Oak Brook (December 20 and 24).
 - The dollar budget brackets on the contact and homepage forms stay. The amounts load when a visitor uses the field, so they're not in the page's HTML (December 20).
@@ -201,8 +201,6 @@ He sometimes submits pages to Brave and Google himself. Before submitting, ask w
 
 Questions Claude has put to him (check memory for an answer before asking again):
 
-- Is "a fixed price, or an hourly estimate with a cap" fine as standing policy for one-time jobs? It's on the new page and `/faq/`. Asked December 30.
-- Would he fix something again for free if it breaks within a set time, and sign a confidentiality agreement when a firm asks? Seven of the 17 competing pages offer a guarantee, and the page stays silent on both until he says. Asked December 30.
 - Should the example guides offer a free "three written fixes" review? Asked December 15.
 - Cover the North Shore ("web design evanston", 260 a month)? Asked December 14.
 
