@@ -158,3 +158,29 @@ Totals behind `/one-time-wordpress-fixes/`. Totals only: the work folders hold f
 **`help_requests`.** Every question started from September 1 to December 30, 2026 in WordPress.org's "Fixing WordPress" forum. `one_time/forum_list.py` lists them and `one_time/forum_posts.py` saves the first post of each. Each post was read and given one main complaint. `label_check` is a second, separate reading of 50 of them. `started_after` covers only the 80 posts that say what happened just before. People who ask there looked for free help themselves, so it shows what they get stuck on, not how often each thing breaks across all WordPress sites. Another firm published a similar count (419 requests) on December 24, 2026, so don't call this one the first.
 
 **`agencies`.** US agencies on WP Engine's public partner directory. `one_time/agencies.py` reads the directory, then each agency's homepage and up to eight pages about support, fixes, prices or services; 37 of the 292 sites refused or couldn't be read. The four `say_`/`sell_` counts were made by reading those pages, and a passing mention was enough. They're floors, because a firm may take one-off work and not say so. `say_both` is the overlap of the two counts above it. `budget_size` is the size the directory shows for each agency; one shows none.
+
+## Custom home builder website study, December 31, 2026 (`custom-home-builders-2026-summary.json`)
+
+Totals behind `/research/custom-home-builder-website-study/`, and the percentages in the kitchen table test on `/custom-home-builder-websites/`. Totals only: the working folder names businesses, so it's **never** committed. The per-site scores were given privately to the owner.
+
+**The 16 questions.** 40 published lists of what to ask a home builder (`checklists.sources` has every title and link), 469 questions, each sorted by subject. The 16 subjects that at least 11 lists ask about are in `questions`; `checklists` there is how many of the 40 ask. A second reading of 130 of the sorted questions agreed on 126.
+
+**The builders.** Overture Maps places, release 2026-12-16.0. `funnel` goes from listings to websites to the 4,880 kept. A site counts when its own title, description or main heading says it builds custom homes and it isn't another trade, a national builder or a directory. 1,154 doubtful ones were read one at a time.
+
+| Key | Meaning |
+|---|---|
+| `questions.X.found_pct` | Sites where the written rule found an answer, before any correction |
+| `questions.X.share_pct` | The figure the pages use. For cost and build time, every match was read and the wrong ones dropped; then every site that mentioned money or months and hadn't matched was read again, which added 83 prices and 101 build times (`second_pass`). For the rest, 40 matches and 40 non-matches were checked and the share corrected for both kinds of mistake (`checked`) |
+| `extra` | Two follow-ups: a warranty with its length, and what happens when something needs fixing |
+| `score` | Questions answered per site, from the rules. `counts[i]` is how many sites answer exactly i; `pct_below[i]` is the share that answer fewer than i, which the test uses |
+| `combined` | `neither_pct` is no price and no build time. The "2%" on the study page is `all_six_confirmed` plus `one_short_that_qualify`, over 4,880. `none_of_six_found_pct` is too high: 22 of 100 silent sites checked by hand had something, so say "about four in ten" |
+| `price`, `time` | What the sites that answer say. Medians of the low and high ends. `other_kinds` are sites with dollar amounts that don't answer the question: homes for sale, budget menus in a form, a national average |
+| `faq` | Sites with a questions page against sites without. A pattern, not a cause |
+| `forum` | Houzz "Building a Home" threads started 2024 to 2026. Usernames and threads stay out of the repo |
+| `project_pages` | Pages about one finished house. `none` is no size, no year and no architect |
+| `first_screen` | 400 random homepages opened in a browser and labeled by eye; 347 could be used |
+| `states` | States with 60 or more builders. `margin` is the 95% margin on `neither_pct` |
+
+**Limits.** Text only: an answer inside a video, PDF or picture is missed. 1,464 sites turned the reader away. It isn't a random sample of builders, because builders with no website or no map listing aren't in it. The rules measure whether a site says something, not whether it's a good answer.
+
+The scripts are in `seo/tools/research/home_builders/pipeline/`, numbered in order; they read and write a private folder named in `BUILDER_STUDY_DIR`. The list of national builders left out isn't in the repo. After a new summary, run `study_page.py` (page and CSV), `test_block.py` (the test), `pictures.py` (the PNGs), then `build.py`.

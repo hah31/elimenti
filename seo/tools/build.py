@@ -101,6 +101,9 @@ COUNTED = '2026-12-30'
 # short form, and Site Care, the contact page and the FAQ pointed at it. Counts: seo/data/one-time-wordpress-2026-12-30.json.
 # The reasoning is in the pull request; the bets are in seo/STATUS.md.
 ONETIME = '2026-12-30'
+# The custom home builder round: the study of 4,880 builders' websites, the rebuilt service page with the
+# kitchen table test, the examples guide and the concept's cost and time page.
+BUILDERS = '2026-12-31'
 
 PHONE_DISPLAY = '(630) 509-8822'
 PHONE_TEL = '+16305098822'
@@ -383,6 +386,37 @@ LICENSE_SCHEMA = [
     },
 ]
 
+BUILDER_STUDY = '/research/custom-home-builder-website-study/'
+BUILDER_STUDY_SCHEMA = [
+    article(BUILDER_STUDY, 'We read 4,880 custom home builders\' websites',
+            'Which of the 16 questions buyers are told to ask a home builder get an answer on 4,880 custom home builders\' own websites, with cost, build time, the words on the homepage and results by state.',
+            BUILDERS),
+    {
+        '@type': 'Dataset',
+        '@id': f'{SITE}{BUILDER_STUDY}#dataset',
+        'name': 'What custom home builders\' websites say, 2026',
+        'description': ('Aggregate results from reading the websites of 4,880 custom home builders in the United States on December 31, 2026. '
+                        'Forty published lists of questions to ask a home builder were sorted into 16 subjects, and each website was checked for '
+                        'an answer to each one. The download gives the share of websites that answer each question, what they say about cost and '
+                        'build time, homepage wording, pages about finished homes, website platforms and results for 28 states. Businesses are '
+                        'not named; the download contains totals only.'),
+        'url': f'{SITE}{BUILDER_STUDY}',
+        'creator': DATASET_ORG,
+        'publisher': DATASET_ORG,
+        'license': 'https://creativecommons.org/licenses/by/4.0/',
+        'isAccessibleForFree': True,
+        'datePublished': BUILDERS,
+        'temporalCoverage': '2026-12-31',
+        'spatialCoverage': {'@type': 'Country', 'name': 'United States'},
+        'keywords': ['custom home builders', 'home builder websites', 'questions to ask a home builder', 'custom home cost per square foot', 'custom home build time'],
+        'measurementTechnique': 'Builders found in open map listings; up to 15 pages read per website; written rules for 16 questions, with every price and build time read one by one and samples of the rest checked by hand',
+        'variableMeasured': ['Share of websites that answer each of 16 buyer questions', 'Cost per square foot given', 'Build time given',
+                             'Questions answered per website', 'Words used on the homepage', 'Details given on pages about finished homes', 'Website platform'],
+        'distribution': [{'@type': 'DataDownload', 'encodingFormat': 'text/csv',
+                          'contentUrl': f'{SITE}{BUILDER_STUDY}custom-home-builder-website-study-2026.csv'}],
+    },
+]
+
 
 # ---------------------------------------------------------------------------
 # Page registry
@@ -656,13 +690,13 @@ PAGES = [
          crumbs=[('Industries', IND), ('Interior designer websites', '/interior-designer-websites/')],
          schema=[service('/interior-designer-websites/', 'Interior designer website design',
                          'Websites for interior designers, built on WordPress or custom-coded: project pages, a clear process and an inquiry form that qualifies.', audience='Interior designers')]),
-    dict(path='/custom-home-builder-websites/', file='custom-home-builder-websites/index.html', lastmod=LANDSCAPERS,
+    dict(path='/custom-home-builder-websites/', file='custom-home-builder-websites/index.html', lastmod=BUILDERS,
          title='Custom Home Builder Website Design, US-Wide | Elimenti',
-         description='Website design for custom home builders in Hinsdale, Western Springs and US-wide: galleries by type of work, a process page and a clear service area.',
+         description='Website design for custom home builders anywhere in the US, plus a free test: the 16 questions buyers ask, and what to write for each one.',
          crumbs=[('Industries', IND), ('Home builder websites', '/custom-home-builder-websites/')],
          schema=[service('/custom-home-builder-websites/', 'Custom home builder website design',
-                         'Websites for custom home builders, built on WordPress or custom-coded: galleries split by type of work, a process page and a clear service area.',
-                         area=US, audience='Custom home builders')]),
+                         'Websites for custom home builders and design-build firms anywhere in the US, designed and written by Elimenti on WordPress or custom-coded: a page for every finished house, a cost and contract page, the process with its months, the warranty, and homes or lots for sale.',
+                         area=US, audience='Custom home builders and design-build firms')]),
     dict(path='/landscape-design-websites/', file='landscape-design-websites/index.html', lastmod=LANDSCAPERS,
          title='Landscaping Website Design & Lawn Care Websites | Elimenti',
          description='Website design for landscapers, design-build firms and lawn care companies near Chicago and US-wide: projects, prices, towns and license numbers.',
@@ -876,9 +910,9 @@ PAGES = [
                       '/guides/questions-to-ask-a-web-designer/', '/guides/web-designer-disappeared/',
                       '/guides/taking-over-a-wordpress-site/', '/guides/website-redesign-vs-refresh/', '/guides/what-makes-a-website-look-high-end/',
                       '/guides/local-seo-for-boutiques/', '/guides/car-club-website-examples/',
-                      '/guides/car-club-website-builders/', '/guides/car-show-website-examples/', '/guides/construction-company-website-examples/',
+                      '/guides/car-club-website-builders/', '/guides/car-show-website-examples/', '/guides/construction-company-website-examples/', '/guides/custom-home-builder-website-examples/',
                       '/guides/landscaping-website-examples/', '/guides/catering-website-examples/', '/guides/food-truck-website-examples/', '/guides/salon-website-examples/',
-                      '/research/western-suburbs-website-report-2026/', LICENSE_PATH)]}]),
+                      '/research/western-suburbs-website-report-2026/', LICENSE_PATH, BUILDER_STUDY)]}]),
     dict(path='/guides/website-cost-western-suburbs/', file='guides/website-cost-western-suburbs/index.html', lastmod=ORIGINAL, og_type='article',
          title='Web Design Cost in Chicago: 2026 Website Prices | Elimenti',
          description='What web design costs in Chicago in 2026: builder plans, agency quotes and upkeep, each price with its source, and what to ask before you hire.',
@@ -1102,6 +1136,32 @@ PAGES = [
                      ("Martin's Bar-B-Que Joint", 'https://www.martinsbbqjoint.com/catering/'),
                  ])]),
 
+    dict(path='/guides/custom-home-builder-website-examples/', file='guides/custom-home-builder-website-examples/index.html', lastmod=BUILDERS, og_type='article',
+         title='Best Home Builder Websites: 16 Custom Builders | Elimenti',
+         description='The best custom home builder websites we found in 4,880, with screenshots: who puts the price, the build time, the contract and the warranty on the page.',
+         crumbs=[('Guides', '/guides/'), ('Home builder website examples', '/guides/custom-home-builder-website-examples/')],
+         schema=[article('/guides/custom-home-builder-website-examples/', 'The best custom home builder websites: 16 real examples',
+                         'Sixteen custom home builders\' websites from 12 states, with screenshots, picked from 4,880: what each one says about cost, build time, contract and warranty, what to copy, and what it misses.',
+                         BUILDERS),
+                 examples_list('/guides/custom-home-builder-website-examples/', 'Custom home builders\' websites reviewed in this guide', [
+                     ('Hearthside Homes', 'https://hearthsidehomessa.com/'),
+                     ('Stauffer & Sons Construction', 'https://staufferandsons.com/'),
+                     ('Falcon Alaska', 'https://www.falconalaska.com/'),
+                     ('Costner Building Group', 'https://costnerbuilding.com/'),
+                     ('EPG Homes', 'https://epghomesllc.com/'),
+                     ('GO Home Builders', 'https://gohomebuilders.com/'),
+                     ('Ceci Bates Custom Homes', 'https://cecibates.com/'),
+                     ('Turner & Son Homes', 'https://www.turnerandsonhomes.com/'),
+                     ('Trinity Custom Homes', 'https://sarasotacustomhomebuilder.com/'),
+                     ('Zbranek & Holt Custom Homes', 'https://www.zhcustomhomes.com/'),
+                     ('Abstract Residential Design + Build', 'https://www.abstractrd.com/'),
+                     ('Will Johnson Building Company', 'https://www.willjohnsonbuilding.com/'),
+                     ('Arjay Builders', 'https://arjaybuilders.com/'),
+                     ('Elk Ridge Custom Homes', 'https://elkridgecustomhomes.com/'),
+                     ('Stockell Custom Homes', 'https://stockellhomes.com/'),
+                     ('Attitash Builders', 'https://attitashbuilders.com/'),
+                 ])]),
+
     dict(path='/guides/food-truck-website-examples/', file='guides/food-truck-website-examples/index.html', lastmod=WORDPRESS, og_type='article',
          title='Best Food Truck Websites: 20 Real Examples | Elimenti',
          description='20 real food truck websites from across the US, with screenshots: schedules, booking pages and menus. What to copy from each, and what it misses.',
@@ -1170,6 +1230,11 @@ PAGES = [
          description='We matched contractors\' websites in six states to license records and looked for the number. Results by state and trade, and what each state asks for.',
          crumbs=[('Contractor license study', LICENSE_PATH)],
          schema=LICENSE_SCHEMA),
+    dict(path=BUILDER_STUDY, file='research/custom-home-builder-website-study/index.html', lastmod=BUILDERS, og_type='article',
+         title='Custom Home Builder Website Study: 4,880 Sites | Elimenti',
+         description='We checked 4,880 custom home builders\' websites for the 16 questions buyers are told to ask. 13% mention cost and 20% give a build time. Results by state.',
+         crumbs=[('Home builder study', BUILDER_STUDY)],
+         schema=BUILDER_STUDY_SCHEMA),
 
     # Work
     dict(path='/work/', file='work/index.html', lastmod=HEADINGS, nav='work',
@@ -1275,7 +1340,7 @@ CTA_NOUN = {
     '/classic-car-restoration-websites/': 'your shop', '/classic-car-dealer-websites/': 'your dealership',
     '/exotic-car-rental-websites/': 'your rental business', '/race-team-websites/': 'your team',
     '/car-detailing-websites/': 'your detailing business', '/construction-company-websites/': 'your company',
-    '/custom-home-builder-websites/': 'your firm', '/interior-designer-websites/': 'your studio',
+    '/custom-home-builder-websites/': 'the houses you build', '/interior-designer-websites/': 'your studio',
     '/landscape-design-websites/': 'your company', '/boutique-websites/': 'your boutique', '/menswear-store-websites/': 'your store',
     '/pizzeria-websites/': 'your pizzeria', '/catering-websites/': 'your catering business', '/wedding-venue-websites/': 'your venue',
     '/equestrian-websites/': 'your barn', '/med-spa-websites/': 'your med spa', '/salon-websites/': 'your salon', '/esthetician-websites/': 'your studio', '/financial-advisor-websites/': 'your firm', '/guides/salon-website-examples/': 'your salon', '/calligrapher-websites/': 'your work',
@@ -1284,9 +1349,11 @@ CTA_NOUN = {
     '/move-to-wordpress/': 'your current site',
     '/guides/car-club-website-examples/': 'your club', '/guides/car-club-website-builders/': 'your club',
     '/guides/car-show-website-examples/': 'your show', '/guides/construction-company-website-examples/': 'your company',
+    '/guides/custom-home-builder-website-examples/': 'the houses you build',
     '/guides/landscaping-website-examples/': 'your company', '/guides/catering-website-examples/': 'your catering business', '/guides/food-truck-website-examples/': 'your truck',
     '/guides/local-seo-for-boutiques/': 'your boutique', '/guides/med-spa-website-cost/': 'your med spa',
     '/research/contractor-license-number-study/': 'your company',
+    '/research/custom-home-builder-website-study/': 'the houses you build',
 }
 CTA_TEXT = 'A few lines is enough. Hashim replies within one business day, and the proposal is free.'
 CTA_OVERRIDES = {
@@ -1324,6 +1391,7 @@ FOOTER_GROUPS = [
                ('/areas/', 'All areas')]),
     ('Studio', [('/about/', 'About'), ('/faq/', 'FAQ'), ('/guides/', 'Guides'),
                 ('/research/western-suburbs-website-report-2026/', 'Website report 2026'), (LICENSE_PATH, 'Contractor license study'),
+                (BUILDER_STUDY, 'Home builder study'),
                 ('/contact/', 'Contact')]),
 ]
 

@@ -1,0 +1,376 @@
+section,item,measure,value,base
+questions,What have you built?,lists that ask it (of 40),20,40
+questions,What have you built?,"websites that answer it, corrected, %",84,4880
+questions,What have you built?,"found by the rule, %",89.4,4880
+questions,Can we bring our own architect?,lists that ask it (of 40),17,40
+questions,Can we bring our own architect?,"websites that answer it, corrected, %",84,4880
+questions,Can we bring our own architect?,"found by the rule, %",75.2,4880
+questions,How long have you been doing this?,lists that ask it (of 40),23,40
+questions,How long have you been doing this?,"websites that answer it, corrected, %",78,4880
+questions,How long have you been doing this?,"found by the rule, %",83.7,4880
+questions,What do your past clients say?,lists that ask it (of 40),31,40
+questions,What do your past clients say?,"websites that answer it, corrected, %",62,4880
+questions,What do your past clients say?,"found by the rule, %",58.2,4880
+questions,Who's actually on site?,lists that ask it (of 40),13,40
+questions,Who's actually on site?,"websites that answer it, corrected, %",51,4880
+questions,Who's actually on site?,"found by the rule, %",51.0,4880
+questions,"What happens, in what order?",lists that ask it (of 40),17,40
+questions,"What happens, in what order?","websites that answer it, corrected, %",48,4880
+questions,"What happens, in what order?","found by the rule, %",49.5,4880
+questions,How efficient will it be?,lists that ask it (of 40),15,40
+questions,How efficient will it be?,"websites that answer it, corrected, %",45,4880
+questions,How efficient will it be?,"found by the rule, %",43.5,4880
+questions,Is there a warranty?,lists that ask it (of 40),25,40
+questions,Is there a warranty?,"websites that answer it, corrected, %",42,4880
+questions,Is there a warranty?,"found by the rule, %",40.6,4880
+questions,Can we come and see it?,lists that ask it (of 40),11,40
+questions,Can we come and see it?,"websites that answer it, corrected, %",42,4880
+questions,Can we come and see it?,"found by the rule, %",42.1,4880
+questions,Are you licensed and insured?,lists that ask it (of 40),20,40
+questions,Are you licensed and insured?,"websites that answer it, corrected, %",36,4880
+questions,Are you licensed and insured?,"found by the rule, %",36.0,4880
+questions,How will we hear from you?,lists that ask it (of 40),13,40
+questions,How will we hear from you?,"websites that answer it, corrected, %",35,4880
+questions,How will we hear from you?,"found by the rule, %",32.0,4880
+questions,"What's included, and what's extra?",lists that ask it (of 40),18,40
+questions,"What's included, and what's extra?","websites that answer it, corrected, %",29,4880
+questions,"What's included, and what's extra?","found by the rule, %",24.5,4880
+questions,What if we change our minds?,lists that ask it (of 40),17,40
+questions,What if we change our minds?,"websites that answer it, corrected, %",21,4880
+questions,What if we change our minds?,"found by the rule, %",21.7,4880
+questions,How long will it take?,lists that ask it (of 40),23,40
+questions,How long will it take?,"websites that answer it, corrected, %",20,4880
+questions,How long will it take?,"found by the rule, %",20.5,4880
+questions,What will it cost?,lists that ask it (of 40),19,40
+questions,What will it cost?,"websites that answer it, corrected, %",13,4880
+questions,What will it cost?,"found by the rule, %",12.8,4880
+questions,Fixed price or cost plus?,lists that ask it (of 40),16,40
+questions,Fixed price or cost plus?,"websites that answer it, corrected, %",11,4880
+questions,Fixed price or cost plus?,"found by the rule, %",14.1,4880
+score,0 of 16,websites that answer this many,47,4880
+score,1 of 16,websites that answer this many,135,4880
+score,2 of 16,websites that answer this many,277,4880
+score,3 of 16,websites that answer this many,454,4880
+score,4 of 16,websites that answer this many,549,4880
+score,5 of 16,websites that answer this many,554,4880
+score,6 of 16,websites that answer this many,486,4880
+score,7 of 16,websites that answer this many,448,4880
+score,8 of 16,websites that answer this many,383,4880
+score,9 of 16,websites that answer this many,314,4880
+score,10 of 16,websites that answer this many,290,4880
+score,11 of 16,websites that answer this many,251,4880
+score,12 of 16,websites that answer this many,217,4880
+score,13 of 16,websites that answer this many,180,4880
+score,14 of 16,websites that answer this many,139,4880
+score,15 of 16,websites that answer this many,96,4880
+score,16 of 16,websites that answer this many,60,4880
+money and time,neither a price nor a build time,% of websites,74.7,4880
+money and time,a price and a build time,websites,393,4880
+money and time,"cost per square foot, low end","median, USD",250,335
+money and time,"cost per square foot, high end","median, USD",400,335
+money and time,starting price,"median, USD",700000,117
+money and time,"build time, short end","median, months",8,1000
+money and time,"build time, long end","median, months",12.0,1000
+homepage words,dream,% of homepages,59.2,4880
+homepage words,dream home,% of homepages,44.6,4880
+homepage words,quality,% of homepages,70.5,4880
+homepage words,passion,% of homepages,14.5,4880
+homepage words,exceptional,% of homepages,29.8,4880
+homepage words,one of a kind/unique,% of homepages,35.0,4880
+homepage words,award,% of homepages,18.7,4880
+homepage words,innovative,% of homepages,13.6,4880
+homepage words,vision,% of homepages,45.0,4880
+homepage words,craftsmanship,% of homepages,48.3,4880
+homepage words,attention to detail,% of homepages,33.0,4880
+homepage words,trust,% of homepages,38.0,4880
+homepage words,luxury,% of homepages,34.3,4880
+homepage words,timeless,% of homepages,11.7,4880
+homepage words,bring ... to life,% of homepages,22.3,4880
+homepage words,turn/make dream a reality,% of homepages,29.2,4880
+homepage words,concept to completion,% of homepages,25.6,4880
+homepage words,integrity,% of homepages,23.2,4880
+homepage words,family,% of homepages,13.4,4880
+homepage words,lifestyle,% of homepages,28.4,4880
+homepage words,seamless,% of homepages,18.0,4880
+homepage words,tailored,% of homepages,17.3,4880
+homepage words,excellence,% of homepages,18.7,4880
+homepage words,transparent,% of homepages,19.2,4880
+homepage words,honest,% of homepages,19.3,4880
+homepage words,exceed expectations,% of homepages,18.7,4880
+homepage words,unparalleled/unmatched,% of homepages,14.0,4880
+homepage words,elevate,% of homepages,11.4,4880
+homepage words,forever home,% of homepages,4.7,4880
+homepage phrases,build your dream home,% of homepages,19.5,4880
+homepage phrases,award-winning,% of homepages,10.2,4880
+homepage phrases,premier,% of homepages,15.3,4880
+homepage phrases,bring your vision to life,% of homepages,10.7,4880
+homepage phrases,from concept to completion,% of homepages,5.5,4880
+homepage phrases,not just a house / more than a house,% of homepages,5.2,4880
+homepage phrases,years of experience,% of homepages,18.6,4880
+homepage phrases,stand the test of time,% of homepages,5.8,4880
+homepage phrases,every step of the way,% of homepages,13.4,4880
+homepage phrases,one home at a time,% of homepages,1.1,4880
+pages about one house,say the size,% of pages,21.5,3125
+pages about one house,say the year,% of pages,6.5,3125
+pages about one house,name the architect,% of pages,16.1,3125
+pages about one house,none of the three,% of pages,65.3,3125
+pages about one house,under 25 words,% of pages,34.4,3125
+platform,WordPress,% of websites,46.2,4880
+platform,other,% of websites,18.2,4880
+platform,Wix,% of websites,12.3,4880
+platform,Squarespace,% of websites,11.2,4880
+platform,Duda,% of websites,4.3,4880
+platform,GoDaddy builder,% of websites,3.2,4880
+platform,Webflow,% of websites,2.4,4880
+states,Texas,"mention cost, %",13.8,759
+states,Texas,"give a build time, %",21.7,759
+states,Texas,"neither, %",73.6,759
+states,Texas,"margin on neither, points",3.1,759
+states,Texas,"mention a warranty, %",44.4,759
+states,Texas,"contract type, %",14.2,759
+states,Texas,"process, %",51.1,759
+states,Texas,"questions page, %",21.5,759
+states,Texas,median score of 16,6,759
+states,Florida,"mention cost, %",12.7,472
+states,Florida,"give a build time, %",19.1,472
+states,Florida,"neither, %",75.4,472
+states,Florida,"margin on neither, points",3.9,472
+states,Florida,"mention a warranty, %",37.9,472
+states,Florida,"contract type, %",10.6,472
+states,Florida,"process, %",42.8,472
+states,Florida,"questions page, %",24.2,472
+states,Florida,median score of 16,7.0,472
+states,North Carolina,"mention cost, %",14.9,276
+states,North Carolina,"give a build time, %",24.3,276
+states,North Carolina,"neither, %",71.4,276
+states,North Carolina,"margin on neither, points",5.3,276
+states,North Carolina,"mention a warranty, %",39.9,276
+states,North Carolina,"contract type, %",14.9,276
+states,North Carolina,"process, %",56.5,276
+states,North Carolina,"questions page, %",27.5,276
+states,North Carolina,median score of 16,7.0,276
+states,California,"mention cost, %",10.3,224
+states,California,"give a build time, %",17.0,224
+states,California,"neither, %",79.5,224
+states,California,"margin on neither, points",5.3,224
+states,California,"mention a warranty, %",27.7,224
+states,California,"contract type, %",18.8,224
+states,California,"process, %",47.8,224
+states,California,"questions page, %",22.3,224
+states,California,median score of 16,6.0,224
+states,Michigan,"mention cost, %",7.3,165
+states,Michigan,"give a build time, %",15.2,165
+states,Michigan,"neither, %",81.8,165
+states,Michigan,"margin on neither, points",5.9,165
+states,Michigan,"mention a warranty, %",33.3,165
+states,Michigan,"contract type, %",4.8,165
+states,Michigan,"process, %",45.5,165
+states,Michigan,"questions page, %",15.8,165
+states,Michigan,median score of 16,6,165
+states,Virginia,"mention cost, %",16.7,162
+states,Virginia,"give a build time, %",25.3,162
+states,Virginia,"neither, %",69.1,162
+states,Virginia,"margin on neither, points",7.1,162
+states,Virginia,"mention a warranty, %",42.6,162
+states,Virginia,"contract type, %",15.4,162
+states,Virginia,"process, %",55.6,162
+states,Virginia,"questions page, %",30.9,162
+states,Virginia,median score of 16,7.0,162
+states,South Carolina,"mention cost, %",16.4,152
+states,South Carolina,"give a build time, %",23.0,152
+states,South Carolina,"neither, %",71.1,152
+states,South Carolina,"margin on neither, points",7.2,152
+states,South Carolina,"mention a warranty, %",46.1,152
+states,South Carolina,"contract type, %",14.5,152
+states,South Carolina,"process, %",51.3,152
+states,South Carolina,"questions page, %",23.0,152
+states,South Carolina,median score of 16,7.0,152
+states,Wisconsin,"mention cost, %",6.1,148
+states,Wisconsin,"give a build time, %",15.5,148
+states,Wisconsin,"neither, %",81.1,148
+states,Wisconsin,"margin on neither, points",6.3,148
+states,Wisconsin,"mention a warranty, %",36.5,148
+states,Wisconsin,"contract type, %",13.5,148
+states,Wisconsin,"process, %",49.3,148
+states,Wisconsin,"questions page, %",20.9,148
+states,Wisconsin,median score of 16,6.0,148
+states,Colorado,"mention cost, %",18.4,147
+states,Colorado,"give a build time, %",33.3,147
+states,Colorado,"neither, %",64.6,147
+states,Colorado,"margin on neither, points",7.7,147
+states,Colorado,"mention a warranty, %",49.0,147
+states,Colorado,"contract type, %",28.6,147
+states,Colorado,"process, %",58.5,147
+states,Colorado,"questions page, %",30.6,147
+states,Colorado,median score of 16,8,147
+states,Ohio,"mention cost, %",19.0,142
+states,Ohio,"give a build time, %",21.8,142
+states,Ohio,"neither, %",69.0,142
+states,Ohio,"margin on neither, points",7.6,142
+states,Ohio,"mention a warranty, %",47.9,142
+states,Ohio,"contract type, %",12.7,142
+states,Ohio,"process, %",54.9,142
+states,Ohio,"questions page, %",23.2,142
+states,Ohio,median score of 16,6.0,142
+states,Georgia,"mention cost, %",17.6,131
+states,Georgia,"give a build time, %",24.4,131
+states,Georgia,"neither, %",67.9,131
+states,Georgia,"margin on neither, points",8.0,131
+states,Georgia,"mention a warranty, %",40.5,131
+states,Georgia,"contract type, %",16.8,131
+states,Georgia,"process, %",55.0,131
+states,Georgia,"questions page, %",21.4,131
+states,Georgia,median score of 16,7,131
+states,Pennsylvania,"mention cost, %",13.0,131
+states,Pennsylvania,"give a build time, %",19.8,131
+states,Pennsylvania,"neither, %",77.1,131
+states,Pennsylvania,"margin on neither, points",7.2,131
+states,Pennsylvania,"mention a warranty, %",43.5,131
+states,Pennsylvania,"contract type, %",8.4,131
+states,Pennsylvania,"process, %",55.0,131
+states,Pennsylvania,"questions page, %",22.1,131
+states,Pennsylvania,median score of 16,7,131
+states,Minnesota,"mention cost, %",13.2,121
+states,Minnesota,"give a build time, %",17.4,121
+states,Minnesota,"neither, %",76.0,121
+states,Minnesota,"margin on neither, points",7.6,121
+states,Minnesota,"mention a warranty, %",41.3,121
+states,Minnesota,"contract type, %",13.2,121
+states,Minnesota,"process, %",55.4,121
+states,Minnesota,"questions page, %",17.4,121
+states,Minnesota,median score of 16,6,121
+states,Arizona,"mention cost, %",17.8,118
+states,Arizona,"give a build time, %",22.0,118
+states,Arizona,"neither, %",69.5,118
+states,Arizona,"margin on neither, points",8.3,118
+states,Arizona,"mention a warranty, %",31.4,118
+states,Arizona,"contract type, %",18.6,118
+states,Arizona,"process, %",46.6,118
+states,Arizona,"questions page, %",28.0,118
+states,Arizona,median score of 16,6.5,118
+states,Illinois,"mention cost, %",4.4,114
+states,Illinois,"give a build time, %",10.5,114
+states,Illinois,"neither, %",87.7,114
+states,Illinois,"margin on neither, points",6.0,114
+states,Illinois,"mention a warranty, %",36.0,114
+states,Illinois,"contract type, %",7.9,114
+states,Illinois,"process, %",35.1,114
+states,Illinois,"questions page, %",21.1,114
+states,Illinois,median score of 16,5.0,114
+states,Tennessee,"mention cost, %",12.4,113
+states,Tennessee,"give a build time, %",18.6,113
+states,Tennessee,"neither, %",74.3,113
+states,Tennessee,"margin on neither, points",8.1,113
+states,Tennessee,"mention a warranty, %",43.4,113
+states,Tennessee,"contract type, %",17.7,113
+states,Tennessee,"process, %",45.1,113
+states,Tennessee,"questions page, %",23.9,113
+states,Tennessee,median score of 16,6,113
+states,Washington,"mention cost, %",7.2,111
+states,Washington,"give a build time, %",16.2,111
+states,Washington,"neither, %",81.1,111
+states,Washington,"margin on neither, points",7.3,111
+states,Washington,"mention a warranty, %",46.8,111
+states,Washington,"contract type, %",14.4,111
+states,Washington,"process, %",45.0,111
+states,Washington,"questions page, %",23.4,111
+states,Washington,median score of 16,6,111
+states,Massachusetts,"mention cost, %",13.0,92
+states,Massachusetts,"give a build time, %",16.3,92
+states,Massachusetts,"neither, %",79.3,92
+states,Massachusetts,"margin on neither, points",8.3,92
+states,Massachusetts,"mention a warranty, %",32.6,92
+states,Massachusetts,"contract type, %",18.5,92
+states,Massachusetts,"process, %",39.1,92
+states,Massachusetts,"questions page, %",18.5,92
+states,Massachusetts,median score of 16,5.0,92
+states,New Jersey,"mention cost, %",5.7,88
+states,New Jersey,"give a build time, %",18.2,88
+states,New Jersey,"neither, %",81.8,88
+states,New Jersey,"margin on neither, points",8.1,88
+states,New Jersey,"mention a warranty, %",35.2,88
+states,New Jersey,"contract type, %",12.5,88
+states,New Jersey,"process, %",40.9,88
+states,New Jersey,"questions page, %",22.7,88
+states,New Jersey,median score of 16,6.0,88
+states,New York,"mention cost, %",9.2,87
+states,New York,"give a build time, %",11.5,87
+states,New York,"neither, %",83.9,87
+states,New York,"margin on neither, points",7.7,87
+states,New York,"mention a warranty, %",23.0,87
+states,New York,"contract type, %",8.0,87
+states,New York,"process, %",33.3,87
+states,New York,"questions page, %",13.8,87
+states,New York,median score of 16,5,87
+states,Indiana,"mention cost, %",14.9,87
+states,Indiana,"give a build time, %",16.1,87
+states,Indiana,"neither, %",73.6,87
+states,Indiana,"margin on neither, points",9.3,87
+states,Indiana,"mention a warranty, %",47.1,87
+states,Indiana,"contract type, %",13.8,87
+states,Indiana,"process, %",47.1,87
+states,Indiana,"questions page, %",26.4,87
+states,Indiana,median score of 16,7,87
+states,Maryland,"mention cost, %",6.8,73
+states,Maryland,"give a build time, %",21.9,73
+states,Maryland,"neither, %",76.7,73
+states,Maryland,"margin on neither, points",9.7,73
+states,Maryland,"mention a warranty, %",42.5,73
+states,Maryland,"contract type, %",13.7,73
+states,Maryland,"process, %",46.6,73
+states,Maryland,"questions page, %",23.3,73
+states,Maryland,median score of 16,5,73
+states,Missouri,"mention cost, %",19.2,73
+states,Missouri,"give a build time, %",19.2,73
+states,Missouri,"neither, %",71.2,73
+states,Missouri,"margin on neither, points",10.4,73
+states,Missouri,"mention a warranty, %",45.2,73
+states,Missouri,"contract type, %",12.3,73
+states,Missouri,"process, %",57.5,73
+states,Missouri,"questions page, %",21.9,73
+states,Missouri,median score of 16,7,73
+states,Idaho,"mention cost, %",16.9,71
+states,Idaho,"give a build time, %",26.8,71
+states,Idaho,"neither, %",70.4,71
+states,Idaho,"margin on neither, points",10.6,71
+states,Idaho,"mention a warranty, %",54.9,71
+states,Idaho,"contract type, %",23.9,71
+states,Idaho,"process, %",56.3,71
+states,Idaho,"questions page, %",31.0,71
+states,Idaho,median score of 16,8,71
+states,Utah,"mention cost, %",16.2,68
+states,Utah,"give a build time, %",32.4,68
+states,Utah,"neither, %",66.2,68
+states,Utah,"margin on neither, points",11.2,68
+states,Utah,"mention a warranty, %",50.0,68
+states,Utah,"contract type, %",20.6,68
+states,Utah,"process, %",61.8,68
+states,Utah,"questions page, %",26.5,68
+states,Utah,median score of 16,6.0,68
+states,Iowa,"mention cost, %",13.4,67
+states,Iowa,"give a build time, %",25.4,67
+states,Iowa,"neither, %",74.6,67
+states,Iowa,"margin on neither, points",10.4,67
+states,Iowa,"mention a warranty, %",58.2,67
+states,Iowa,"contract type, %",17.9,67
+states,Iowa,"process, %",55.2,67
+states,Iowa,"questions page, %",20.9,67
+states,Iowa,median score of 16,6,67
+states,Oklahoma,"mention cost, %",18.0,61
+states,Oklahoma,"give a build time, %",21.3,61
+states,Oklahoma,"neither, %",73.8,61
+states,Oklahoma,"margin on neither, points",11.0,61
+states,Oklahoma,"mention a warranty, %",52.5,61
+states,Oklahoma,"contract type, %",13.1,61
+states,Oklahoma,"process, %",55.7,61
+states,Oklahoma,"questions page, %",37.7,61
+states,Oklahoma,median score of 16,7,61
+states,Alabama,"mention cost, %",4.9,61
+states,Alabama,"give a build time, %",23.0,61
+states,Alabama,"neither, %",75.4,61
+states,Alabama,"margin on neither, points",10.8,61
+states,Alabama,"mention a warranty, %",31.1,61
+states,Alabama,"contract type, %",8.2,61
+states,Alabama,"process, %",37.7,61
+states,Alabama,"questions page, %",23.0,61
+states,Alabama,median score of 16,5,61
