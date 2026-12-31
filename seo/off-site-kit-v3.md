@@ -76,5 +76,5 @@ Why: for "who can do a one-time fix on our WordPress site", ChatGPT cited `/site
 
 **One line for an "about" text:** We also take one-time jobs on WordPress sites other people built: one list of fixes and updates, a price in writing, no monthly plan.
 
-**WP Engine's agency program** is worth a look. Its directory put a small western suburbs firm into both of ChatGPT's answers when no town was named. Read the current terms before joining.
+**WP Engine's agency directory** put a small western suburbs firm into both of ChatGPT's answers when no town was named. Joining the program is free and freelancers can apply, but on December 30 its comparison table gave the directory listing from the Preferred tier, which takes three referral submissions: https://wpengine.com/agency-partner-program/
 
