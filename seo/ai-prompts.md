@@ -215,3 +215,8 @@ A monthly hand check of whether AI answer engines mention Elimenti, and which so
 | 2026-12-31 | ChatGPT (logged out) | P79 | No | | EDUCO, Jacob Tyler, Huemor, Trajectory, The Brand Constructors. One run. Baseline before the contractor page's rewrite. |
 | 2026-12-31 | ChatGPT (logged out) | P80 | Yes | 1 ("Strongest match") | elimenti.com. Then AdverGroup, Milkweed Web, A&B Consulting. It assumed Downers Grove from the laptop's location. Still quotes old hourly and monthly prices. One run. |
 | 2026-12-31 | ChatGPT (logged out) | P81 | Yes | 1 ("Best match for your request") | elimenti.com/construction-company-websites/, for the eight project pages on ABN's site. Then Contractor Gorilla, Gravitate, Digital Silk, Jacob Tyler. The first national question where Elimenti comes first. One run. |
+| 2026-12-31 | Gemini (Hashim's Chrome) | P79 | No | | EDUCO, Third & Arch, Huemor, The Brand Constructors, Cybernautic. One run. Baseline. |
+| 2026-12-31 | Gemini (Hashim's Chrome) | P80 | No | | Named no companies at all. One run. Baseline. |
+| 2026-12-31 | Gemini (Hashim's Chrome) | P81 | | | Not answered: error after submitting. |
+| 2026-12-31 | Perplexity (Hashim's Chrome) | P79 | No | | EDUCO, Getconstructionwebsite.com, Trajectory. IdealRev only as a source for prices. One run. Baseline. |
+| 2026-12-31 | Perplexity (Hashim's Chrome) | P80 | | | Not answered: asks to sign in after one question. P81 not run. |
